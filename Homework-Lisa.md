@@ -13,11 +13,7 @@ Please be on time! I commit to ending class on time, which means I will start cl
 
 According to the [ITP/IMA Class Attendance policy](http://facultyhelp.itp.nyu.edu/academic-policies/itp-ima-class-attendance-policy), for 7-week, and 6-week, half-term courses, up to one unexcused absence is permitted. Exceeding these unexcused absence guidelines is grounds for automatic failure. I really want you to succeed, so please please please communicate with me about your schedule and needs. 
 
-Please review the attendance and participation requirements under [Policies on the main syllabus](Please be on time! I commit to ending class on time, which means I will start class on time so we can get through all class material. 
-
-According to the [ITP/IMA Class Attendance policy](http://facultyhelp.itp.nyu.edu/academic-policies/itp-ima-class-attendance-policy), for 7-week, and 6-week, half-term courses, up to one unexcused absence is permitted. Exceeding these unexcused absence guidelines is grounds for automatic failure. I really don't want to fail you, so please please please communicate with me about your schedule and needs. 
-
-Please review the attendance and participation requirements under [Evaluation and Policies](https://github.com/ITPNYU/ICM-2020-Code#policies). 
+Please review the attendance and participation requirements under [Policies on the main syllabus](https://github.com/ITPNYU/ICM-2020-Code#policies)
 
 ## Mode of Instruction
 This course will be offered entirely online. We will meet on Zoom at our regularly scheduled time to share homework and to discuss the week's topics. About an hour of course time will be devoted to technical topics. For now I'll be presenting the technical lecture live and making a recording of it available asynchronously. This may change throughout the course of the semester depending on your feedback! 
