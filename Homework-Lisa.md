@@ -20,6 +20,9 @@ This course will be offered entirely online. We will meet on Zoom at our regular
 
 Please feel free to reach out if you have any questions. These are unprecedented times, and I'm happy to discuss how I can make the class work for each of you. 
 
+## Class Recordings
+All class lectures will be recorded to accommodate students who miss class. Recordings will not be shared publicly and will not be available after the semester ends. Please reach out to me if you do not feel comfortable being recorded. 
+
 ## Lisa's Contact 
 
 lisa.jamhoury@nyu.edu
@@ -53,11 +56,23 @@ If you find yourself struggling, remember that you have many forms of support th
 * Class Example 2 — []()
 * Class Example 3 — []()
 
+### Class Links
+
+* [Hello p5.js Web Editor!](https://medium.com/processing-foundation/hello-p5-js-web-editor-b90b902b74cf)
+* [The Grand Narrative of the History of Computing - Professor Doron Swade](https://www.youtube.com/watch?v=njwQgz63rIs) | It's all interesting. You may want to skip to 31:50.
+* [Ada Lovelace "Overlooked" Obituary](https://www.nytimes.com/interactive/2018/obituaries/overlooked-ada-lovelace.html)
+
 ### Assignments 
 
-* []()
+* Sign up for a [Github account](http://github.com/). 
+* Log into [p5.js web editor](http://alpha.editor.p5js.org/) with your Github account.
+* [Complete this worksheet](https://docs.google.com/document/d/19Ngk5oerB_mfEEsEZXjuGnmNCw-OZdQxG0YvYLcT5kw/edit?usp=sharing). You must be logged in with your NYU account to access the worksheet. 
+* Create your own screen drawing: self-portrait, alien, monster, etc. Use 2D primitive shapes – `arc()`, `curve()`, `ellipse()`, `line()`, `point()`, `quad()`, `rect()`, `triangle()` – and basic color functions – `background()`, `colorMode()`, `fill()`, `noFill()`, `noStroke()`, `stroke()`. Remember to use `createCanvas()` to specify the dimensions of your window and wrap all of your code inside a `setup()` function. Here's a sample example: [Zoog](https://editor.p5js.org/mimiyin/sketches/SiMFwzSGS)
+* Write a blog post about how computation applies to *your* interests. This could be a subject you've studied, a job you've worked, a personal hobby, or a cause you care about.  What projects do you imagine making this term?  What projects do you love? (You can review and contribute to the [ICM Inspiration Wiki page](https://github.com/ITPNYU/ICM-2020-Code/wiki/Inspiration)). In the same post (or a new one), document the process of creating your sketch. What pitfalls did you run into? What could you not figure out how to do? How was the experience of using the web editor?  Did you post any issues to github?
 
 ### Read / Watch for Next Class 
 
-* []()
-* []()
+* Watch before homework: [Videos 1.1 - 1.6](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) (~1h 15m) 
+* Watch after homework: [Videos 2.1 - 2.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) (~30m) 
+* (Optional) If YouTube bothers you, ask Daniel Shiffman for a link to videos on Google Drive.
+* (Optional) If you prefer books, Chapters 1-3 of [Getting Started with p5.js](http://amzn.to/2ckixCW) cover the same material. Log into the NYU network [to read it for free](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728).
