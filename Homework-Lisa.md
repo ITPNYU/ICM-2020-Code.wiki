@@ -36,8 +36,8 @@ Use [this form](https://forms.gle/bMNhZboi1CG9dEtA7) to turn in your homework as
 
 Here's the [spreadsheet with everyone's responses](https://docs.google.com/spreadsheets/d/1q0nAMtY_FKb7Y3KSLzxZ1J6-gymLbAB00UbRUwweEcw/edit?usp=sharing).
 
-## Homework  
-Each week we will start class with breakout groups to discuss the homework from the previous week. This is an _informal_ presentation of documentation, code, process, challenges, successes, questions. 
+## Sharing Homework  
+Each week we will start class with breakout groups to discuss the homework from the previous week. This is an _informal_ presentation of documentation, code, process, challenges, successes, questions. Please do the assignment and documentation so you are able to contribute to the conversation. 
 
 ## Support
 If you find yourself struggling, remember that you have many forms of support that you can take advantage of at ITP. Sign up for the [ITP ICM Google Group](https://groups.google.com/a/itp.nyu.edu/forum/#!forum/icm), look out for the [office hours and help sessions](https://itp.nyu.edu/residents/contact-the-residents/) that the residents offer. You can find [my office hours here](https://calendar.google.com/calendar/selfsched?sstoken=UUlFdHBUdGtNZlpEfGRlZmF1bHR8NGM3YjcyZWMxYWNkZDc1M2YxMTE5MjFjNWU5ODVkMjY) and my email is lisa.jamhoury@nyu.edu.
