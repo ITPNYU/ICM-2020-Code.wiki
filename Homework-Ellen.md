@@ -24,9 +24,9 @@ Here is my calendar to sign up for [office hours - to be determined based on stu
 
 Assignments are due the night before class each week. I will not give credit for assignments that are turned in late. Keeping in mind that I want you to succeed, and that the material can sometimes be challenging, I absolutely prefer tentative work to work that is turned in late.
 
-### Weekly Worksheets
+### Weekly Worksheet
 
-There are worksheets (linked below) to practice the concepts introduced in this course. You are expected to add links to your p5 sketches directly in these documents. Log into your NYU account to access them.
+There are worksheets (linked below) to practice the concepts introduced in this course. You are expected to add links to your p5 sketches directly in these documents. Log in to your NYU account to access them.
 
 ### Weekly Blog Post
 
@@ -59,7 +59,7 @@ Meeting Wednesday, September 9 @ 8:00PM - 10:30PM EST
 
 ### 👉 Assignment
 
-- [Complete this worksheet](https://docs.google.com/document/d/1g9oe5GZz4NWfG0IhXGyNJFibwr7GIwjX-luUVxlOpNg/edit?usp=sharing). Log into your NYU account to access the document.
+- [Complete this worksheet](https://docs.google.com/document/d/1g9oe5GZz4NWfG0IhXGyNJFibwr7GIwjX-luUVxlOpNg/edit?usp=sharing). Log in to your NYU account to access the document.
 - Create your own p5 screen drawing: a self-portrait, [alien](https://editor.p5js.org/mimiyin/sketches/SiMFwzSGS), cyborg, etc.
   - Use 2D primitive shapes: `arc()`, `curve()`, `ellipse()`, `line()`, `point()`, `quad()`, `rect()`, `triangle()`
   - Also use basic color functions: `background()`, `colorMode()`, `fill()`, `noFill()`, `noStroke()`, `stroke()`.
