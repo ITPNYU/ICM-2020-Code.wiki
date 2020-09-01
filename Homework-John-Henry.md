@@ -9,8 +9,8 @@ Welcome to ICM Section 1's Wiki Page!
 
 ## ☆ Contacting John Henry
 
-Here is my calendar to sign up for [office hours - to be determined]
-(https://calendar.google.com/calendar/b/3?cid=amh0OTYyOUBueXUuZWR1),
+Here is my calendar to sign up for 
+[office hours - to be determined](https://calendar.google.com/calendar/b/3?cid=amh0OTYyOUBueXUuZWR1),
 and my email is john.henry.thompson@nyu.edu. 
 
 ## ☆ Guidelines
