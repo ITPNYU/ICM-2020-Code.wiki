@@ -1,48 +1,85 @@
-# Week 1
-* RESOURCES FROM CLASS:
+Welcome to ICM Section 1's Wiki Page!
 
-* SET UP:
-   - Sign up for a [Github Account](http://github.com).  You need it to edit this wiki page.
-   - Log into [a p5.js web editor account](http://alpha.editor.p5js.org) with your github account.
+## ☆ Contents
+- [Contacting John Henry](#-contacting-john-henry)
+- [Guidelines](#-guidelines)
+- [Submitting Homework Assignments](#-submitting-homework-assignments)
+- [Support](#-support)
+- [Week 1 Introduction and Drawing](#-week-1-introduction--drawing)
 
-* DO:
-   - [Complete this worksheet](https://docs.google.com/document/d/1-DST8Dp1va-El2nG-LIcVRrJq1fU9i0nmID1NOCfwdM/edit?usp=sharing). Our weekly worksheet become the basis for the next class. You must be logged in with your NYU account to access the worksheet.
+## ☆ Contacting John Henry
 
-   - Create your own screen drawing: self-portrait, alien, monster, etc. 
-      - Use some 2D primitive shapes – `arc()`, `curve()`, `ellipse()`, `line()`, `point()`, `quad()`, `rect()`, `triangle()` 
-      - and some basic color functions – `background()`, `colorMode()`, `fill()`, `noFill()`, `noStroke()`, `stroke()`. 
-      - Remember to use `createCanvas()` to specify the dimensions of your window and wrap all of your code inside a `setup()` function. 
-      - Here's a sample example: [Zoog](https://editor.p5js.org/mimiyin/sketches/SiMFwzSGS)
+Here is my calendar to sign up for [office hours - to be determined]
+(https://calendar.google.com/calendar/b/3?cid=amh0OTYyOUBueXUuZWR1),
+and my email is john.henry.thompson@nyu.edu. 
 
-   - Write a blog post about how computation applies to *your* interests.
-   This could be a subject you've studied, a job you've worked, 
-   a personal hobby, or a cause you care about.
-   What projects do you imagine making this term? 
-   What projects do you love?
+## ☆ Guidelines
 
-   - In the same post  document the process of creating your sketch.
-   What pitfalls did you run into?
-   What could you not figure out how to do?
-   How was the experience of using the web editor?
-   Did you post any issues to github?
+A big part of learning at ITP is learning from each other. So share your work and in exchange you'll get to see everyone else's!
 
-   - You can review and contribute to the [ICM Inspiration Wiki page](https://github.com/ITPNYU/ICM-2020-Code/wiki/Inspiration). 
+- Do the assignment each week.
+- Share your documentation. For ITP students this is usually, but not always, in the form of a blog post. Ideally include something visual (inspirational images, screenshots, videos of the interaction), some written thoughts, and code. If you are struggling with your sketch, put your energy into writing about what didn't work and how you tried to solve it. It's okay to vent your frustrations! Writing a blog post helps you remember what you did and tried to do. Think of it as telling yourself a story or writing a reference guide for your future self so that you don't have to relearn everything from scratch.
 
-* READ AND WATCH:
-   - *Watch before homework:* [Videos 1.1 - 1.6](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) (~1h 15m) 
-   - *Watch after homework:* [Videos 2.1 - 2.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) (~30m) 
-      - If YouTube bothers you, ask Daniel Shiffman for a link to videos on Google Drive.
-   - If you prefer books, Chapters 1-3 of [Getting Started with p5.js](http://amzn.to/2ckixCW) cover the same material. Log into the NYU network [to read it for free](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728).
+## ☆ Submitting Homework Assignments
 
-* ASK
-      * Post at least 1 question on [Discourse](https://discourse.imany.io/) with the tag _creativecoding_ Please feel free to answer each other's questions. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
+Assignments are due the night before class each week. I will not give credit for assignments that are turned in late. Keeping in mind that I want you to succeed, and that the material can sometimes be challenging, I absolutely prefer tentative work to work that is turned in late.
 
-## Your Homework will be listed here
+### 👉 Weekly Worksheet
 
-* Boaty McBoatface -- [blog post](url to blog), [zoog](https://editor.p5js.org/mimiyin/sketches/SiMFwzSGS) -- any other comments
+There are worksheets (linked below) to practice the concepts introduced in this course. You are expected to add links to your p5 sketches directly in these documents. Log in to your NYU account to access them.
 
-## Submitting assignments
+### 👉 Weekly Blog Post
 
-To submit your assignments use [this homework form](https://docs.google.com/forms/d/1BSL4FSMtIlsRzz6Gs6nO5ioPYzT0RXhBjw9SKtkH-jA).
+To submit all other assignments (i.e. your blog posts or other documentation), use
+[this homework form](https://docs.google.com/forms/d/1BSL4FSMtIlsRzz6Gs6nO5ioPYzT0RXhBjw9SKtkH-jA).
 
-Here is the spreadsheet with [everyone's responses](https://docs.google.com/spreadsheets/d/1ok96W7jiPLmKrFzXoknoUt6YzPEZbnNLM_W6In7lDBM).
+Here is the spreadsheet with 
+[everyone's responses](https://docs.google.com/spreadsheets/d/1ok96W7jiPLmKrFzXoknoUt6YzPEZbnNLM_W6In7lDBM).
+
+## ☆ Support
+
+If you find yourself struggling, there are many forms of support at ITP:
+
+- Look out for the residents' [office hours](https://itp.nyu.edu/help/in-person-help/office-hours/) and help sessions.
+- Visit [The Coding Lab](https://itp.nyu.edu/help/in-person-help/coding-lab/), a walk-up (and virtual) help desk for NYU students to get help with their code from ITP student mentors.
+- Post a question to the [Discourse](https://discourse.itp.io/). Think of Discourse as an asynchronous Q&A forum for peer support, solving technical issues and trouble-shooting, as well as archiving discussions long-term. As more questions accumulate over time, it will become a useful technical support resource for everyone. Feel free to answer other students' questions, too!
+- Post a question to the **Discord HELP-ITP #icm channel**. Think of Discord as chat. It’s a platform designed for synchronous connections and community messaging. If you need a question answered in real-time, consider posting here to chat with another student or resident who is currently online.
+- [Need help asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
+
+
+
+## ☆ Week 1 Introduction & Drawing
+
+Meeting Wednesday, September 9 @ 8:00PM - 10:30PM EST
+
+### 📚 Resources from Class
+
+- [ITP/IMA Code of Conduct](https://github.com/ITPNYU/ITP-IMA-Code-of-Conduct)
+- [Week 1 Curriculum Outline](https://github.com/ITPNYU/ICM-2020-Code/blob/master/weeks/01_intro.md)
+- [p5.js Reference](https://p5js.org/reference/)
+- ...more to be added!
+
+### 🏗 Set Up
+
+- Create a [GitHub account](https://github.com/). You might need it to contribute to the ICM syllabus wiki pages.
+- Log in to a [p5.js web editor account](https://editor.p5js.org/) with your GitHub account.
+
+### 📺 Watch / Read
+
+- Before the assignment, watch [Videos 1.1 - 1.6](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) (~1 hour 15 min). 
+  - If you prefer reading, Allison Parrish's excellent [First steps with p5.js](https://creative-coding.decontextualize.com/first-steps/) tutorial covers the same topics.
+  - Chapters 1-3 of [Getting Started with p5.js](https://bobcat.library.nyu.edu/primo-explore/search?query=any,contains,getting%20started%20with%20p5.js&tab=all&search_scope=all&sortby=date&vid=NYU&facet=frbrgroupid,include,655886890&lang=en_US&mode=basic&offset=0) also covers the concepts. Click the link to read it for free online. Note: It was written several years ago so some aspects--but not the general ideas--might be out of date.
+- After the assignment, watch [Videos 2.1 - 2.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) (~30 min) for the next class.
+- Code examples from [The Coding Train videos](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js) and [Getting Started with p5.js](https://github.com/lmccart/gswp5.js-code).
+
+### 👉 Assignment
+
+- [Complete this worksheet](https://docs.google.com/document/d/1g9oe5GZz4NWfG0IhXGyNJFibwr7GIwjX-luUVxlOpNg/edit?usp=sharing). Log in to your NYU account to access the document.
+- Create your own p5 screen drawing: a self-portrait, [alien](https://editor.p5js.org/mimiyin/sketches/SiMFwzSGS), cyborg, etc.
+  - Use 2D primitive shapes: `arc()`, `curve()`, `ellipse()`, `line()`, `point()`, `quad()`, `rect()`, `triangle()`
+  - Also use basic color functions: `background()`, `colorMode()`, `fill()`, `noFill()`, `noStroke()`, `stroke()`.
+  - Remember to use `createCanvas()` to specify the dimensions of your canvas, and wrap all of your code inside a `setup()` function.
+- Write a blog post, and submit it using the [homework form](https://docs.google.com/forms/d/1BSL4FSMtIlsRzz6Gs6nO5ioPYzT0RXhBjw9SKtkH-jA).
+  - Include a link to your p5 screen drawing. Document the process of creating your sketch. What challenges did you encounter? What could you not figure out how to do?
+  - In the same post, describe how computation applies to _your_ interests. This could be a subject you've studied, a job you've worked, a personal hobby, or a cause you care about. What projects do you imagine making this term? What projects do you love? Feel free to review and contribute to the 
+  [ICM Inspiration Wiki page](https://github.com/ITPNYU/ICM-2020-Code/wiki/Inspiration).
