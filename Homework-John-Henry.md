@@ -7,17 +7,42 @@
 
 * DO:
    - [Complete this worksheet](https://docs.google.com/document/d/1-DST8Dp1va-El2nG-LIcVRrJq1fU9i0nmID1NOCfwdM/edit?usp=sharing). Our weekly worksheet become the basis for the next class. You must be logged in with your NYU account to access the worksheet.
-   - Create your own screen drawing: self-portrait, alien, monster, etc. Use 2D primitive shapes – `arc()`, `curve()`, `ellipse()`, `line()`, `point()`, `quad()`, `rect()`, `triangle()` – and basic color functions – `background()`, `colorMode()`, `fill()`, `noFill()`, `noStroke()`, `stroke()`. Remember to use `createCanvas()` to specify the dimensions of your window and wrap all of your code inside a `setup()` function. Here's a sample example: [Zoog](https://editor.p5js.org/mimiyin/sketches/SiMFwzSGS)
-   - Write a blog post about how computation applies to *your* interests.  This could be a subject you've studied, a job you've worked, a personal hobby, or a cause you care about.  What projects do you imagine making this term?  What projects do you love? (You can review and contribute to the [ICM Inspiration Wiki page](https://github.com/ITPNYU/ICM-2020-Code/wiki/Inspiration)). In the same post (or a new one), document the process of creating your sketch. What pitfalls did you run into? What could you not figure out how to do? How was the experience of using the web editor?  Did you post any issues to github?
+
+   - Create your own screen drawing: self-portrait, alien, monster, etc. 
+      - Use some 2D primitive shapes – `arc()`, `curve()`, `ellipse()`, `line()`, `point()`, `quad()`, `rect()`, `triangle()` 
+      - and some basic color functions – `background()`, `colorMode()`, `fill()`, `noFill()`, `noStroke()`, `stroke()`. 
+      - Remember to use `createCanvas()` to specify the dimensions of your window and wrap all of your code inside a `setup()` function. 
+      - Here's a sample example: [Zoog](https://editor.p5js.org/mimiyin/sketches/SiMFwzSGS)
+
+   - Write a blog post about how computation applies to *your* interests.
+   This could be a subject you've studied, a job you've worked, 
+   a personal hobby, or a cause you care about.
+   What projects do you imagine making this term? 
+   What projects do you love?
+
+   - In the same post  document the process of creating your sketch.
+   What pitfalls did you run into?
+   What could you not figure out how to do?
+   How was the experience of using the web editor?
+   Did you post any issues to github?
+
+   - You can review and contribute to the [ICM Inspiration Wiki page](https://github.com/ITPNYU/ICM-2020-Code/wiki/Inspiration). 
 
 * READ AND WATCH:
-   - *Watch before homework:* [Videos 1.1 - 1.6](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) (~1h 15m) | *Watch after homework:* [Videos 2.1 - 2.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) (~30m) 
+   - *Watch before homework:* [Videos 1.1 - 1.6](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) (~1h 15m) 
+   - *Watch after homework:* [Videos 2.1 - 2.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) (~30m) 
       - If YouTube bothers you, ask Daniel Shiffman for a link to videos on Google Drive.
    - If you prefer books, Chapters 1-3 of [Getting Started with p5.js](http://amzn.to/2ckixCW) cover the same material. Log into the NYU network [to read it for free](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728).
 
 * ASK
       * Post at least 1 question on [Discourse](https://discourse.imany.io/) with the tag _creativecoding_ Please feel free to answer each other's questions. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
 
+## Your Homework will be listed here
 
-### Add Your Homework
 * Boaty McBoatface -- [blog post](url to blog), [zoog](https://editor.p5js.org/mimiyin/sketches/SiMFwzSGS) -- any other comments
+
+## Submitting assignments
+
+To submit your assignments use [this homework form](https://docs.google.com/forms/d/1BSL4FSMtIlsRzz6Gs6nO5ioPYzT0RXhBjw9SKtkH-jA).
+
+Here is the spreadsheet with [everyone's responses](https://docs.google.com/spreadsheets/d/1ok96W7jiPLmKrFzXoknoUt6YzPEZbnNLM_W6In7lDBM).
