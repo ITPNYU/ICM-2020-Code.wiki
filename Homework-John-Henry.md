@@ -70,7 +70,10 @@ Meeting Wednesday, September 9 @ 8:00PM - 10:30PM EST
   - If you prefer reading, Allison Parrish's excellent [First steps with p5.js](https://creative-coding.decontextualize.com/first-steps/) tutorial covers the same topics.
   - Chapters 1-3 of [Getting Started with p5.js](https://bobcat.library.nyu.edu/primo-explore/search?query=any,contains,getting%20started%20with%20p5.js&tab=all&search_scope=all&sortby=date&vid=NYU&facet=frbrgroupid,include,655886890&lang=en_US&mode=basic&offset=0) also covers the concepts. Click the link to read it for free online. Note: It was written several years ago so some aspects--but not the general ideas--might be out of date.
 - After the assignment, watch [Videos 2.1 - 2.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) (~30 min) for the next class.
-- Code examples from [The Coding Train videos](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js) and [Getting Started with p5.js](https://github.com/lmccart/gswp5.js-code).
+- Code examples from [The Coding Train videos on github](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js) 
+- Code examples from [The Coding Train on editor.p5js](https://editor.p5js.org/jht1493/collections/2R1Sx-_K0n)
+- Code examples from [Getting Started with p5.js on github](https://github.com/lmccart/gswp5.js-code)
+- Code examples from [Getting Started on editor.p5js](https://editor.p5js.org/jht1493/collections/P5w9v1xsq )
 
 ### 👉 Assignment
 
