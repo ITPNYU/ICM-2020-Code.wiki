@@ -1,6 +1,7 @@
 Welcome to ICM Section 1's Wiki Page!
 
 ## ☆ Contents
+
 - [Contacting John Henry](#-contacting-john-henry)
 - [Guidelines](#-guidelines)
 - [Submitting Homework Assignments](#-submitting-homework-assignments)
@@ -9,9 +10,9 @@ Welcome to ICM Section 1's Wiki Page!
 
 ## ☆ Contacting John Henry
 
-Here is my calendar to sign up for 
+Here is my calendar to sign up for
 [office hours - to be determined](https://calendar.google.com/calendar/b/3?cid=amh0OTYyOUBueXUuZWR1),
-and my email is john.henry.thompson@nyu.edu. 
+and my email is john.henry.thompson@nyu.edu.
 
 ## ☆ Guidelines
 
@@ -22,7 +23,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ## ☆ Submitting Homework Assignments
 
-Assignments are due the night before class each week. I will not give credit for assignments that are turned in late. Keeping in mind that I want you to succeed, and that the material can sometimes be challenging, I absolutely prefer tentative work to work that is turned in late.
+Assignments are due the **day before** class each week. I will not give credit for assignments that are turned in late. Keeping in mind that I want you to succeed, and that the material can sometimes be challenging, I absolutely prefer tentative work to work that is turned in late.
 
 ### 👉 Weekly Worksheet
 
@@ -33,7 +34,7 @@ There are worksheets (linked below) to practice the concepts introduced in this 
 To submit all other assignments (i.e. your blog posts or other documentation), use
 [this homework form](https://docs.google.com/forms/d/1BSL4FSMtIlsRzz6Gs6nO5ioPYzT0RXhBjw9SKtkH-jA).
 
-Here is the spreadsheet with 
+Here is the spreadsheet with
 [everyone's responses](https://docs.google.com/spreadsheets/d/1ok96W7jiPLmKrFzXoknoUt6YzPEZbnNLM_W6In7lDBM).
 
 ## ☆ Support
@@ -42,11 +43,9 @@ If you find yourself struggling, there are many forms of support at ITP:
 
 - Look out for the residents' [office hours](https://itp.nyu.edu/help/in-person-help/office-hours/) and help sessions.
 - Visit [The Coding Lab](https://itp.nyu.edu/help/in-person-help/coding-lab/), a walk-up (and virtual) help desk for NYU students to get help with their code from ITP student mentors.
-- Post a question to the [Discourse](https://discourse.itp.io/). Think of Discourse as an asynchronous Q&A forum for peer support, solving technical issues and trouble-shooting, as well as archiving discussions long-term. As more questions accumulate over time, it will become a useful technical support resource for everyone. Feel free to answer other students' questions, too!
+- Post a question to the [Discourse](https://discourse.itp.io/) in the **icm category, tagged with our section icm001**. Think of Discourse as an asynchronous Q&A forum for peer support for solving technical issues and trouble-shooting, as well as for archiving discussions long-term. As more questions accumulate over time, it will become a useful technical support resource for everyone. Feel free to answer other students' questions, too!
 - Post a question to the **Discord HELP-ITP #icm channel**. Think of Discord as chat. It’s a platform designed for synchronous connections and community messaging. If you need a question answered in real-time, consider posting here to chat with another student or resident who is currently online.
 - [Need help asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
-
-
 
 ## ☆ Week 1 Introduction & Drawing
 
@@ -66,23 +65,21 @@ Meeting Wednesday, September 9 @ 8:00PM - 10:30PM EST
 
 ### 📺 Watch / Read
 
-- Before the assignment, watch [Videos 1.1 - 1.6](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) (~1 hour 15 min). 
+- Before the assignment, watch [Videos 1.1 - 1.6](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) (~1 hour 15 min).
   - If you prefer reading, Allison Parrish's excellent [First steps with p5.js](https://creative-coding.decontextualize.com/first-steps/) tutorial covers the same topics.
-  - Chapters 1-3 of [Getting Started with p5.js](https://bobcat.library.nyu.edu/primo-explore/search?query=any,contains,getting%20started%20with%20p5.js&tab=all&search_scope=all&sortby=date&vid=NYU&facet=frbrgroupid,include,655886890&lang=en_US&mode=basic&offset=0) also covers the concepts. Click the link to read it for free online. Note: It was written several years ago so some aspects--but not the general ideas--might be out of date.
+  - Chapters 1-3 of [_Getting Started with p5.js_](https://bobcat.library.nyu.edu/primo-explore/search?query=any,contains,getting%20started%20with%20p5.js&tab=all&search_scope=all&sortby=date&vid=NYU&facet=frbrgroupid,include,655886890&lang=en_US&mode=basic&offset=0) (read for free) also covers the concepts. Note: It was written several years ago so some aspects--but not the general ideas--might be out of date.
 - After the assignment, watch [Videos 2.1 - 2.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) (~30 min) for the next class.
-- Code examples from [The Coding Train videos](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js) on github
-- Code examples from [The Coding Train](https://editor.p5js.org/jht1493/collections/2R1Sx-_K0n) on editor.p5js
-- Code examples from [Getting Started with p5.js](https://github.com/lmccart/gswp5.js-code) on github
-- Code examples from [Getting Started](https://editor.p5js.org/jht1493/collections/P5w9v1xsq ) on editor.p5js
+- Code examples:
+  - The Coding Train videos [Originals](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js) | [2020 Updates](https://editor.p5js.org/jht1493/collections/2R1Sx-_K0n)
+  - _Getting Started with p5.js_ [Originals](https://github.com/lmccart/gswp5.js-code) | [2020 Updates](https://editor.p5js.org/jht1493/collections/P5w9v1xsq)
 
 ### 👉 Assignment
 
-- [Complete this worksheet](https://docs.google.com/document/d/1Qu7qf-E6PblFg8U3MvfP_xVeca9yT8Bt6mIsSYAxf0s/edit?usp=sharing). Log in to your NYU account to access the document.
+- Test yourself: [complete this worksheet](https://docs.google.com/document/d/1Qu7qf-E6PblFg8U3MvfP_xVeca9yT8Bt6mIsSYAxf0s/edit?usp=sharing)(NYU login required).
 - Create your own p5 screen drawing: a self-portrait, [alien](https://editor.p5js.org/mimiyin/sketches/SiMFwzSGS), cyborg, etc.
   - Use 2D primitive shapes: `arc()`, `curve()`, `ellipse()`, `line()`, `point()`, `quad()`, `rect()`, `triangle()`
   - Also use basic color functions: `background()`, `colorMode()`, `fill()`, `noFill()`, `noStroke()`, `stroke()`.
   - Remember to use `createCanvas()` to specify the dimensions of your canvas, and wrap all of your code inside a `setup()` function.
 - Write a blog post, and submit it using the [homework form](https://docs.google.com/forms/d/1BSL4FSMtIlsRzz6Gs6nO5ioPYzT0RXhBjw9SKtkH-jA).
   - Include a link to your p5 screen drawing. Document the process of creating your sketch. What challenges did you encounter? What could you not figure out how to do?
-  - In the same post, describe how computation applies to _your_ interests. This could be a subject you've studied, a job you've worked, a personal hobby, or a cause you care about. What projects do you imagine making this term? What projects do you love? Feel free to review and contribute to the 
-  [ICM Inspiration Wiki page](https://github.com/ITPNYU/ICM-2020-Code/wiki/Inspiration).
+  - In the same post, describe how computation applies to _your_ interests. This could be a subject you've studied, a job you've worked, a personal hobby, or a cause you care about. What projects do you imagine making this term? What projects do you love? Feel free to review and contribute to the [ICM Inspiration Wiki page](https://github.com/ITPNYU/ICM-2020-Code/wiki/Inspiration).
