@@ -25,7 +25,6 @@ Assignments are due *before class begins* each week. I want you to succeed. The 
 Make sure to set up the following:
 
 * Sign up for [a p5.js web editor account](http://editor.p5js.org)
-* Sign up for the [ITP ICM Google Group](https://groups.google.com/a/itp.nyu.edu/group/icm)
 
 Allison's notes:
 
