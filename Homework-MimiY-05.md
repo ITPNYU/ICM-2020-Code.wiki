@@ -1,5 +1,9 @@
 # Week 1
 * RESOURCES FROM CLASS:
+   * [setup() and draw()](https://editor.p5js.org/icm4.0/sketches/Wm6nBWh6n)
+   * [2, 3 or 4 colors?](https://editor.p5js.org/icm4.0/sketches/4MpL1NJtd)
+   * [Brilliance of Dwarf Fortress](https://www.nytimes.com/2011/07/24/magazine/the-brilliance-of-dwarf-fortress.html)
+   * [Miro Board](https://miro.com/app/board/o9J_kmIKDEM=/)
 
 * SET UP:
    - Sign up for a [Github Account](http://github.com).  You need it to edit this wiki page.
