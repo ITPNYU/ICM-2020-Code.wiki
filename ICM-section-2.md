@@ -17,9 +17,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ## Mode of Instruction
 
-This course will be offered entirely online. We will meet on Zoom at our regularly scheduled time to share homework and to discuss the week's topics. About an hour of course time will be devoted to technical topics. For now I'll be presenting the technical lecture live and making a recording of it available asynchronously. 
-
-Please feel free to reach out if you have any questions. These are unprecedented times, and I'm happy to discuss how I can make the class work for each of you. 
+This course will be offered entirely online. We will meet on Zoom at our regularly scheduled time to share homework and to discuss the week's topics. Please feel free to reach out if you have any questions. These are unprecedented times, and I'm happy to discuss how I can make the class work for each of you. 
 
 ## Class Recordings
 
