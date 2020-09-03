@@ -48,12 +48,13 @@ If you find yourself struggling, there are many forms of support at ITP:
 - Post a question in the **ITP/IMA Discord HELP-ITP #icm channel**. Think of Discord as chat. It’s a platform designed for synchronous connections and community messaging. If you need a question answered in real-time, consider posting here to chat with another student or resident who is currently online.
 - [Need help asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
 
-# Week 1
+# Week 1: Introduction and Drawing
 
 * BEFORE CLASS:
   - Sign up for a [Github Account](http://github.com).  You need it to edit this wiki page.
   - Log into [a p5.js web editor account](http://alpha.editor.p5js.org) with your github account.
 * RESOURCES FROM CLASS:
+  - [Week 1 Outline](https://github.com/ITPNYU/ICM-2020-Code/blob/master/weeks/01_intro.md)
   - After class, check this section for relevant links
 * DO:
   - Test yourself: [Complete this worksheet](https://docs.google.com/document/d/1-DST8Dp1va-El2nG-LIcVRrJq1fU9i0nmID1NOCfwdM/edit?usp=sharing). Our weekly worksheet become the basis for the next class. You must be logged in with your NYU account to access the worksheet.
