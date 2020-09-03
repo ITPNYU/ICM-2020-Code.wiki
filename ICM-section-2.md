@@ -25,7 +25,7 @@ All class lectures will be recorded to accommodate students who miss class. Reco
 
 ## Submitting Homework Assignments
 
-Assignments are due the **day before** class each week. I will not give credit for assignments that are turned in late. Keeping in mind that I want you to succeed, and that the material can sometimes be challenging, I absolutely prefer tentative work to work that is turned in late.
+Assignments are due the **day before** class each week. Tentative work is preferred over work that is turned in lateI will not give credit for assignments that are turned in late. 
 
 ### Weekly Worksheet
 
