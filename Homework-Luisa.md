@@ -51,7 +51,7 @@ If you find yourself struggling, there are many forms of support at ITP:
 # Week 1: Introduction and Drawing
 
 * BEFORE CLASS:
-  - Sign up for a [Github Account](http://github.com).  You need it to edit this wiki page.
+  - Sign up for a [Github Account](http://github.com).  You need it to edit the inspiration projects wiki page.
   - Log into [a p5.js web editor account](http://alpha.editor.p5js.org) with your github account.
 * CLASS OUTLINE:
   - Activity 1: Introductions. In a few minutes, [create a slide](https://docs.google.com/presentation/d/1giPlDrapwYSS75YhySyx04fk5kIsbJLB-_BOsmsgTC8/edit#slide=id.p) to introduce yourself
