@@ -1,5 +1,7 @@
 [Syllabus Overview](https://github.com/ITPNYU/ICM-2020-Code)
+
 Luisa's email: luisa.ph@nyu.edu 
+
 Office hours: sign up [here](https://calendar.google.com/calendar/selfsched?sstoken=UU1WMTVTeUQzVjhUfGRlZmF1bHR8NmJlYmZkZWU4NjRlMGEzMzg3NDA1NTNhODU2OTBmNTc)
 
 ##Guidelines
