@@ -63,7 +63,7 @@ If you find yourself struggling, there are many forms of support at ITP:
     * Can programming be an expressive medium?
     * Why are we introducing programming through drawing?
   - Intro to the p5.js editor, invoking functions, using parameters
-  - Activity 2: Program a drawing. [Shared slides].(https://docs.google.com/presentation/d/1hWmOljZ-BqJnsHmY6PbE_D-PFKblw5KRhnxlzfDKYuA/edit#slide=id.g940d8e7d2d_0_109)
+  - Activity 2: Program a drawing. [Shared slides](https://docs.google.com/presentation/d/1hWmOljZ-BqJnsHmY6PbE_D-PFKblw5KRhnxlzfDKYuA/edit#slide=id.g940d8e7d2d_0_109)
 * DO:
   - Test yourself: [Complete this worksheet](https://docs.google.com/document/d/1-DST8Dp1va-El2nG-LIcVRrJq1fU9i0nmID1NOCfwdM/edit?usp=sharing). Tip: for the red line, look up `line()` and `strokeWeight()`. You must be logged in with your NYU account to access the worksheet.
   - Create your own screen drawing: self-portrait, alien, monster, etc. Use 2D primitive shapes – `arc()`, `curve()`, `ellipse()`, `line()`, `point()`, `quad()`, `rect()`, `triangle()` – and basic color functions – `background()`, `colorMode()`, `fill()`, `noFill()`, `noStroke()`, `stroke()`. Remember to use `createCanvas()` to specify the dimensions of your window and wrap all of your code inside a `setup()` function. Here's a sample example: [Zoog](https://editor.p5js.org/mimiyin/sketches/SiMFwzSGS)
