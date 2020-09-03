@@ -53,7 +53,7 @@ If you find yourself struggling, there are many forms of support at ITP:
 * BEFORE CLASS:
   - Sign up for a [Github Account](http://github.com).  You need it to edit this wiki page.
   - Log into [a p5.js web editor account](http://alpha.editor.p5js.org) with your github account.
-* RESOURCES FROM CLASS:
+* CLASS OUTLINE:
   - Activity 1: Introductions. In a few minutes, [create a slide](https://drive.google.com/drive/u/1/folders/1zfl3NxhaVG6j-w34OHJKEyjZRO9pPPvq) to introduce yourself
   - Discussion: What is computational media?
     * What is programming?
