@@ -39,8 +39,8 @@ If you find yourself struggling, there are many forms of support at ITP:
 
 - Look out for the residents' [office hours](https://itp.nyu.edu/help/in-person-help/office-hours/) and help sessions.
 - Visit [The Coding Lab](https://itp.nyu.edu/help/in-person-help/coding-lab/), a walk-up (and virtual) help desk for NYU students to get help with their code from ITP student mentors.
-- Post a question to the [Discourse](https://discourse.itp.io/) in the **icm category, tagged with our section icm007**. Think of Discourse as an asynchronous Q&A forum for peer support for solving technical issues and trouble-shooting, as well as for archiving discussions long-term. As more questions accumulate over time, it will become a useful technical support resource for everyone. Feel free to answer other students' questions, too!
-- Post a question to the **Discord HELP-ITP #icm channel**. Think of Discord as chat. It’s a platform designed for synchronous connections and community messaging. If you need a question answered in real-time, consider posting here to chat with another student or resident who is currently online.
+- Post a question in the [ITP Discourse](https://discourse.itp.io/) in the **icm category, tagged with our section icm007**. Think of Discourse as an asynchronous Q&A forum for peer support for solving technical issues and trouble-shooting, as well as for archiving discussions long-term. As more questions accumulate over time, it will become a useful technical support resource for everyone. Feel free to answer other students' questions, too! 
+- Post a question in the **ITP/IMA Discord HELP-ITP #icm channel**. Think of Discord as chat. It’s a platform designed for synchronous connections and community messaging. If you need a question answered in real-time, consider posting here to chat with another student or resident who is currently online.
 - [Need help asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
 
 
@@ -60,6 +60,7 @@ Meeting Wednesday, September 9 @ 8:00PM - 10:30PM EST
 
 - Create a [GitHub account](https://github.com/). You might need it to contribute to the ICM syllabus wiki pages.
 - Log in to a [p5.js web editor account](https://editor.p5js.org/) with your GitHub account.
+- Join the [ITP Discourse](https://discourse.itp.io/). I will email everyone an invite link.
 
 ### 📺 Watch / Read
 
