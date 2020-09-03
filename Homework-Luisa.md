@@ -54,7 +54,7 @@ If you find yourself struggling, there are many forms of support at ITP:
   - Sign up for a [Github Account](http://github.com).  You need it to edit this wiki page.
   - Log into [a p5.js web editor account](http://alpha.editor.p5js.org) with your github account.
 * RESOURCES FROM CLASS:
-  - [Week 1 Outline](https://github.com/ITPNYU/ICM-2020-Code/blob/master/weeks/01_intro.md)
+  - Activity 1: Introductions. In a few minutes, [create a slide](https://drive.google.com/drive/u/1/folders/1zfl3NxhaVG6j-w34OHJKEyjZRO9pPPvq) to introduce yourself
   - Discussion: What is computational media?
     * What is programming?
     * How can I apply programming to _____________?
@@ -62,7 +62,6 @@ If you find yourself struggling, there are many forms of support at ITP:
     * [Example projects for Inspiration](https://github.com/ITPNYU/ICM-2019-Code/wiki/Inspiration)
     * Can programming be an expressive medium?
     * Why are we introducing programming through drawing?
-  - Activity 1: In a few minutes, [create a slide](https://drive.google.com/drive/u/1/folders/1zfl3NxhaVG6j-w34OHJKEyjZRO9pPPvq) to introduce yourself 
   - Activity 2: Program a drawing: [shared slides](https://docs.google.com/presentation/d/1hWmOljZ-BqJnsHmY6PbE_D-PFKblw5KRhnxlzfDKYuA/edit#slide=id.g940d8e7d2d_0_109)
 * DO:
   - Test yourself: [Complete this worksheet](https://docs.google.com/document/d/1-DST8Dp1va-El2nG-LIcVRrJq1fU9i0nmID1NOCfwdM/edit?usp=sharing). Tip: for the red line, look up `line()` and `strokeWeight()`. You must be logged in with your NYU account to access the worksheet.
