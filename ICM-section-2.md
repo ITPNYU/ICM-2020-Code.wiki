@@ -1,3 +1,6 @@
+## Class Outlines and Assignments
+This is the wiki page for Luisa Pereira's Fall 2020 session of ICM-CODE
+
 [Syllabus Overview](https://github.com/ITPNYU/ICM-2020-Code)
 
 Luisa's email: luisa.ph@nyu.edu 
