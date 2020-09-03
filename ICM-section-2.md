@@ -1,1 +1,70 @@
-.
+## Class Outlines and Assignments
+
+This is the wiki page for Luisa Pereira's Fall 2020 session of ICM-CODE
+
+[Syllabus Overview](https://github.com/ITPNYU/ICM-2020-Code)
+
+Luisa's email: luisa.ph@nyu.edu 
+
+Office hours: sign up [here](https://calendar.google.com/calendar/selfsched?sstoken=UU1WMTVTeUQzVjhUfGRlZmF1bHR8NmJlYmZkZWU4NjRlMGEzMzg3NDA1NTNhODU2OTBmNTc)
+
+## Guidelines
+
+A big part of learning at ITP is learning from each other. So share your work and in exchange you'll get to see everyone else's!
+
+1. Do the assignment.
+2. Contribute a question.
+3. Post blog documentation: Ideally something visual, some written thoughts, and code. If you are struggling with your sketch and can't get things to work, put your energy into writing about what didn't work and what you did to try to solve it.
+
+## Mode of Instruction
+
+This course will be offered entirely online. We will meet on Zoom at our regularly scheduled time to share homework and to discuss the week's topics. Please feel free to reach out if you have any questions. These are unprecedented times, and I'm happy to discuss how I can make the class work for each of you. 
+
+## Class Recordings
+
+All class lectures will be recorded to accommodate students who miss class. Recordings will not be shared publicly and will not be available after the semester ends. Please reach out to me if you do not feel comfortable being recorded. 
+
+## Submitting Homework Assignments
+
+Assignments are due the **day before** class each week. Tentative work is preferred over work that is turned in late. 
+
+### Weekly Worksheet
+
+There are worksheets (linked below) to practice the concepts introduced in this course. You are expected to add links to your p5 sketches directly in these documents. Log in to your NYU account to access them.
+
+### Weekly Blog Post
+
+To submit all other assignments (i.e. your blog posts or other documentation), use [this homework form](https://docs.google.com/forms/d/e/1FAIpQLSfAi0AsvP9uThlifLJ0a5lBd2IhLbi_l8HQVZl1uPmkY4cDAA/viewform?usp=sf_link).
+
+Here is the spreadsheet with [everyone's responses](https://docs.google.com/spreadsheets/d/12rUbWnYGPtn-gRwx-u0wOmIDR_aboqfweA_t4uA2ZZY/edit#gid=1848555936).
+
+## Support
+
+If you find yourself struggling, there are many forms of support at ITP:
+
+- Look out for the residents' [office hours](https://itp.nyu.edu/help/in-person-help/office-hours/) and help sessions.
+- Visit [The Coding Lab](https://itp.nyu.edu/help/in-person-help/coding-lab/), a walk-up (and virtual) help desk for NYU students to get help with their code from ITP student mentors.
+- Post a question in the [ITP Discourse](https://discourse.itp.io/) in the **icm category, tagged with our section icm002**. Think of Discourse as an asynchronous Q&A forum for peer support for solving technical issues and trouble-shooting, as well as for archiving discussions long-term. As more questions accumulate over time, it will become a useful technical support resource for everyone. Feel free to answer other students' questions, too! 
+- Post a question in the **ITP/IMA Discord HELP-ITP #icm channel**. Think of Discord as chat. It’s a platform designed for synchronous connections and community messaging. If you need a question answered in real-time, consider posting here to chat with another student or resident who is currently online.
+- [Need help asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
+
+# Week 1
+
+* Before class:
+  - Sign up for a [Github Account](http://github.com).  You need it to edit this wiki page.
+  - Log into [a p5.js web editor account](http://alpha.editor.p5js.org) with your github account.
+* DO:
+  - Test yourself: [Complete this worksheet](https://docs.google.com/document/d/1-DST8Dp1va-El2nG-LIcVRrJq1fU9i0nmID1NOCfwdM/edit?usp=sharing). Our weekly worksheet become the basis for the next class. You must be logged in with your NYU account to access the worksheet.
+  - Create your own screen drawing: self-portrait, alien, monster, etc. Use 2D primitive shapes – `arc()`, `curve()`, `ellipse()`, `line()`, `point()`, `quad()`, `rect()`, `triangle()` – and basic color functions – `background()`, `colorMode()`, `fill()`, `noFill()`, `noStroke()`, `stroke()`. Remember to use `createCanvas()` to specify the dimensions of your window and wrap all of your code inside a `setup()` function. Here's a sample example: [Zoog](https://editor.p5js.org/mimiyin/sketches/SiMFwzSGS)
+  - Write a blog post about how computation applies to *your* interests.  This could be a subject you've studied, a job you've worked, a personal hobby, or a cause you care about.  What projects do you imagine making this term?  What projects do you love? (You can review and contribute to the [ICM Inspiration Wiki page](https://github.com/ITPNYU/ICM-2020-Code/wiki/Inspiration)). In the same post (or a new one), document the process of creating your sketch. What pitfalls did you run into? What could you not figure out how to do? How was the experience of using the web editor?  Did you post any issues to github?
+* READ AND WATCH:
+  - *Watch before homework:* [Videos 1.1 - 1.6](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) (~1h 15m) | *Watch after homework:* [Videos 2.1 - 2.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) (~30m) 
+    - If YouTube bothers you, ask Daniel Shiffman for a link to videos on Google Drive.
+  - If you prefer books, Chapters 1-3 of [Getting Started with p5.js](http://amzn.to/2ckixCW) cover the same material. Log into the NYU network [to read it for free](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728).
+* ASK
+      * Post at least 1 question on [Discourse](https://discourse.imany.io/) with the tag _creativecoding_ Please feel free to answer each other's questions. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
+
+
+### Add Your Homework
+
+* Boaty McBoatface -- [blog post](url to blog), [zoog](https://editor.p5js.org/mimiyin/sketches/SiMFwzSGS) -- any other comments
