@@ -51,10 +51,8 @@ If you find yourself struggling, remember that you have many forms of support th
 
 ### Class Notes
 
-* [Miro Board]()
-* Class Example 1 — []()
-* Class Example 2 — []()
-* Class Example 3 — []()
+* [Miro Board](https://miro.com/app/board/o9J_kmzuvhY=/)
+* Class Example 1 — [2D Primitives](https://editor.p5js.org/lisajamhoury/sketches/U45m3DbkB)
 
 ### Class Links
 
@@ -69,6 +67,7 @@ If you find yourself struggling, remember that you have many forms of support th
 * [Complete this worksheet](https://docs.google.com/document/d/19Ngk5oerB_mfEEsEZXjuGnmNCw-OZdQxG0YvYLcT5kw/edit?usp=sharing). You must be logged in with your NYU account to access the worksheet. 
 * Create your own screen drawing: self-portrait, alien, monster, etc. Use 2D primitive shapes – `arc()`, `curve()`, `ellipse()`, `line()`, `point()`, `quad()`, `rect()`, `triangle()` – and basic color functions – `background()`, `colorMode()`, `fill()`, `noFill()`, `noStroke()`, `stroke()`. Remember to use `createCanvas()` to specify the dimensions of your window and wrap all of your code inside a `setup()` function. Here's a sample example: [Zoog](https://editor.p5js.org/mimiyin/sketches/SiMFwzSGS)
 * Write a blog post about how computation applies to *your* interests. This could be a subject you've studied, a job you've worked, a personal hobby, or a cause you care about.  What projects do you imagine making this term?  What projects do you love? (You can review and contribute to the [ICM Inspiration Wiki page](https://github.com/ITPNYU/ICM-2020-Code/wiki/Inspiration)). In the same post (or a new one), document the process of creating your sketch. What pitfalls did you run into? What could you not figure out how to do? How was the experience of using the web editor?  Did you post any issues to github?
+* Submit your homework using [this form](https://forms.gle/bMNhZboi1CG9dEtA7). Assignments are due the night before (or at least an hour before) class starts.  
 
 ### Read / Watch for Next Class 
 
