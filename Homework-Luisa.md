@@ -1,20 +1,22 @@
-## Class Outlines and Assignments
-
-This is the wiki page for Luisa Pereira's Fall 2020 session of ICM-CODE
-
-[Syllabus Overview](https://github.com/ITPNYU/ICM-2020-Code)
+This is the wiki page for Luisa Pereira's Fall 2020 session of ICM-CODE. 
 
 Luisa's email: luisa.ph@nyu.edu 
 
-Office hours: sign up [here](https://calendar.google.com/calendar/selfsched?sstoken=UU1WMTVTeUQzVjhUfGRlZmF1bHR8NmJlYmZkZWU4NjRlMGEzMzg3NDA1NTNhODU2OTBmNTc)
+Office hours: sign up [here](https://calendar.google.com/calendar/selfsched?sstoken=UU1WMTVTeUQzVjhUfGRlZmF1bHR8NmJlYmZkZWU4NjRlMGEzMzg3NDA1NTNhODU2OTBmNTc).
 
-## Guidelines
+The syllabus overview shared by all sections can be found [here](https://github.com/ITPNYU/ICM-2020-Code).
 
-A big part of learning at ITP is learning from each other. So share your work and in exchange you'll get to see everyone else's!
+## Contents
+- Section Overview
+  - [Mode of Instruction](#mode-of-instruction)
+  - [Class Recordings](#class-recordings)
+  - [Homework Assignment Guidelines](#homework-assignments)
+  - [Support](#support)
+- Class Outlines and Assignments
+  - [Week 1. Introduction and Drawing](#Week-1-Introduction-and-Drawing)
 
-1. Do the assignment.
-2. Contribute a question.
-3. Post blog documentation: Ideally something visual, some written thoughts, and code. If you are struggling with your sketch and can't get things to work, put your energy into writing about what didn't work and what you did to try to solve it.
+
+
 
 ## Mode of Instruction
 
@@ -24,15 +26,25 @@ This course will be offered entirely online. We will meet on Zoom at our regular
 
 All class lectures will be recorded to accommodate students who miss class. Recordings will not be shared publicly and will not be available after the semester ends. Please reach out to me if you do not feel comfortable being recorded. 
 
-## Submitting Homework Assignments
+## Homework Assignments
+### Guidelines
+
+A big part of learning at ITP is learning from each other. So share your work and in exchange you'll get to see everyone else's!
+
+0. Practice by completing the weekly worksheet.
+1. Do the assignment.
+2. Contribute a question.
+3. Post blog documentation: Ideally something visual, some written thoughts, and code. If you are struggling with your sketch and can't get things to work, put your energy into writing about what didn't work and what you did to try to solve it.
+
+### How to Submit
 
 Assignments are due the **day before** class each week. Tentative work is preferred over work that is turned in late. 
 
-### Weekly Worksheet
+#### Weekly Worksheet
 
 There are worksheets (linked below) to practice the concepts introduced in this course. You are expected to add links to your p5 sketches directly in these documents. Log in to your NYU account to access them.
 
-### Weekly Blog Post
+#### Weekly Blog Post
 
 To submit all other assignments (i.e. your blog posts or other documentation), use [this homework form](https://docs.google.com/forms/d/e/1FAIpQLSfAi0AsvP9uThlifLJ0a5lBd2IhLbi_l8HQVZl1uPmkY4cDAA/viewform?usp=sf_link).
 
@@ -48,7 +60,8 @@ If you find yourself struggling, there are many forms of support at ITP:
 - Post a question in the **ITP/IMA Discord HELP-ITP #icm channel**. Think of Discord as chat. It’s a platform designed for synchronous connections and community messaging. If you need a question answered in real-time, consider posting here to chat with another student or resident who is currently online.
 - [Need help asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
 
-# Week 1: Introduction and Drawing
+# Class Outlines and Assignments
+## Week 1. Introduction and Drawing
 
 * BEFORE CLASS:
   - Sign up for a [Github Account](http://github.com).  You need it to edit the inspiration projects wiki page.
