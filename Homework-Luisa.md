@@ -1,5 +1,3 @@
-The syllabus overview shared by all sections can be found [here](https://github.com/ITPNYU/ICM-2020-Code).
-
 ## Contents
 - [Homework Guidelines](#homework-assignments)
 - [Getting Support](#support)
