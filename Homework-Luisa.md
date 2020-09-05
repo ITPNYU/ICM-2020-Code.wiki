@@ -1,33 +1,12 @@
-This is the wiki page for Luisa Pereira's Fall 2020 session of ICM-CODE. 
-
-Luisa's email: luisa.ph@nyu.edu 
-
-Office hours: sign up [here](https://calendar.google.com/calendar/selfsched?sstoken=UU1WMTVTeUQzVjhUfGRlZmF1bHR8NmJlYmZkZWU4NjRlMGEzMzg3NDA1NTNhODU2OTBmNTc).
-
 The syllabus overview shared by all sections can be found [here](https://github.com/ITPNYU/ICM-2020-Code).
 
 ## Contents
-- Section Overview
-  - [Mode of Instruction](#mode-of-instruction)
-  - [Class Recordings](#class-recordings)
-  - [Homework Assignment Guidelines](#homework-assignments)
-  - [Support](#support)
+- [Homework Guidelines](#homework-assignments)
+- [Getting Support](#support)
 - Class Outlines and Assignments
   - [Week 1. Introduction and Drawing](#Week-1-Introduction-and-Drawing)
 
-
-
-
-## Mode of Instruction
-
-This course will be offered entirely online. We will meet on Zoom at our regularly scheduled time to share homework and to discuss the week's topics. Please feel free to reach out if you have any questions. These are unprecedented times, and I'm happy to discuss how I can make the class work for each of you. 
-
-## Class Recordings
-
-All class lectures will be recorded to accommodate students who miss class. Recordings will not be shared publicly and will not be available after the semester ends. Please reach out to me if you do not feel comfortable being recorded. 
-
-## Homework Assignments
-### Guidelines
+## Guidelines
 
 A big part of learning at ITP is learning from each other. So share your work and in exchange you'll get to see everyone else's!
 
@@ -36,7 +15,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 2. Contribute a question.
 3. Post blog documentation: Ideally something visual, some written thoughts, and code. If you are struggling with your sketch and can't get things to work, put your energy into writing about what didn't work and what you did to try to solve it.
 
-### How to Submit
+## How to Submit
 
 Assignments are due the **day before** class each week. Tentative work is preferred over work that is turned in late. 
 
