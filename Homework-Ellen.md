@@ -10,7 +10,9 @@ Welcome to ICM Section 7's Wiki Page!
 
 ## ☆ Contacting Ellen
 
-Here is my calendar to sign up for [office hours - to be determined based on students' time zones](https://calendar.google.com/calendar/selfsched?sstoken=UUJBXzVpUFp3azhlfGRlZmF1bHR8MDk4NDA1OWMzNzEyMThhZjVkMTgzYWI3YmUxMWNmY2M), and my email is ellen.nickles@nyu.edu. You can also connect with me on the ITP/IMA Discord @Ellen (she/her).
+- My office hours are Wednesdays 8PM-10PM ET and Fridays 8AM-10AM ET. Here is my [calendar to sign up](https://calendar.google.com/calendar/selfsched?sstoken=UUJBXzVpUFp3azhlfGRlZmF1bHR8MDk4NDA1OWMzNzEyMThhZjVkMTgzYWI3YmUxMWNmY2M). 
+- My email is ellen.nickles@nyu.edu. 
+- You can also connect with me on the ITP/IMA Discord @Ellen (she/her).
 
 ## ☆ Guidelines
 
