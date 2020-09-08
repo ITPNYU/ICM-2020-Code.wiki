@@ -1,5 +1,10 @@
 # Week 1
 * RESOURCES FROM CLASS:
+   * [Miro Board](https://miro.com/app/board/o9J_klgUvjs=/)
+   * [One Perfect Cube](http://www.florianjenett.de/one-perfect-cube/)
+   * [Interaction of Color](https://www.google.com/search?q=interaction+of+color&source=lnms&tbm=isch&sa=X&ved=2ahUKEwjkkfLkk9rrAhXDoHIEHbO-Dv0Q_AUoAnoECDYQBA&biw=1041&bih=928) | [2, 3 or 4 colors?](https://editor.p5js.org/icm4.0/sketches/4MpL1NJtd)
+   * [Brilliance of Dwarf Fortress](https://www.nytimes.com/2011/07/24/magazine/the-brilliance-of-dwarf-fortress.html)
+   * [setup() versus draw()](https://editor.p5js.org/icm4.0/sketches/GnZwqV0S0)
 
 * SET UP:
    - Sign up for a [Github Account](http://github.com).  You need it to edit this wiki page.
