@@ -36,7 +36,7 @@
    * [Variables](https://github.com/ITPNYU/ICM-2020-Code/blob/master/weeks/02_animation.md)
 
 * TEST YOURSELF: 
-[Worksheet](https://docs.google.com/document/d/1mShOf99VIdJJ8g4fXuQZWAlDoPI7N8Rvd1vHjtlesmA/edit?usp=sharing) Post a url to your answers on the Google Doc.
+[Worksheet](https://docs.google.com/document/d/1uJEyJh6DIEl_WOzHZrZ_vOYiJ6bVC1DBKzShZYlO3gU/edit) Post a url to your answers on the Google Doc.
 
 * DO: 
    * Create a sketch that includes (all of these):
