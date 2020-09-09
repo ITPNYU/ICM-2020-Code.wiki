@@ -60,4 +60,4 @@
 
 
 #### Homework Links
-   * Boaty McBoatface -- [blog post](https://www.sydneymeyers.works/computational-media), [zoog]
+   * Boaty McBoatface -- [blog post](url to blog), [zoog]
