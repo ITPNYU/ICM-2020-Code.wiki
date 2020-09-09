@@ -26,3 +26,38 @@
 
 ### Add Your Homework
 * Boaty McBoatface -- [blog post](url to blog), [zoog](https://editor.p5js.org/mimiyin/sketches/SiMFwzSGS) -- any other comments
+
+
+***
+
+## Week 2
+
+* RESOURCES FROM CLASS:
+   * [Variables](https://github.com/ITPNYU/ICM-2020-Code/blob/master/weeks/02_animation.md)
+
+* TEST YOURSELF: 
+[Worksheet](https://docs.google.com/document/d/1mShOf99VIdJJ8g4fXuQZWAlDoPI7N8Rvd1vHjtlesmA/edit?usp=sharing) Post a url to your answers on the Google Doc.
+
+* DO: 
+Create a sketch that includes (all of these):
+  * One element controlled by the mouse.
+  * One element that changes over time, independently of the mouse.
+  * One element that is different every time you run the sketch.
+  * e.g. Try refactoring your Week 1 HW by removing all the hard-coded numbers except for createCanvas(). Have some of the elements follow the mouse. Have some move independently. Have some move at random. 
+  * e.g. Do the above but change color, alpha, and/or strokeWeight instead of position. 
+  * Or do something completely different!
+
+* WATCH, READ, RUN CODE:
+   * Videos
+      * Conditionals [3.1 - 3.4](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) ~1hr | [Get Code](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
+   * Getting Started with p5: 
+      * Read Chapters 5 (Response). | [Get Code](https://github.com/lmccart/gswp5.js-code)
+   * Go further with Transformations (Optional)
+      * [Video Tutorials](https://github.com/ITPNYU/ICM-2020-Code/blob/master/weeks/02_animation.md#tutorials-transformations)
+      * Getting Started with p5 Chapters 6 (Transformations) and 8.10-8.15 (More complex motion)
+* ASK
+      * Post at least 1 question on [Discourse](https://discourse.itp.io/c/icm/5/) with the tag _creativecoding_ Please feel free to answer each other's questions. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
+
+
+#### Homework Links
+   * Boaty McBoatface -- [blog post](https://www.sydneymeyers.works/computational-media), [zoog]
