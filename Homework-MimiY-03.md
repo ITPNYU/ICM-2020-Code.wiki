@@ -48,13 +48,12 @@
    * Or make something new!
 
 * WATCH, READ, RUN CODE:
-   * Videos
-      * Conditionals [3.1 - 3.4](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) ~1hr | [Get Code](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
-   * Getting Started with p5: 
-      * Read Chapters 5 (Response). | [Get Code](https://github.com/lmccart/gswp5.js-code)
+   * Watch Conditionals [3.1 - 3.4](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) ~1hr | [Get Code](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
+   * Getting Started with p5: Chapter 5 (Response). | [Get Code](https://github.com/lmccart/gswp5.js-code)
    * Go further with Transformations (Optional)
       * [Video Tutorials 9.1-9.3](https://github.com/ITPNYU/ICM-2020-Code/blob/master/weeks/02_animation.md#tutorials-transformations)
-      * Getting Started with p5 Chapters 6 (Transformations) and 8.10-8.15 (More complex motion)
+      * Getting Started with p5: Chapters 6 (Transformations) and 8.10-8.15 (More complex motion)
+
 * ASK
    * Post at least 1 question on [Discourse](https://discourse.itp.io/c/icm/5/) with the tag _creativecoding_ Please feel free to answer each other's questions. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
 
