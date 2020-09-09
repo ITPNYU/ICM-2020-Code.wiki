@@ -39,13 +39,13 @@
 [Worksheet](https://docs.google.com/document/d/1mShOf99VIdJJ8g4fXuQZWAlDoPI7N8Rvd1vHjtlesmA/edit?usp=sharing) Post a url to your answers on the Google Doc.
 
 * DO: 
-Create a sketch that includes (all of these):
-  * One element controlled by the mouse.
-  * One element that changes over time, independently of the mouse.
-  * One element that is different every time you run the sketch.
-  * e.g. Try refactoring your Week 1 HW by removing all the hard-coded numbers except for createCanvas(). Have some of the elements follow the mouse. Have some move independently. Have some move at random. 
-  * e.g. Do the above but change color, alpha, and/or strokeWeight instead of position. 
-  * Or do something completely different!
+   * Create a sketch that includes (all of these):
+      * 1 element controlled by the mouse.
+      * 1 element that changes over time, independent of the mouse.
+      * 1 element that is different every time you run the sketch.
+   * e.g. Try refactoring your Week 1 HW by removing all the hard-coded numbers except for createCanvas(). Have some of the elements follow the mouse. Have some move independently. Have some move at random. 
+   * e.g. Do the above but change color, alpha, and/or strokeWeight instead of position. 
+   * Or make something new!
 
 * WATCH, READ, RUN CODE:
    * Videos
