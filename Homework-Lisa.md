@@ -103,4 +103,8 @@ Or make something new!
 
 ### Read / Watch for Next Class 
 
-* 
+* Watch Conditionals [3.1 - 3.4](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) ~1hr | [Get Code](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
+* OR Read Getting Started with p5: Chapter 5 (Response). | [Get Code](https://github.com/lmccart/gswp5.js-code)
+* Go further with Transformations (Optional)
+   * [Video Tutorials 9.1-9.3](https://github.com/ITPNYU/ICM-2020-Code/blob/master/weeks/02_animation.md#tutorials-transformations)
+   * Getting Started with p5: Chapters 6 (Transformations) and 8.10-8.15 (More complex motion)
