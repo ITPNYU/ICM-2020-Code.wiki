@@ -75,3 +75,32 @@ If you find yourself struggling, remember that you have many forms of support th
 * Watch _after_ homework: [Videos 2.1 - 2.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) (~30m) 
 * (Optional) If YouTube bothers you, ask Daniel Shiffman for a link to videos on Google Drive.
 * (Optional) If you prefer books, Chapters 1-3 of [Getting Started with p5.js](http://amzn.to/2ckixCW) cover the same material. Log into the NYU network [to read it for free](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728).
+
+## Week 2 — Sept 11, 2020
+
+### Class Notes
+
+* [Miro Board]()
+* Class Example 1 — []()
+
+### Class Links
+
+* [p5 Learn — Curves](https://p5js.org/learn/curves.html)
+* [Class 2 Resources—Variables](/weeks/02_animation.md)
+
+### Assignments 
+* [Complete this worksheet](https://docs.google.com/document/d/12Y2b1JqLZHLYAMEt_OdmfZVtrTNgwvK31eiw5uqJN7A/edit?usp=sharing). You must be logged in with your NYU account to access the worksheet. 
+* Create a sketch that includes (all of these):
+   * 1 element controlled by the mouse.
+   * 1 element that changes over time, independent of the mouse.  
+   * 1 element that is different every time you run the sketch.
+   * e.g. Try refactoring your Week 1 HW by removing all the hard-coded numbers except for createCanvas(). Have some of the elements follow the mouse. Have some move independently. Have some move at random.
+   * e.g. Do the above but change color, alpha, and/or strokeWeight instead of position.
+Or make something new!
+* Write a blog post documenting your work. 
+* Submit your homework using [this form](https://forms.gle/bMNhZboi1CG9dEtA7). Assignments are due the night before (or at least an hour before) class starts.  
+* Add your question (or a separate question) to [Discourse](https://discourse.itp.io/c/icm/5/) with the tag _creativecoding_. Please feel free to answer each other's questions. [Need help asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
+
+### Read / Watch for Next Class 
+
+* 
