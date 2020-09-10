@@ -70,6 +70,9 @@ If you find yourself struggling, there are many forms of support at ITP:
 ## Week 2. Animation: Variables
 * RESOURCES FROM CLASS:
    * [Variables](https://github.com/ITPNYU/ICM-2020-Code/blob/master/weeks/02_animation.md)
+   * [Let vs var](https://www.youtube.com/watch?v=q8SHaDQdul0&feature=youtu.be)
+   * [Code from class](https://editor.p5js.org/luisa/sketches/aI5S1keIm): place smiley at a random x position, then move it towards the right.
+   * [Code from after class](https://editor.p5js.org/luisa/sketches/NnnP1DRTw): answer to the question "how to delay the start of an animation?"
 
 * TEST YOURSELF: 
 [Worksheet](https://docs.google.com/document/d/1bChCnXQwcddVfXHU03IXNyPCEhcXKKSGtBTJt6SJVE8/edit?usp=sharing). Post a url to your answers on the Google Doc.
@@ -91,4 +94,4 @@ If you find yourself struggling, there are many forms of support at ITP:
       * Getting Started with p5: Chapters 6 (Transformations) and 8.10-8.15 (More complex motion)
 
 * ASK
-   * Post at least 1 question on [Discourse](https://discourse.itp.io/c/icm/5/) with the tag _creativecoding_ Please feel free to answer each other's questions. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
+   * Post at least 1 question on [Discourse](https://discourse.itp.io/c/icm/5/) with the tag _icm002_ Please feel free to answer each other's questions. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
