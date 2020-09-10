@@ -56,7 +56,8 @@ Meeting Wednesday, September 9 @ 8:00PM - 10:30PM EST
 - [ITP/IMA Code of Conduct](https://github.com/ITPNYU/ITP-IMA-Code-of-Conduct)
 - [Week 1 Curriculum Outline](https://github.com/ITPNYU/ICM-2020-Code/blob/master/weeks/01_intro.md)
 - [p5.js Reference](https://p5js.org/reference/)
-- ...more to be added!
+- [Our Miro Board](https://miro.com/app/board/o9J_km4d81w=/)
+- [My first sketch](https://editor.p5js.org/enickles/sketches/ASzgEiPs7) 
 
 ### 🏗 Set Up
 
