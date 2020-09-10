@@ -3,7 +3,7 @@
 - [Getting Support](#support)
 - Class Outlines and Assignments
   - [Week 1. Introduction and Drawing](#Week-1-Introduction-and-Drawing)
-  - [Week 2. Variables and Animation](#Week-2-Variables-and-Animation)
+  - [Week 2. Animation: Variables](#Week-2-Animation-Variables)
 
 ## Guidelines
 
@@ -67,7 +67,7 @@ If you find yourself struggling, there are many forms of support at ITP:
 * ASK:
     * Post at least 1 question on [Discourse](https://discourse.itp.io/) tagged with our section _icm002_. Please feel free to answer each other's questions. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
 
-## Week 2. Variables and Animation
+## Week 2. Animation: Variables
 * RESOURCES FROM CLASS:
    * [Variables](https://github.com/ITPNYU/ICM-2020-Code/blob/master/weeks/02_animation.md)
 
