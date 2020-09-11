@@ -80,13 +80,21 @@ If you find yourself struggling, remember that you have many forms of support th
 
 ### Class Notes
 
-* [Miro Board]()
-* Class Example 1 — []()
+* Class Example 1 — [Arcs](https://editor.p5js.org/lisajamhoury/sketches/ut1Q_Hzyt)
+* Class Example 2 — [Curves with mouse](https://editor.p5js.org/lisajamhoury/sketches/lt7eb9gDe)
+* Class Example 3 — [Curves with GUI](https://editor.p5js.org/lisajamhoury/sketches/WHhxox0rv)
+* Class Example 4 — [Curve vertex simple](https://editor.p5js.org/lisajamhoury/sketches/FobB1jeVZ) | Rounded half circle example
+* Class Example 5 — [Curve vertex with GUI](https://editor.p5js.org/lisajamhoury/sketches/WErNZvBFs) | Rounded half circle with GUI
+* Class Example 6 — [p5 Variables, mouse, random, width, height](https://editor.p5js.org/lisajamhoury/sketches/cIC4krnzH)
+* Class Example 7 — [Custom variables, map()](https://editor.p5js.org/lisajamhoury/sketches/oiTLOO0mM)
+* Class Example 8 — [Translations — translate, rotate, scale](https://editor.p5js.org/lisajamhoury/sketches/02LFrC1RE)
 
 ### Class Links
 
 * [p5 Learn — Curves](https://p5js.org/learn/curves.html)
 * [Class 2 Resources—Variables](/weeks/02_animation.md)
+* [Dat.gui](https://github.com/dataarts/dat.gui) | Book office hours if you'd like help with this!
+* [Computer Grass Is Natural Grass](https://www.atariarchives.org/artist/sec5.php)
 
 ### Assignments 
 * [Complete this worksheet](https://docs.google.com/document/d/12Y2b1JqLZHLYAMEt_OdmfZVtrTNgwvK31eiw5uqJN7A/edit?usp=sharing). You must be logged in with your NYU account to access the worksheet. 
