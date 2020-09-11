@@ -94,6 +94,7 @@ If you find yourself struggling, remember that you have many forms of support th
 * [p5 Learn — Curves](https://p5js.org/learn/curves.html)
 * [Class 2 Resources—Variables](/weeks/02_animation.md)
 * [Dat.gui](https://github.com/dataarts/dat.gui) | Book office hours if you'd like help with this!
+* [Coding Train 9.22: Custom Shapes](https://www.youtube.com/watch?v=76fiD5DvzeQ)
 * [Computer Grass Is Natural Grass](https://www.atariarchives.org/artist/sec5.php)
 
 ### Assignments 
