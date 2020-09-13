@@ -27,6 +27,7 @@
 ### Add Your Homework
 * Boaty McBoatface -- [blog post](url to blog), [zoog](https://editor.p5js.org/mimiyin/sketches/SiMFwzSGS) -- any other comments
 * Nick Parisi -- [ICM- Week #1](http://wp.nyu.edu/spacethewhale/icm-week-1/), [ROBO ME](https://editor.p5js.org/NParisi/sketches/DRrY6bwTy)
+* Shannon Hu -- [ICM Week-1 Blog] (https://wp.nyu.edu/shannonhu/icm-week-1-blog/), [:o] (https://editor.p5js.org/shannonhu96/sketches/nZzWWzXsF)
 
 
 ***
