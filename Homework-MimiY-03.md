@@ -34,7 +34,7 @@
 * Kyungah Kim -- [self-portrait]https://editor.p5js.org/kyungahkimitp/sketches/7LPst7pHB  / [week1 blog]https://www.kyungahkimitp.com/intro-to-comp-media/blog-post-title-one-ylsbk
 * Casta Zhu -- [ICM-Week1-blogpost](http://castazhu.com/icm-week-1/) ლ(╹◡╹ლ)(tbc)
 * Jingyuan Li -- [ICM-Week1-blogpost] (https://www.jingyuan-lee.com/intro-to-comp-media)
-* Stephanie Chen -- [ICM-Week1-Blog](https://stephaniechenitp.com/2020/09/13/icm-week1/),[ME](https://editor.p5js.org/stephaniechen55/sketches/WTmep8Zjk)
+* Stephanie Chen -- [ICM-Week1-Blog](https://stephaniechenitp.com/2020/09/13/icm-week1/), [ME](https://editor.p5js.org/stephaniechen55/sketches/WTmep8Zjk)
 ***
 
 ## Week 2
