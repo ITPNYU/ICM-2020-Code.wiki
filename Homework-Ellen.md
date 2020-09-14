@@ -77,7 +77,7 @@ Meeting Wednesday, September 9 @ 8:00PM - 10:30PM ET
 
 ### 👉 Assignment
 
-- Test yourself: [complete this worksheet](https://docs.google.com/document/d/1g9oe5GZz4NWfG0IhXGyNJFibwr7GIwjX-luUVxlOpNg/edit?usp=sharing) (NYU login required).
+- Test yourself: [complete Worksheet 1](https://docs.google.com/document/d/1g9oe5GZz4NWfG0IhXGyNJFibwr7GIwjX-luUVxlOpNg/edit?usp=sharing) (NYU login required).
 - Create your own p5 screen drawing: a self-portrait, [alien](https://editor.p5js.org/mimiyin/sketches/SiMFwzSGS), cyborg, etc.
   - Use 2D primitive shapes: `arc()`, `curve()`, `ellipse()`, `line()`, `point()`, `quad()`, `rect()`, `triangle()`
   - Also use basic color functions: `background()`, `colorMode()`, `fill()`, `noFill()`, `noStroke()`, `stroke()`.
@@ -104,6 +104,14 @@ Meeting Monday, September 14 @ 8:00PM - 10:30PM ET
     - [Getting Started with p5.js](https://bobcat.library.nyu.edu/primo-explore/search?query=any,contains,getting%20started%20with%20p5.js&tab=all&search_scope=all&sortby=date&vid=NYU&facet=frbrgroupid,include,655886890&lang=en_US&mode=basic&offset=0): Chapter 4: Variables, examples 4-1 to 4-4, and Robot 2 at the end of the chapter & Chapter 5 Response, examples 5-1 to 5-9 (example 5-8 helps with worksheet question 6)
 - For next week's topic, Conditionals: [Videos 3.1 - 3.4](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) (~1 hr)
 - Code examples: [The Coding Train](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js) and [Getting Started with p5.js](https://github.com/lmccart/gswp5.js-code)
+- (Optional) Going further with Transformations
+  - [Video 9.1](https://www.youtube.com/watch?v=o9sgjuh-CBM&feature=youtu.be): `translate()`, `rotate()`, `push()`, `pop()` (~23 min)
+  - [Video 9.2](https://www.youtube.com/watch?v=pkHZTWOoTLM&feature=youtu.be): `scale()` (~8 min)
+  - [Video 9.3](https://www.youtube.com/watch?v=IVMvq9rd8dA&feature=youtu.be): more on `push()`, `pop()` (~8 min)
+  - Allison Parrish's tutorial on [Transformations](https://creative-coding.decontextualize.com/transformations-and-functions/) 
+  - [Getting Started with p5.js](https://bobcat.library.nyu.edu/primo-explore/search?query=any,contains,getting%20started%20with%20p5.js&tab=all&search_scope=all&sortby=date&vid=NYU&facet=frbrgroupid,include,655886890&lang=en_US&mode=basic&offset=0): Chapter 6, Translate,  Rotate, Scale
+  - [p5 sketch example](https://editor.p5js.org/enickles/sketches/AG1qUgCeq) illustrating `translate()` and `rotate()`
+  - [Carrie Wang's](https://carriesijiawang.com) Spiraling Square Using Translate and Rotate: [Video Tutorial](https://player.vimeo.com/video/434561357?dnt=1&amp;app_id=122963) and [Code](https://editor.p5js.org/re7l/sketches/UqIzTcnB0)
 
 ### 👉 Assignment
 
