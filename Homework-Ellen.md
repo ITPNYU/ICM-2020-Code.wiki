@@ -49,9 +49,9 @@ If you find yourself struggling, there are many forms of support at ITP:
 
 ## ☆ Week 1 Introduction & Drawing
 
-Meeting Wednesday, September 9 @ 8:00PM - 10:30PM EST
+Meeting Wednesday, September 9 @ 8:00PM - 10:30PM ET
 
-### 📚 Resources from Class
+### 📚 Resources
 
 - [ITP/IMA Code of Conduct](https://github.com/ITPNYU/ITP-IMA-Code-of-Conduct)
 - [Week 1 Curriculum Outline](https://github.com/ITPNYU/ICM-2020-Code/blob/master/weeks/01_intro.md)
@@ -72,7 +72,7 @@ Meeting Wednesday, September 9 @ 8:00PM - 10:30PM EST
   - Chapters 1-3 of [_Getting Started with p5.js_](https://bobcat.library.nyu.edu/primo-explore/search?query=any,contains,getting%20started%20with%20p5.js&tab=all&search_scope=all&sortby=date&vid=NYU&facet=frbrgroupid,include,655886890&lang=en_US&mode=basic&offset=0) (read for free) also covers the concepts. Note: It was written several years ago so some aspects--but not the general ideas--might be out of date.
 - After the assignment, watch [Videos 2.1 - 2.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) (~30 min) for the next class.
 - Code examples:
-  - The Coding Train videos [Originals](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js) | [2020 Updates](https://editor.p5js.org/jht1493/collections/2R1Sx-_K0n)
+  - The Coding Train [Originals](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js) | [2020 Updates](https://editor.p5js.org/jht1493/collections/2R1Sx-_K0n)
   - _Getting Started with p5.js_ [Originals](https://github.com/lmccart/gswp5.js-code) | [2020 Updates](https://editor.p5js.org/jht1493/collections/P5w9v1xsq)
 
 ### 👉 Assignment
@@ -85,3 +85,34 @@ Meeting Wednesday, September 9 @ 8:00PM - 10:30PM EST
 - Write a blog post, and submit it using the [homework form](https://docs.google.com/forms/d/e/1FAIpQLSfqBrAT3C_HOylXlkeaR5_WICzvADqZ_XBlmG7C-_Lqiq1-Sw/viewform).
   - Include a link to your p5 screen drawing. Document the process of creating your sketch. What challenges did you encounter? What could you not figure out how to do?
   - In the same post, describe how computation applies to _your_ interests. This could be a subject you've studied, a job you've worked, a personal hobby, or a cause you care about. What projects do you imagine making this term? What projects do you love? Feel free to review and contribute to the [ICM Inspiration Wiki page](https://github.com/ITPNYU/ICM-2020-Code/wiki/Inspiration).
+
+## ☆ Week 2 Animation: Variables
+
+Meeting Monday, September 14 @ 8:00PM - 10:30PM ET
+
+### 📚Resources
+
+- [Week 2 Curriculum Outline](https://github.com/ITPNYU/ICM-2020-Code/blob/master/weeks/02_animation.md)
+- [Our Miro Board](https://miro.com/app/board/o9J_km4d81w=/)
+
+### 📺 Watch / Read
+
+- For the assignment:
+  - [Videos map() 2.4 and random() 2.5](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) (~20 min)
+  - For review plus some extra tips:
+    - Allison Parrish's tutorial, see [Expressions and Variables](https://creative-coding.decontextualize.com/expressions-variables-and-loops/) (the section on Repetition with Variation previews Loops)
+    - [Getting Started with p5.js](https://bobcat.library.nyu.edu/primo-explore/search?query=any,contains,getting%20started%20with%20p5.js&tab=all&search_scope=all&sortby=date&vid=NYU&facet=frbrgroupid,include,655886890&lang=en_US&mode=basic&offset=0): Chapter 4: Variables, examples 4-1 to 4-4, and Robot 2 at the end of the chapter & Chapter 5 Response, examples 5-1 to 5-9 (example 5-8 helps with worksheet question 6)
+- For next week's topic, Conditionals: [Videos 3.1 - 3.4](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) (~1 hr)
+- Code examples: [The Coding Train](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js) and [Getting Started with p5.js](https://github.com/lmccart/gswp5.js-code)
+
+### 👉 Assignment
+
+- Test yourself: [complete Worksheet 2](https://docs.google.com/document/d/1SwjT3xPPQun48LeWNlIBIUypq-i0kyChpvuH0h6Oi_M/edit).
+- Create a sketch that includes all of these and write about it in a blog post:
+  - One element controlled by the mouse.
+  - One element that changes over time, independently of the mouse.
+  - One element that is different every time you run the sketch.
+- For example:
+  - You could try refactoring your Week 1 homework by removing all the hard-coded numbers except for `createCanvas()`. Have some of the elements follow the mouse. Have some move independently. Have some move at random.
+  - Or you could do the above but change color, alpha, and/or strokeWeight instead of position.
+  - Or do something completely different!
