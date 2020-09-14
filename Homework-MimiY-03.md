@@ -33,6 +33,7 @@
 * Michael Zhou -- [ICM-Week1-Blog](https://www.michaelzhou.news/icm/week-1), [OvO](https://editor.p5js.org/MichaelZ/sketches/O_Y7TYxVS)
 * Kyungah Kim -- [self-portrait]https://editor.p5js.org/kyungahkimitp/sketches/7LPst7pHB  / [week1 blog]https://www.kyungahkimitp.com/intro-to-comp-media/blog-post-title-one-ylsbk
 * Casta Zhu -- [ICM-Week1-blogpost](http://castazhu.com/icm-week-1/) ლ(╹◡╹ლ)(tbc)
+* Jingyuan Li -- [ICM-Week1-blogpost] (https://www.jingyuan-lee.com/intro-to-comp-media)
 ***
 
 ## Week 2
