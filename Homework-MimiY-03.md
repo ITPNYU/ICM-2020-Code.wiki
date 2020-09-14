@@ -36,7 +36,7 @@
 * Jingyuan Li -- [ICM-Week1-blogpost] (https://www.jingyuan-lee.com/intro-to-comp-media)
 * Stephanie Chen -- [ICM-Week1-Blog](https://stephaniechenitp.com/2020/09/13/icm-week1/), [ME](https://editor.p5js.org/stephaniechen55/sketches/WTmep8Zjk)
 
-Charlin Wu - [week 1 blog](charlinwu.com/itp-garden-icm), [$$$$](https://editor.p5js.org/CharlinWu/sketches/8eQVYxSON)
+*Charlin Wu - [week 1 blog](charlinwu.com/itp-garden-icm), [$$$$](https://editor.p5js.org/CharlinWu/sketches/8eQVYxSON)
 
 ## Week 2
 
