@@ -29,7 +29,7 @@
 * Nick Parisi -- [ICM- Week #1](http://wp.nyu.edu/spacethewhale/icm-week-1/), [ROBO ME](https://editor.p5js.org/NParisi/sketches/DRrY6bwTy)
 * Shannon Hu -- [ICM Week-1 Blog](https://wp.nyu.edu/shannonhu/icm-week-1-blog/), [:o](https://editor.p5js.org/shannonhu96/sketches/nZzWWzXsF)
 * Marcel Wang -- [ICM-WEEK1-BLOG](https://wp.nyu.edu/marcelblog/computational-media/), [-_^](https://editor.p5js.org/yiranwang/sketches/CnOwzdRHC)
-* Zack Kampf -- [Week 1](www.kampfz.com/icm/2020/9/13/week-1), [Mouse Ears](https://editor.p5js.org/zsk236/sketches/JusNk5bwg)
+* Zack Kampf -- [Week 1](http://www.kampfz.com/icm/2020/9/13/week-1), [Mouse Ears](https://editor.p5js.org/zsk236/sketches/JusNk5bwg)
 * Michael Zhou -- [ICM-Week1-Blog](https://www.michaelzhou.news/icm/week-1), [OvO](https://editor.p5js.org/MichaelZ/sketches/O_Y7TYxVS)
 * Kyungah Kim -- [self-portrait](https://editor.p5js.org/kyungahkimitp/sketches/7LPst7pHB)  / [week1 blog](https://www.kyungahkimitp.com/intro-to-comp-media/blog-post-title-one-ylsbk)
 * Casta Zhu -- [ICM-Week1-blogpost](http://castazhu.com/icm-week-1/) ლ(╹◡╹ლ)(tbc)
