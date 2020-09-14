@@ -109,7 +109,7 @@ Meeting Monday, September 14 @ 8:00PM - 10:30PM ET
   - [Video 9.2](https://www.youtube.com/watch?v=pkHZTWOoTLM&feature=youtu.be): `scale()` (~8 min)
   - [Video 9.3](https://www.youtube.com/watch?v=IVMvq9rd8dA&feature=youtu.be): more on `push()`, `pop()` (~8 min)
   - Allison Parrish's tutorial on [Transformations](https://creative-coding.decontextualize.com/transformations-and-functions/) 
-  - [Getting Started with p5.js](https://bobcat.library.nyu.edu/primo-explore/search?query=any,contains,getting%20started%20with%20p5.js&tab=all&search_scope=all&sortby=date&vid=NYU&facet=frbrgroupid,include,655886890&lang=en_US&mode=basic&offset=0): Chapter 6, Translate,  Rotate, Scale
+  - [Getting Started with p5.js](https://bobcat.library.nyu.edu/primo-explore/search?query=any,contains,getting%20started%20with%20p5.js&tab=all&search_scope=all&sortby=date&vid=NYU&facet=frbrgroupid,include,655886890&lang=en_US&mode=basic&offset=0): Chapter 6 on Translate,  Rotate, Scale
   - [p5 sketch example](https://editor.p5js.org/enickles/sketches/AG1qUgCeq) illustrating `translate()` and `rotate()`
   - [Carrie Wang's](https://carriesijiawang.com) Spiraling Square Using Translate and Rotate: [Video Tutorial](https://player.vimeo.com/video/434561357?dnt=1&amp;app_id=122963) and [Code](https://editor.p5js.org/re7l/sketches/UqIzTcnB0)
 
