@@ -67,3 +67,4 @@
 
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog]
+Charlin Wu - [week 1 blog](charlinwu.com/itp-garden-icm), [$$$$](https://editor.p5js.org/CharlinWu/sketches/8eQVYxSON)
