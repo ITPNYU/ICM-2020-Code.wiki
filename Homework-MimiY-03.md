@@ -2,6 +2,7 @@
 
 * RESOURCES FROM CLASS:
    * [Variables](https://github.com/ITPNYU/ICM-2020-Code/blob/master/weeks/02_animation.md)
+   * [p5 Variables](https://editor.p5js.org/icm4.0/sketches/x-Upyhfb8)
    * [Responsive Rectangle](https://editor.p5js.org/icm4.0/sketches/79s0JBAKd)
    * [Miro Board](https://miro.com/app/board/o9J_klAXgvQ=/)
 
