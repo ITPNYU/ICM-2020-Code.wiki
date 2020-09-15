@@ -94,6 +94,10 @@ Meeting Monday, September 14 @ 8:00PM - 10:30PM ET
 
 - [Week 2 Curriculum Outline](https://github.com/ITPNYU/ICM-2020-Code/blob/master/weeks/02_animation.md)
 - [Our Miro Board](https://miro.com/app/board/o9J_km4d81w=/)
+- p5 Demo Sketches:
+  - [Move a circle with random size](https://editor.p5js.org/enickles/sketches/6u7lNqTfa) 
+  - [Responsive rectangle](https://editor.p5js.org/enickles/sketches/Cj4kgHEUe)
+  - [Underwater bubble (conditionals preview)](https://editor.p5js.org/enickles/sketches/VZDdmbg3_)
 
 ### 📺 Watch / Read
 
