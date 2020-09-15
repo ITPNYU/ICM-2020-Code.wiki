@@ -31,3 +31,4 @@
 * Weiwei Zhou -- [ICM WEEK 1 ](https://wp.nyu.edu/tischschoolofthearts-weiweizzz/week-3/)
 * Zhaozhi Liu -- [ICM WEEK 1 ](https://wp.nyu.edu/tischschoolofthearts-joelzz1995/week-1/)
 * Lilo(Liraz Primo) -- [ICM WEEK 1](https://lirazpprimo.wixsite.com/lilosblog/post/first-week-setup-and-draw-2-3-or-4-colors)
+* Todd Whitney -- [Blog Post](https://wp.nyu.edu/itptodd/week-one-selfie/), [Self Portrait](https://editor.p5js.org/raretodd/sketches/dwqMGncux)
