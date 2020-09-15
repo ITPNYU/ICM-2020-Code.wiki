@@ -3,6 +3,7 @@
 * RESOURCES FROM CLASS:
    * [Variables](https://github.com/ITPNYU/ICM-2020-Code/blob/master/weeks/02_animation.md)
    * [Responsive Rectangle](https://editor.p5js.org/icm4.0/sketches/79s0JBAKd)
+   * [Miro Board](https://miro.com/app/board/o9J_klAXgvQ=/)
 
 * TEST YOURSELF: 
 [Worksheet](https://docs.google.com/document/d/1uJEyJh6DIEl_WOzHZrZ_vOYiJ6bVC1DBKzShZYlO3gU/edit) Post a url to your answers on the Google Doc.
