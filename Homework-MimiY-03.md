@@ -38,6 +38,7 @@
 * Charlin Wu - [week 1 blog](http://charlinwu.com/itp-garden-icm), [$$$$](https://editor.p5js.org/CharlinWu/sketches/8eQVYxSON)
 * Jung Huh -- [ICM-Week1-Blog](http://junghuh.com/itp-blog-intro-comp-media-1/), [JUNG](https://editor.p5js.org/jhuh3226/sketches/2Cpk2Gnyp)
 * Rachel Wang -- [ICM Week-1 Blog](https://wp.nyu.edu/tischschoolofthearts-rachelyiranitpblog/2020/09/14/003icm-week-1/)
+* Rebecca Melman -- [ICM WEEK 1 ](https://rebeccamelman1.wixsite.com/itpblog/post/week-1-1)
 
 ## Week 2
 
