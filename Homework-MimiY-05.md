@@ -29,3 +29,4 @@
 * Wasif Hyder -- [Self Portrait](https://www.notion.so/wasifhyder/Assignment-1-Self-Portrait-10284f007f6d4278a50165fa3a184c6c), [How Computation Applies to my Interests](https://www.notion.so/wasifhyder/How-Computation-Applies-to-my-Interests-14e26f3ce67e40349c88b10b09accb03)
 * Morgan Chen -- [Blog Post](https://chenmdesign.com/itpblog/?p=108), [vampira](https://editor.p5js.org/princemorgan/sketches/8jjFmFmm1)
 * Weiwei Zhou -- [ICM WEEK 1 ](https://wp.nyu.edu/tischschoolofthearts-weiweizzz/week-3/)
+* Zhaozhi Liu -- [ICM WEEK 1 ](https://wp.nyu.edu/tischschoolofthearts-joelzz1995/week-1/)
