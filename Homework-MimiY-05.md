@@ -30,4 +30,4 @@
 * Morgan Chen -- [Blog Post](https://chenmdesign.com/itpblog/?p=108), [vampira](https://editor.p5js.org/princemorgan/sketches/8jjFmFmm1)
 * Weiwei Zhou -- [ICM WEEK 1 ](https://wp.nyu.edu/tischschoolofthearts-weiweizzz/week-3/)
 * Zhaozhi Liu -- [ICM WEEK 1 ](https://wp.nyu.edu/tischschoolofthearts-joelzz1995/week-1/)
-* Lilo(Liraz Primo) -- [ICM WEEK 1] (https://lirazpprimo.wixsite.com/lilosblog/post/first-week-setup-and-draw-2-3-or-4-colors)
+* Lilo(Liraz Primo) -- [ICM WEEK 1](https://lirazpprimo.wixsite.com/lilosblog/post/first-week-setup-and-draw-2-3-or-4-colors)
