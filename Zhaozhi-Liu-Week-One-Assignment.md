@@ -1,1 +1,0 @@
-https://wp.nyu.edu/tischschoolofthearts-joelzz1995/week-1/
