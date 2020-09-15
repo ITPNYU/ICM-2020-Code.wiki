@@ -40,6 +40,7 @@
 * Rachel Wang -- [ICM Week-1 Blog](https://wp.nyu.edu/tischschoolofthearts-rachelyiranitpblog/2020/09/14/003icm-week-1/)
 * Rebecca Melman -- [ICM WEEK 1 ](https://rebeccamelman1.wixsite.com/itpblog/post/week-1-1)
 * Qiuyu Guo -- [ICM WEEK1](https://www.qiuyuu.com/post/icm-week1)
+* Keunjung Bae -- [ICM Week01](https://editor.p5js.org/kjbae0101/sketches/cMnD691lS)/ [blog](http://www.keunjungbae.com/2020/09/15/icm-week01-self-portrait/)
 
 ## Week 2
 
