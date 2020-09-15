@@ -32,7 +32,7 @@
 * Zack Kampf -- [Week 1](http://www.kampfz.com/icm/2020/9/13/week-1), [Mouse Ears](https://editor.p5js.org/zsk236/sketches/JusNk5bwg)
 * Michael Zhou -- [ICM-Week1-Blog](https://www.michaelzhou.news/icm/week-1), [OvO](https://editor.p5js.org/MichaelZ/sketches/O_Y7TYxVS)
 * Kyungah Kim -- [self-portrait](https://editor.p5js.org/kyungahkimitp/sketches/7LPst7pHB)  / [week1 blog](https://www.kyungahkimitp.com/intro-to-comp-media/blog-post-title-one-ylsbk)
-* Casta Zhu -- [ICM-Week1-blogpost](http://castazhu.com/icm-week-1/) ლ(╹◡╹ლ)(tbc)
+* Casta Zhu -- [ICM-Week1-blogpost](http://castazhu.com/icm-week-1/),[ ლ(╹◡╹ლ)](https://editor.p5js.org/CastaZ/sketches/kC7EkOBlJ)
 * Jingyuan Li -- [ICM-Week1-blogpost] (https://www.jingyuan-lee.com/intro-to-comp-media)
 * Stephanie Chen -- [ICM-Week1-Blog](https://stephaniechenitp.com/2020/09/13/icm-week1/), [ME](https://editor.p5js.org/stephaniechen55/sketches/WTmep8Zjk)
 * Charlin Wu - [week 1 blog](http://charlinwu.com/itp-garden-icm), [$$$$](https://editor.p5js.org/CharlinWu/sketches/8eQVYxSON)
