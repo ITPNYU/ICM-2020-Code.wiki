@@ -37,6 +37,7 @@
 * Stephanie Chen -- [ICM-Week1-Blog](https://stephaniechenitp.com/2020/09/13/icm-week1/), [ME](https://editor.p5js.org/stephaniechen55/sketches/WTmep8Zjk)
 * Charlin Wu - [week 1 blog](http://charlinwu.com/itp-garden-icm), [$$$$](https://editor.p5js.org/CharlinWu/sketches/8eQVYxSON)
 * Jung Huh -- [ICM-Week1-Blog](http://junghuh.com/itp-blog-intro-comp-media-1/), [JUNG](https://editor.p5js.org/jhuh3226/sketches/2Cpk2Gnyp)
+* Rachel Wanh -- [ICM Week-1 Blog](https://wp.nyu.edu/tischschoolofthearts-rachelyiranitpblog/2020/09/14/003icm-week-1/)
 
 ## Week 2
 
