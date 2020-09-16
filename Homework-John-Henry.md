@@ -7,6 +7,7 @@ Welcome to ICM Section 1's Wiki Page!
 - [Submitting Homework Assignments](#-submitting-homework-assignments)
 - [Support](#-support)
 - [Week 1 Introduction and Drawing](#-week-1-introduction--drawing)
+- [Week 2 Animation: Variables](#-week-2-animation--variables)
 
 ## ☆ Contacting John Henry
 
@@ -83,3 +84,47 @@ Meeting Wednesday, September 9 @ 8:00PM - 10:30PM EST
 - Write a blog post, and submit it using the [homework form](https://docs.google.com/forms/d/1BSL4FSMtIlsRzz6Gs6nO5ioPYzT0RXhBjw9SKtkH-jA).
   - Include a link to your p5 screen drawing. Document the process of creating your sketch. What challenges did you encounter? What could you not figure out how to do?
   - In the same post, describe how computation applies to _your_ interests. This could be a subject you've studied, a job you've worked, a personal hobby, or a cause you care about. What projects do you imagine making this term? What projects do you love? Feel free to review and contribute to the [ICM Inspiration Wiki page](https://github.com/ITPNYU/ICM-2020-Code/wiki/Inspiration).
+
+## ☆ Week 2 Animation: Variables
+
+Meeting Wednesday, September 16 @ 8:00PM - 10:30PM ET
+
+### 📚Resources
+
+- [Week 2 Curriculum Outline](https://github.com/ITPNYU/ICM-2020-Code/blob/master/weeks/02_animation.md)
+- [Week 2 Slides](https://docs.google.com/presentation/d/1BRU1Jg2RgKilZrcoIW64hAaMMD_DxibrZMwbHKKYJ-Q/edit)
+- p5 Demo Sketches:
+  - [Move a circle with random size](https://editor.p5js.org/enickles/sketches/6u7lNqTfa)
+  - [Responsive rectangle](https://editor.p5js.org/enickles/sketches/Cj4kgHEUe)
+  - [Underwater bubble (conditionals preview)](https://editor.p5js.org/enickles/sketches/VZDdmbg3_)
+
+### 📺 Watch / Read
+
+- For the assignment:
+  - [Videos map() 2.4 and random() 2.5](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) (~20 min)
+  - For review plus some extra tips:
+    - Allison Parrish's tutorial, see [Expressions and Variables](https://creative-coding.decontextualize.com/expressions-variables-and-loops/) (the section on Repetition with Variation previews Loops)
+    - [Getting Started with p5.js](https://bobcat.library.nyu.edu/primo-explore/search?query=any,contains,getting%20started%20with%20p5.js&tab=all&search_scope=all&sortby=date&vid=NYU&facet=frbrgroupid,include,655886890&lang=en_US&mode=basic&offset=0): Chapter 4: Variables, examples 4-1 to 4-4, and Robot 2 at the end of the chapter & Chapter 5 Response, examples 5-1 to 5-9 (example 5-8 helps with worksheet question 6)
+- For next week's topic, Conditionals: [Videos 3.1 - 3.4](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) (~1 hr)
+- Code examples: [The Coding Train](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js) and [Getting Started with p5.js](https://github.com/lmccart/gswp5.js-code)
+- (Optional) Going further with Transformations
+  - [Video 9.1](https://www.youtube.com/watch?v=o9sgjuh-CBM&feature=youtu.be): `translate()`, `rotate()`, `push()`, `pop()` (~23 min)
+  - [Video 9.2](https://www.youtube.com/watch?v=pkHZTWOoTLM&feature=youtu.be): `scale()` (~8 min)
+  - [Video 9.3](https://www.youtube.com/watch?v=IVMvq9rd8dA&feature=youtu.be): more on `push()`, `pop()` (~8 min)
+  - Allison Parrish's tutorial on [Transformations](https://creative-coding.decontextualize.com/transformations-and-functions/)
+  - [Getting Started with p5.js](https://bobcat.library.nyu.edu/primo-explore/search?query=any,contains,getting%20started%20with%20p5.js&tab=all&search_scope=all&sortby=date&vid=NYU&facet=frbrgroupid,include,655886890&lang=en_US&mode=basic&offset=0): Chapter 6 on Translate, Rotate, Scale
+  - [p5 sketch example](https://editor.p5js.org/enickles/sketches/AG1qUgCeq) illustrating `translate()` and `rotate()`
+  - [Carrie Wang's](https://carriesijiawang.com) Spiraling Square Using Translate and Rotate: [Video Tutorial](https://player.vimeo.com/video/434561357?dnt=1&app_id=122963) and [Code](https://editor.p5js.org/re7l/sketches/UqIzTcnB0)
+
+### 👉 Assignment
+
+- Test yourself: [complete Worksheet 2](https://docs.google.com/document/d/1X-fESCgnicsf-yjSSP2raQDuvTCfFrNOFVMloGXO2OA/edit#heading=h.ae5lai4h6o13).
+- Create a sketch that includes all of these and write about it in a blog post:
+  - One element controlled by the mouse.
+  - One element that changes over time, independently of the mouse.
+  - One element that is different every time you run the sketch.
+- For example:
+  - You could try refactoring your Week 1 homework by removing all the hard-coded numbers except for `createCanvas()`. Have some of the elements follow the mouse. Have some move independently. Have some move at random.
+  - Or you could do the above but change color, alpha, and/or strokeWeight instead of position.
+  - Or do something completely different!
+- Submit link to blog and sketch using the [homework form](https://docs.google.com/forms/d/1BSL4FSMtIlsRzz6Gs6nO5ioPYzT0RXhBjw9SKtkH-jA).
