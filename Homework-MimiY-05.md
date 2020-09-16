@@ -37,3 +37,4 @@
 * Tinrey Wang -- [ICM Blog](https://www.notion.so/Week-1-30df380c7cc949d697fb484ef57c5cdf),
 * David Leyva -- [ICM Blog Post](https://wp.nyu.edu/davidaleyva/week-1/), [ICM Blog URL](https://wp.nyu.edu/davidaleyva/category/icm/), [Self-Portrait](https://editor.p5js.org/David9297/sketches/LdBxXdR4m),
 * Nick Boss -- [ICM Week 1](https://www.notion.so/ICM-Week-1-1e891691f1e043b79557826a9f62d0cf)
+* Daniel Rautenbach -- [Blog Post & Portrait](https://www.notion.so/danielrautenbach/How-Computation-Applies-to-my-Interests-57f03339a524476f9ccd97ae49bd10eb)
