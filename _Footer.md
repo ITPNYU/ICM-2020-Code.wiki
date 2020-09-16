@@ -1,0 +1,1 @@
+Daniel Rautenbach -- [Blog Post & Portrait](https://www.notion.so/danielrautenbach/How-Computation-Applies-to-my-Interests-57f03339a524476f9ccd97ae49bd10eb)
