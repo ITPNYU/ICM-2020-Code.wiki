@@ -95,8 +95,7 @@ Meeting Wednesday, September 16 @ 8:00PM - 10:30PM ET
 - [Week 2 Slides](https://docs.google.com/presentation/d/1BRU1Jg2RgKilZrcoIW64hAaMMD_DxibrZMwbHKKYJ-Q/edit)
 - p5 Demo Sketches:
   - [Move a circle with random size](https://editor.p5js.org/jht1493/sketches/5P70SGsPZ)
-  - [Responsive rectangle](https://editor.p5js.org/enickles/sketches/Cj4kgHEUe)
-  - [Underwater bubble (conditionals preview)](https://editor.p5js.org/enickles/sketches/VZDdmbg3_)
+  - [Sketches for Week 2](https://editor.p5js.org/jht1493/collections/_qClsV7lj)
 
 ### 📺 Watch / Read
 
