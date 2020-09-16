@@ -35,4 +35,5 @@
 * LIU EN TUNG -- [The first-week blog post](https://mini84928.wixsite.com/mysite/post/icm-w1), [Purple me](https://editor.p5js.org/ENTUNG/sketches/3OowWM33M)
 * Anh Lê -- [ICM WEEK 1](https://wp.nyu.edu/anh/2020/09/16/intro-to-computational-media-week-1/), [Self-portrait](https://editor.p5js.org/MA2596/sketches/rAln6YFz6)
 * Tinrey Wang -- [ICM Blog](https://www.notion.so/Week-1-30df380c7cc949d697fb484ef57c5cdf),
-* David Leyva -- [ICM Blog Post](https://wp.nyu.edu/davidaleyva/week-1/), [ICM Blog URL](https://wp.nyu.edu/davidaleyva/category/icm/), [Self-Portrait](https://editor.p5js.org/David9297/sketches/LdBxXdR4m)
+* David Leyva -- [ICM Blog Post](https://wp.nyu.edu/davidaleyva/week-1/), [ICM Blog URL](https://wp.nyu.edu/davidaleyva/category/icm/), [Self-Portrait](https://editor.p5js.org/David9297/sketches/LdBxXdR4m),
+* Nick Boss -- [ICM Week 1](https://www.notion.so/ICM-Week-1-1e891691f1e043b79557826a9f62d0cf)
