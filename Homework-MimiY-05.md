@@ -26,7 +26,7 @@
       * Getting Started with p5: Chapters 6 (Transformations) and 8.10-8.15 (More complex motion)
 
 * ASK
-   * Post at least 1 question on [Discourse](https://discourse.itp.io/c/icm/5/) with the tag _icm005_ Please feel free to answer each other's questions. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2020-Code/wiki/Example-Questions)
+   * Post at least 1 question on [Discourse](https://discourse.itp.io/c/icm/5/) with the tag _icm005_ Please feel free to answer each other's questions. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
 
 
 #### Homework Links
