@@ -18,7 +18,7 @@ I save all of my in-class p5js examples in the web editor. [You can see a full l
 
 Assignments are due *before class begins* each week. I want you to succeed. The material can sometimes be challenging. I'd still prefer that you turn in work that is unambitious or incomplete, rather than turn in work late.
 
-[Use this form](https://forms.gle/xAyLC4DnuWSeeEw68) to turn in your homework assignments. In the interest of building community, I'm going to share the spreadsheet resulting from this form with everyone in class! If you have work you want to turn in that you don't want to share with everyone, let me know, and we can make alternative arrangements.
+[Use this form](https://forms.gle/xAyLC4DnuWSeeEw68) to turn in your homework assignments. Here's [the spreadsheet showing everyone's submissions](https://docs.google.com/spreadsheets/d/12NBoNkKY9FnzdsXliGDdmiM_Hhlbsy6pnnnQgRpgQII/edit?usp=sharing). If you have work you want to turn in that you don't want to share with everyone, let me know, and we can make alternative arrangements.
 
 ## Week 1: Introduction and drawing
 
