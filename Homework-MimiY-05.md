@@ -38,4 +38,4 @@
 * David Leyva -- [ICM Blog Post](https://wp.nyu.edu/davidaleyva/week-1/), [ICM Blog URL](https://wp.nyu.edu/davidaleyva/category/icm/), [Self-Portrait](https://editor.p5js.org/David9297/sketches/LdBxXdR4m),
 * Nick Boss -- [ICM Week 1](https://www.notion.so/ICM-Week-1-1e891691f1e043b79557826a9f62d0cf)
 * Daniel Rautenbach -- [Blog Post & Portrait](https://www.notion.so/danielrautenbach/How-Computation-Applies-to-my-Interests-57f03339a524476f9ccd97ae49bd10eb)
-* Eamon Goodman -- [Computational Fascinations](https://wp.nyu.edu/eamon_goodblog/2020/09/16/computational-fascinations/), [venusian phosphinator](https://editor.p5js.org/EamonGoodman/sketches/K_PolW4Gp), [Bonus venus render](https://editor.p5js.org/EamonGoodman/sketches/EMAnBmPUp)
+* Eamon Goodman -- [Computational Fascinations](https://wp.nyu.edu/eamon_goodblog/2020/09/16/computational-fascinations/), [venusian life](https://editor.p5js.org/EamonGoodman/sketches/K_PolW4Gp), [bonus venus render](https://editor.p5js.org/EamonGoodman/sketches/EMAnBmPUp)
