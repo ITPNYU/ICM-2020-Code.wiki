@@ -7,7 +7,7 @@ Welcome to ICM Section 1's Wiki Page!
 - [Submitting Homework Assignments](#-submitting-homework-assignments)
 - [Support](#-support)
 - [Week 1 Introduction and Drawing](#-week-1-introduction--drawing)
-- [Week 2 Animation: Variables](#-week-2-animation--variables)
+- [Week 2 Animation: Variables](#-week-2-animation-variables)
 
 ## ☆ Contacting John Henry
 
@@ -85,7 +85,7 @@ Meeting Wednesday, September 9 @ 8:00PM - 10:30PM EST
   - Include a link to your p5 screen drawing. Document the process of creating your sketch. What challenges did you encounter? What could you not figure out how to do?
   - In the same post, describe how computation applies to _your_ interests. This could be a subject you've studied, a job you've worked, a personal hobby, or a cause you care about. What projects do you imagine making this term? What projects do you love? Feel free to review and contribute to the [ICM Inspiration Wiki page](https://github.com/ITPNYU/ICM-2020-Code/wiki/Inspiration).
 
-## ☆ Week 2 Animation: Variables
+## ☆ Week 2 Animation Variables
 
 Meeting Wednesday, September 16 @ 8:00PM - 10:30PM ET
 
