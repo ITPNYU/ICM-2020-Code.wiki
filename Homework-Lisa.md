@@ -117,3 +117,28 @@ Or make something new!
 * Go further with Transformations (Optional)
    * [Video Tutorials 9.1-9.3](https://github.com/ITPNYU/ICM-2020-Code/blob/master/weeks/02_animation.md#tutorials-transformations)
    * Getting Started with p5: Chapters 6 (Transformations) and 8.10-8.15 (More complex motion)
+
+## Week 3 — Sept 18, 2020
+
+### Class Notes
+
+* Class Example 1 — []()
+
+
+### Class Links
+
+* 
+
+
+### Assignments 
+* [Complete this worksheet](https://docs.google.com/document/d/1SJNXCv-c1EwrcW4CugL3EaNJxtyjMmIlRprIa0L27ro/edit?usp=sharing). You must be logged in with your NYU account to access the worksheet. 
+*  In general this week, you should work with rule-based animation, motion, and interaction. You can use the ideas below or invent your own assignment. Start by working in pairs as below. Can you divide an idea into two parts and combine those parts? (e.g. One of you codes the input behaviors and the other one codes the output behaviors.) Can you swap sketches and riff off of your partner's work? You can post together or break off and complete the assignment individually.
+    * Try making a rollover, button, or slider from scratch. Compare your code to the examples [on github](https://github.com/ITPNYU/ICM-2015/tree/master/03_interaction/GUI). Later we'll look at how this compares to interface elements we'll get for free from the browser.
+    * Tie the above two together and have an interface element control the visual design or behavior of other elements in your sketch.
+* Write a blog post documenting your work. 
+* Submit your homework using [this form](https://forms.gle/bMNhZboi1CG9dEtA7). Assignments are due the night before (or at least an hour before) class starts.  
+
+### Read / Watch for Next Class 
+
+* [Videos 4.1-4.2](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)(~25min) in the learning p5.js series. | [Code](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
+* OR Chapter 4.5-4.13 of [Getting Started with p5.js book](http://amzn.to/2ckixCW) | [Ebook (free with NYU Library login)](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728) | [Code](https://github.com/lmccart/gswp5.js-code)
