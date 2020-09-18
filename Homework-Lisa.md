@@ -127,8 +127,8 @@ Or make something new!
 
 ### Class Links
 
-* 
-
+* [16.1: let vs var - Topics of JavaScript/ES6](https://www.youtube.com/watch?v=q8SHaDQdul0&vl=en)
+* [16.2: const - Topics of JavaScript/ES6](https://www.youtube.com/watch?v=2iLVFyYwyRA&t=4s)
 
 ### Assignments 
 * [Complete this worksheet](https://docs.google.com/document/d/1SJNXCv-c1EwrcW4CugL3EaNJxtyjMmIlRprIa0L27ro/edit?usp=sharing). You must be logged in with your NYU account to access the worksheet. 
