@@ -127,6 +127,7 @@ Or make something new!
 * Class Example 1 — [Conditionals 1: Allie Question](https://editor.p5js.org/lisajamhoury/sketches/NLak-TxAG)
 * Class Example 2 — [Conditionals 2: AND / OR](https://editor.p5js.org/lisajamhoury/sketches/I6PzLcsDO)
 * Class Example 3 — [Conditionals 3: Bouncing Ball with mouseIsPressed](https://editor.p5js.org/lisajamhoury/sketches/DoJ5NrQpT)
+* Class Example 4 — [Variable Scope](https://editor.p5js.org/lisajamhoury/sketches/STEXeDH4I)
 
 ### Class Links
 
