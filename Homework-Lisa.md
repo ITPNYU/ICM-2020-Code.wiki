@@ -122,13 +122,17 @@ Or make something new!
 
 ### Class Notes
 
-* Class Example 1 — []()
-
+* [Whiteboard](https://github.com/lisajamhoury/whiteboards/blob/master/icm-fall-2020/week3.png)
+* [Miro Board](https://miro.com/app/board/o9J_klYI8Yw=/)  
+* Class Example 1 — [Conditionals 1: Allie Question)](https://editor.p5js.org/lisajamhoury/sketches/NLak-TxAG)
+* Class Example 2 - [Conditionals 2: AND / OR](https://editor.p5js.org/lisajamhoury/sketches/I6PzLcsDO)
+* Class Example 3 - [Conditionals 3: Bouncing Ball](https://editor.p5js.org/lisajamhoury/sketches/DoJ5NrQpT)
 
 ### Class Links
 
 * [16.1: let vs var - Topics of JavaScript/ES6](https://www.youtube.com/watch?v=q8SHaDQdul0&vl=en)
 * [16.2: const - Topics of JavaScript/ES6](https://www.youtube.com/watch?v=2iLVFyYwyRA&t=4s)
+* [p5 Reference: Mouse Button, LEFT, RIGHT, CENTER](https://p5js.org/reference/#/p5/mouseButton)
 
 ### Assignments 
 * [Complete this worksheet](https://docs.google.com/document/d/1SJNXCv-c1EwrcW4CugL3EaNJxtyjMmIlRprIa0L27ro/edit?usp=sharing). You must be logged in with your NYU account to access the worksheet. 
