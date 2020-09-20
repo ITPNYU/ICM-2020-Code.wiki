@@ -31,7 +31,7 @@
 
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog]
-   * Rachel Wang -- [ICM Week-2](https://editor.p5js.org/yw4874/sketches/K975a4ByI),[zoog]
+   * Rachel Wang -- [ICM Week-2](https://editor.p5js.org/yw4874/sketches/K975a4ByI)
 
 ***
 
