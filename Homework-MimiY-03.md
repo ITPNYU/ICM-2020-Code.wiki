@@ -35,7 +35,7 @@
   * Charlin -- [week2](https://charlinwu.com/itp-garden-icm), [lookatyou](https://editor.p5js.org/CharlinWu/sketches/-wYbnxBK4)
   * Marcel Wang -- [ICM-week2](https://editor.p5js.org/MarcelWang/sketches/loBM1ujnu) , [blog](https://yiranwang.art/icm/)
   * Sihan Zhang -- [Sihan-ICM-Week2](https://editor.p5js.org/SihanZhang/sketches/XVwHlWaPe) 
-  * Jingyuan Li -- [ICM-week 2 -blog](https://www.jingyuan-lee.com/intro-to-comp-media) [Work code](https://editor.p5js.org/Lea-0821/sketches/-XAeNTtHe)
+  * Jingyuan Li -- [ICM-week 2 -blog](https://www.jingyuan-lee.com/intro-to-comp-media), [Work code](https://editor.p5js.org/Lea-0821/sketches/-XAeNTtHe)
 
 
 ***
