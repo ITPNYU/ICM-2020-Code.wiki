@@ -32,6 +32,7 @@
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog]
    * zhaozhi --WEEK 2 https://editor.p5js.org/zhaliu20/sketches/_TKoCdVaR
+   * Tinrey Wang -- [Blog Post](https://www.notion.so/Week-2-fd0ef8ef474e41d699fbc42707647299), [Clubbing??](https://editor.p5js.org/tinreywang/sketches/7T9U98W9K)
 ***
 
 # Week 1
