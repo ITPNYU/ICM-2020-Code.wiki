@@ -34,6 +34,9 @@
    * Rachel Wang -- [ICM Week-2](https://editor.p5js.org/yw4874/sketches/K975a4ByI)
   * Charlin -- [week2](https://charlinwu.com/itp-garden-icm), [lookatyou](https://editor.p5js.org/CharlinWu/sketches/-wYbnxBK4)
   * Marcel Wang -- [ICM-week2](https://editor.p5js.org/MarcelWang/sketches/loBM1ujnu) , [blog](https://yiranwang.art/icm/)
+  * Sihan Zhang -- [ICM-week2](https://editor.p5js.org/SihanZhang/sketches/XVwHlWaPe) 
+
+
 ***
 
 # Week 1
