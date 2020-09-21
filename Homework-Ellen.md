@@ -128,3 +128,29 @@ Meeting Monday, September 14 @ 8:00PM - 10:30PM ET
   - You could try refactoring your Week 1 homework by removing all the hard-coded numbers except for `createCanvas()`. Have some of the elements follow the mouse. Have some move independently. Have some move at random.
   - Or you could do the above but change color, alpha, and/or strokeWeight instead of position.
   - Or do something completely different!
+
+## ☆ Week 3 Interaction: Conditionals
+
+Meeting Monday, September 21 @ 8:00PM - 10:30PM ET
+
+### 📚 Resources
+
+- [Week 3 Curriculum Outline](https://github.com/ITPNYU/ICM-2020-Code/blob/master/weeks/03_interaction.md)
+- [Our Miro Board](https://miro.com/app/board/o9J_km4d81w=/)
+
+### 📺 Watch / Read
+
+- For review and more tips:
+  - Interact with Allison Parrish's [Interaction](https://creative-coding.decontextualize.com/interaction/) tutorial
+  - [Getting Started with p5.js](https://bobcat.library.nyu.edu/primo-explore/search?query=any,contains,getting%20started%20with%20p5.js&tab=all&search_scope=all&sortby=date&vid=NYU&facet=frbrgroupid,include,655886890&lang=en_US&mode=basic&offset=0): Chapter 5 Response, examples 5-10 to 5-23 and Chapter 8 Motion, examples 8-3 to 8-5
+- For next week's topic, Loops:
+  - [Videos 4.1 - 4.2](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) (~25 min)
+  - If you prefer reading, [Getting Started with p5.js](https://bobcat.library.nyu.edu/primo-explore/search?query=any,contains,getting%20started%20with%20p5.js&tab=all&search_scope=all&sortby=date&vid=NYU&facet=frbrgroupid,include,655886890&lang=en_US&mode=basic&offset=0): Chapter 4 Variables, examples 4-5 to 4-13
+- Code examples: [The Coding Train](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js) and [Getting Started with p5.js](https://github.com/lmccart/gswp5.js-code)
+
+### 👉 Assignment
+
+- Test yourself: complete [Worksheet 3](https://docs.google.com/document/d/1-bNfVI8uXFBPN51TOuAlC84b8qhU9pD04UKD2fs1y7A/edit?usp=sharing)
+- **WORK IN PAIRS:** In general this week, you should work with rule-based animation, motion, and interaction. You can use the ideas below or invent your own assignment. Can you divide an idea into two parts and combine those parts? (e.g. One of you codes the input behaviors and the other one codes the output behaviors.) Can you swap sketches and riff of of your partner's work? You can complete the assignment together or break off and finish individually. Everyone should still submit their own blog post.
+  - Try making a rollover, button, or slider from scratch. Compare your code to the [examples on github](https://github.com/ITPNYU/ICM-2015/tree/master/03_interaction/GUI). In Week 7 we'll look at how this compares to interface elements we get for free from the browser.
+  - Tie the above two together and have an interface element control the visual design or behavior of other elements in your sketch.
