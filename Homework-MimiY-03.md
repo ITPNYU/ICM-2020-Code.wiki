@@ -39,7 +39,7 @@
 * Jung Huh -- [ICM-W2-blog](http://junghuh.com/itp-intro-to-comp-media-2/), [W2 Assign](https://editor.p5js.org/jhuh3226/sketches/hYDT2R0To)
 * Shannon Hu -- [ICM-week 2-blog](http://wp.nyu.edu/shannonhu/icm-week2-blog/), [button&circle](https://editor.p5js.org/shannonhu96/sketches/-cdag45Gh)
 * Zack Kampf -- [Week 2](www.kampfz.com/icm/2020/9/21/week-2), [Mouse Ears 2](https://editor.p5js.org/zsk236/sketches/JusNk5bwg)
-
+* Rebecca Melman - [Flower](https://editor.p5js.org/rebox37/sketches/9whe_c4YK)
 
 ***
 
