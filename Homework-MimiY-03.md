@@ -38,6 +38,7 @@
   * Jingyuan Li -- [ICM-week 2 -blog](https://www.jingyuan-lee.com/intro-to-comp-media), [Work code](https://editor.p5js.org/Lea-0821/sketches/-XAeNTtHe)
 * Jung Huh -- [ICM-W2-blog](http://junghuh.com/itp-intro-to-comp-media-2/), [W2 Assign](https://editor.p5js.org/jhuh3226/sketches/hYDT2R0To)
 * Shannon Hu -- [ICM-week 2-blog](http://wp.nyu.edu/shannonhu/icm-week2-blog/), [button&circle](https://editor.p5js.org/shannonhu96/sketches/-cdag45Gh)
+* Zack Kampf -- [Week 2](www.kampfz.com/icm/2020/9/21/week-2), [Mouse Ears 2](https://editor.p5js.org/zsk236/sketches/JusNk5bwg)
 
 
 ***
