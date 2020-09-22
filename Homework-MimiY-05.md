@@ -35,6 +35,7 @@
    * Tinrey Wang -- [Blog Post](https://www.notion.so/Week-2-fd0ef8ef474e41d699fbc42707647299), [Clubbing??](https://editor.p5js.org/tinreywang/sketches/7T9U98W9K)
    * Weiwei Zhou -- https://editor.p5js.org/wz2044/sketches/cs1TvNNt6
    * Eamon Goodman -- [press for gas](https://editor.p5js.org/EamonGoodman/sketches/N5NVhA2Mu)
+   * Lilo (Liraz Primo) -- https://editor.p5js.org/Llio2493/sketches/-oIIEcOwL
 ***
 
 # Week 1
