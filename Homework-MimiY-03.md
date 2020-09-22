@@ -45,6 +45,7 @@
 * Michael Zhou - [ICM-Week2-Blog](https://www.michaelzhou.news/icm/week2), [attention](https://editor.p5js.org/MichaelZ/sketches/O_Y7TYxVS)
 * Kyungah Kim -- [ICM WEEK2](https://www.kyungahkimitp.com/intro-to-comp-media/week-2), [portrait with variables] (https://editor.p5js.org/kyungahkimitp/sketches/wCt6mvswE)
 * Stephanie Chen -- [ICM-Week2-Blog](https://stephaniechenitp.com/2020/09/19/icm-week2/), [HOUSE](https://editor.p5js.org/stephaniechen55/sketches/Phr1j_142)
+* Nick Parisi -- [ICM Week 2 Blog](https://wp.nyu.edu/spacethewhale/icm-week-2/), [Fighting the Odds](https://editor.p5js.org/NParisi/sketches/uhaRx6Av2)
 
 ***
 
