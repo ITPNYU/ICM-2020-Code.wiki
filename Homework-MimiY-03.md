@@ -99,6 +99,8 @@
 
 ## Week 3
 * RESOURCES FROM CLASS:
+   * [Conditionals](https://github.com/ITPNYU/ICM-2020-Code/blob/master/weeks/03_interaction.md)
+   * [Responsive Rectangle Easing Towards The Mouse](https://editor.p5js.org/icm4.0/sketches/dwpxRxnK_)
 
 * TEST YOURSELF: Complete [Worksheet 3](https://docs.google.com/document/d/1up5t06GOCVNFslDxQTrotHqdD83HZ-CGRDFPUQ_eQzc/edit?usp=sharing)
 
@@ -111,6 +113,6 @@
    * Chapter 4.5-4.13 of [Getting Started with p5.js book](http://amzn.to/2ckixCW) | [Ebook (free with NYU Library login)](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728) | [Code](https://github.com/lmccart/gswp5.js-code)
 
  
-#### Homework Links
+#### Homework Links: 1 Sketch Per Pair
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code) -- any other comments
  
