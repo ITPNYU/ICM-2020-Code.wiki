@@ -89,6 +89,7 @@
 * Qiuyu Guo -- [ICM WEEK1](https://www.qiuyuu.com/post/icm-week1)
 * Keunjung Bae -- [ICM Week01](https://editor.p5js.org/kjbae0101/sketches/cMnD691lS)/ [blog](http://www.keunjungbae.com/2020/09/15/icm-week01-self-portrait/)
 * Sihan Zhang -- [ICM-Week1](https://editor.p5js.org/SihanZhang/sketches/JlWteJ-hN)
+* Kyungah Kim -- [ICM WEEK2](), [portrait with variables] (https://editor.p5js.org/kyungahkimitp/sketches/wCt6mvswE)
 
 ***
 
