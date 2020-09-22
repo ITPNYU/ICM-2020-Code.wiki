@@ -6,6 +6,8 @@ Welcome to ICM Section 7's Wiki Page!
 - [Submitting Homework Assignments](https://github.com/ITPNYU/ICM-2020-Code/wiki/Homework-Ellen#-submitting-homework-assignments)
 - [Support](https://github.com/ITPNYU/ICM-2020-Code/wiki/Homework-Ellen#-support)
 - [Week 1 Introduction and Drawing](https://github.com/ITPNYU/ICM-2020-Code/wiki/Homework-Ellen#-week-1-introduction--drawing)
+- [Week 2 Animation: Variables](https://github.com/ITPNYU/ICM-2020-Code/wiki/Homework-Ellen#-week-2-animation-variables)
+- [Week 3 Interaction: Conditionals](https://github.com/ITPNYU/ICM-2020-Code/wiki/Homework-Ellen#-week-3-interaction-conditionals)
 
 
 ## ☆ Contacting Ellen
@@ -137,6 +139,13 @@ Meeting Monday, September 21 @ 8:00PM - 10:30PM ET
 
 - [Week 3 Curriculum Outline](https://github.com/ITPNYU/ICM-2020-Code/blob/master/weeks/03_interaction.md)
 - [Our Miro Board](https://miro.com/app/board/o9J_km4d81w=/)
+- [Coding Train Video: The Modulo Operator with Golan Levin](https://www.youtube.com/watch?v=r5Iy3v1co0A)
+- p5 Demo Sketches:
+  - [Introducing conditional statements](https://editor.p5js.org/enickles/sketches/PkEsbOAIe)
+  - [Boolean variables ☀️ ☁️](https://editor.p5js.org/enickles/sketches/0MWwYCQte)
+  - [Hover over columns and toggle one red](https://editor.p5js.org/enickles/sketches/p3p9Bcmcq)
+  - [Speed and direction (follow up to Worksheet 2 Q5)](https://editor.p5js.org/enickles/sketches/5ZW6ZlffC)
+  - [Bouncing ball](https://editor.p5js.org/enickles/sketches/ILKX502Wq)
 
 ### 📺 Watch / Read
 
