@@ -44,7 +44,7 @@
 * Keunjung Bae - [blog](http://www.keunjungbae.com/2020/09/21/icm-week-02-refactoring-my-sketch/)/ [sketch](https://editor.p5js.org/kjbae0101/sketches/wXozgSp07)
 * Michael Zhou - [ICM-Week2-Blog](https://www.michaelzhou.news/icm/week2), [attention](https://editor.p5js.org/MichaelZ/sketches/O_Y7TYxVS)
 * Kyungah Kim -- [ICM WEEK2](https://www.kyungahkimitp.com/intro-to-comp-media/week-2), [portrait with variables] (https://editor.p5js.org/kyungahkimitp/sketches/wCt6mvswE)
-* Stephanie Chen -- [ICM-Week2-Blog](https://stephaniechenitp.com/2020/09/13/icm-week2/), [HOUSE](https://editor.p5js.org/stephaniechen55/sketches/Phr1j_142)
+* Stephanie Chen -- [ICM-Week2-Blog](https://stephaniechenitp.com/2020/09/19/icm-week2/), [HOUSE](https://editor.p5js.org/stephaniechen55/sketches/Phr1j_142)
 
 ***
 
