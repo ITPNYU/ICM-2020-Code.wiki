@@ -42,6 +42,7 @@
 * Rebecca Melman - [Flower](https://editor.p5js.org/rebox37/sketches/9whe_c4YK)
 * Qiuyu Guo - [ICM WEEK2](https://editor.p5js.org/qguo1/sketches/9dWn-XF3U)
 * Keunjung Bae - [blog](http://www.keunjungbae.com/2020/09/21/icm-week-02-refactoring-my-sketch/)/ [sketch](https://editor.p5js.org/kjbae0101/sketches/wXozgSp07)
+* Michael Zhou - [ICM-Week2-Blog](https://www.michaelzhou.news/icm/week2), [sketch](https://editor.p5js.org/MichaelZ/sketches/O_Y7TYxVS)
 ***
 
 # Week 1
