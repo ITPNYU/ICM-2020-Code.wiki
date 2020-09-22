@@ -41,7 +41,7 @@
 * Zack Kampf -- [Week 2](www.kampfz.com/icm/2020/9/21/week-2), [Mouse Ears 2](https://editor.p5js.org/zsk236/sketches/JusNk5bwg)
 * Rebecca Melman - [Flower](https://editor.p5js.org/rebox37/sketches/9whe_c4YK)
 * Qiuyu Guo - [ICM WEEK2](https://editor.p5js.org/qguo1/sketches/9dWn-XF3U)
-* Keunjung Bae -(https://editor.p5js.org/kjbae0101/sketches/wXozgSp07)
+* Keunjung Bae - [blog](http://www.keunjungbae.com/2020/09/21/icm-week-02-refactoring-my-sketch/)/ [sketch](https://editor.p5js.org/kjbae0101/sketches/wXozgSp07)
 ***
 
 # Week 1
