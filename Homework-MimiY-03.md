@@ -37,6 +37,7 @@
   * Sihan Zhang -- [Sihan-ICM-Week2](https://editor.p5js.org/SihanZhang/sketches/XVwHlWaPe) 
   * Jingyuan Li -- [ICM-week 2 -blog](https://www.jingyuan-lee.com/intro-to-comp-media), [Work code](https://editor.p5js.org/Lea-0821/sketches/-XAeNTtHe)
 * Jung Huh -- [W2 Assign](https://editor.p5js.org/jhuh3226/sketches/hYDT2R0To)
+  * Shannon Hu -- [ICM-week 2-blog](http://wp.nyu.edu/shannonhu/icm-week2-blog/), [button&circle](https://editor.p5js.org/shannonhu96/sketches/-cdag45Gh)
 
 
 ***
