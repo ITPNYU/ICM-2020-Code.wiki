@@ -43,6 +43,8 @@
 * Qiuyu Guo - [ICM WEEK2](https://editor.p5js.org/qguo1/sketches/9dWn-XF3U)
 * Keunjung Bae - [blog](http://www.keunjungbae.com/2020/09/21/icm-week-02-refactoring-my-sketch/)/ [sketch](https://editor.p5js.org/kjbae0101/sketches/wXozgSp07)
 * Michael Zhou - [ICM-Week2-Blog](https://www.michaelzhou.news/icm/week2), [attention](https://editor.p5js.org/MichaelZ/sketches/O_Y7TYxVS)
+* Kyungah Kim -- [ICM WEEK2](), [portrait with variables] (https://editor.p5js.org/kyungahkimitp/sketches/wCt6mvswE)
+
 ***
 
 # Week 1
@@ -89,7 +91,7 @@
 * Qiuyu Guo -- [ICM WEEK1](https://www.qiuyuu.com/post/icm-week1)
 * Keunjung Bae -- [ICM Week01](https://editor.p5js.org/kjbae0101/sketches/cMnD691lS)/ [blog](http://www.keunjungbae.com/2020/09/15/icm-week01-self-portrait/)
 * Sihan Zhang -- [ICM-Week1](https://editor.p5js.org/SihanZhang/sketches/JlWteJ-hN)
-* Kyungah Kim -- [ICM WEEK2](), [portrait with variables] (https://editor.p5js.org/kyungahkimitp/sketches/wCt6mvswE)
+
 
 ***
 
