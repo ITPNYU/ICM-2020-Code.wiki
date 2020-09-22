@@ -2,6 +2,7 @@
 * RESOURCES FROM CLASS:
    * [Conditionals](https://github.com/ITPNYU/ICM-2020-Code/blob/master/weeks/03_interaction.md)
    * [Responsive Rectangle Easing Towards The Mouse](https://editor.p5js.org/icm4.0/sketches/dwpxRxnK_)
+   * [Miro Board](https://miro.com/app/board/o9J_kkqI1js=/)
 
 * TEST YOURSELF: Complete [Worksheet 3](https://docs.google.com/document/d/1up5t06GOCVNFslDxQTrotHqdD83HZ-CGRDFPUQ_eQzc/edit?usp=sharing)
 
