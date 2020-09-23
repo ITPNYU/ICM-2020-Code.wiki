@@ -39,6 +39,7 @@
    * David Leyva -- [Blog Post](https://wp.nyu.edu/davidaleyva/week-2/), [Self-Portrait Part 2](https://editor.p5js.org/David9297/sketches/MiChqmoPH)
    * Wasif - [Blog Post](https://www.notion.so/wasifhyder/p5-Sketch-Week-2-7d98635a003c4be9809043ea364a52c3) | [Sketch](https://editor.p5js.org/wasifhyder/sketches/kAUI9KYmO)
    * LIU EN TUNG - [Painting board](https://editor.p5js.org/ENTUNG/sketches/4ZqWo0ouw)
+   *Morgan Chen -- [Vampira2](https://editor.p5js.org/princemorgan/sketches/8jjFmFmm1)
 
 ***
 
