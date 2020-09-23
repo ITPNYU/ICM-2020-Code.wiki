@@ -85,3 +85,4 @@
 * Nick Boss -- [ICM Week 1](https://www.notion.so/ICM-Week-1-1e891691f1e043b79557826a9f62d0cf)
 * Daniel Rautenbach -- [Blog Post & Portrait](https://www.notion.so/danielrautenbach/How-Computation-Applies-to-my-Interests-57f03339a524476f9ccd97ae49bd10eb)
 * Eamon Goodman -- [Blog Post](https://wp.nyu.edu/eamon_goodblog/category/intro-to-computational-media/), [Venusian Life](https://editor.p5js.org/EamonGoodman/sketches/K_PolW4Gp), [Bonus Venus](https://editor.p5js.org/EamonGoodman/sketches/EMAnBmPUp)
+*Todd Whitney--https://editor.p5js.org/raretodd/sketches/wtCdTFSQv
