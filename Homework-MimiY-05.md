@@ -37,6 +37,7 @@
    * Eamon Goodman -- [press for gas](https://editor.p5js.org/EamonGoodman/sketches/N5NVhA2Mu)
    * Lilo (Liraz Primo) -- https://editor.p5js.org/Llio2493/sketches/-oIIEcOwL
    * David Leyva -- [Blog Post](https://wp.nyu.edu/davidaleyva/week-2/), [Self-Portrait Part 2](https://editor.p5js.org/David9297/sketches/MiChqmoPH)
+   * Wasif - https://editor.p5js.org/wasifhyder/sketches/kAUI9KYmO
 ***
 
 # Week 1
