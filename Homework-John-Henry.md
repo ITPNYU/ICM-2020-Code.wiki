@@ -157,8 +157,9 @@ Meeting Wednesday, September 23 @ 8:00PM - 10:30PM ET
 
 - Test yourself: complete [Worksheet 3](https://docs.google.com/document/d/14iC_LoImN-RUQumYrOLWjEk24q-KXBzEh0cJoN3Dy3I/edit)
 - In general this week, you should work with rule-based animation, motion, and interaction. You can use the ideas below or invent your own assignment.
+  - Create or expand on a sketch with animated elements.
   - Select one or more of the interface elements presented in class. [Class Collection](https://editor.p5js.org/jht1493/collections/HRfrA78ct)
-  - Tie the above two together and have the interface element(s) control the visual design or behavior of other elements in your sketch.
+  - Tie the above two together and have the interface element(s) control the visual design or behavior of other elements in your animated sketch.
 - Submit link to blog and sketch using the [homework form](https://docs.google.com/forms/d/1BSL4FSMtIlsRzz6Gs6nO5ioPYzT0RXhBjw9SKtkH-jA).
 
 ### 📺 Watch / Read - for next week
