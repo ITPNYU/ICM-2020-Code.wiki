@@ -36,6 +36,7 @@
    * Weiwei Zhou -- https://editor.p5js.org/wz2044/sketches/cs1TvNNt6 【blog】http://wp.nyu.edu/tischschoolofthearts-weiweizzz/icm-week-2/
    * Eamon Goodman -- [press for gas](https://editor.p5js.org/EamonGoodman/sketches/N5NVhA2Mu)
    * Lilo (Liraz Primo) -- https://editor.p5js.org/Llio2493/sketches/-oIIEcOwL
+   * David Leyva -- [Blog Post] (https://wp.nyu.edu/davidaleyva/week-2/), [Self-Portrait Part 2] (https://editor.p5js.org/David9297/sketches/MiChqmoPH)
 ***
 
 # Week 1
