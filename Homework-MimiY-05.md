@@ -72,7 +72,7 @@
 ### Add Your Homework
 * Boaty McBoatface -- [blog post](url to blog), [zoog](https://editor.p5js.org/mimiyin/sketches/SiMFwzSGS) -- any other comments
 * Wasif Hyder -- [Self Portrait](https://www.notion.so/wasifhyder/Assignment-1-Self-Portrait-10284f007f6d4278a50165fa3a184c6c), [How Computation Applies to my Interests](https://www.notion.so/wasifhyder/How-Computation-Applies-to-my-Interests-14e26f3ce67e40349c88b10b09accb03)
-* Morgan Chen -- [Blog Post](https://chenmdesign.com/itpblog/?p=108), [vampira](https://editor.p5js.org/princemorgan/sketches/8jjFmFmm1)
+* Morgan Chen -- [Blog Post](https://chenmdesign.com/itpblog/?p=108), [vampira](https://editor.p5js.org/princemorgan/sketches/BamvMJC5m)
 * Weiwei Zhou -- [ICM WEEK 1 ](https://wp.nyu.edu/tischschoolofthearts-weiweizzz/week-3/)
 * Zhaozhi Liu -- [ICM WEEK 1 ](https://wp.nyu.edu/tischschoolofthearts-joelzz1995/week-1/)
 * Lilo(Liraz Primo) -- [ICM WEEK 1](https://lirazpprimo.wixsite.com/lilosblog/post/first-week-setup-and-draw-2-3-or-4-colors)
