@@ -41,6 +41,7 @@
    * LIU EN TUNG - [Painting board](https://editor.p5js.org/ENTUNG/sketches/4ZqWo0ouw)
    * Morgan Chen -- [Vampira2](https://editor.p5js.org/princemorgan/sketches/8jjFmFmm1)
    * Nick Boss -- [Blog Post](https://www.notion.so/ICM-Week-3-35d46d55dd4c42fab9018aa747dadf45) | [Pikachu Perlin Painter](https://editor.p5js.org/nbossn/sketches/n7Oax5OXc)
+   *Todd Whitney--https://editor.p5js.org/raretodd/sketches/wtCdTFSQv
 
 ***
 
@@ -85,4 +86,3 @@
 * Nick Boss -- [ICM Week 1](https://www.notion.so/ICM-Week-1-1e891691f1e043b79557826a9f62d0cf)
 * Daniel Rautenbach -- [Blog Post & Portrait](https://www.notion.so/danielrautenbach/How-Computation-Applies-to-my-Interests-57f03339a524476f9ccd97ae49bd10eb)
 * Eamon Goodman -- [Blog Post](https://wp.nyu.edu/eamon_goodblog/category/intro-to-computational-media/), [Venusian Life](https://editor.p5js.org/EamonGoodman/sketches/K_PolW4Gp), [Bonus Venus](https://editor.p5js.org/EamonGoodman/sketches/EMAnBmPUp)
-*Todd Whitney--https://editor.p5js.org/raretodd/sketches/wtCdTFSQv
