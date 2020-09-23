@@ -34,7 +34,7 @@
    * zhaozhi --WEEK 2 https://editor.p5js.org/zhaliu20/sketches/_TKoCdVaR
    * Tinrey Wang -- [Blog Post](https://www.notion.so/Week-2-fd0ef8ef474e41d699fbc42707647299), [Clubbing??](https://editor.p5js.org/tinreywang/sketches/7T9U98W9K)
    * Weiwei Zhou -- https://editor.p5js.org/wz2044/sketches/cs1TvNNt6 【blog】http://wp.nyu.edu/tischschoolofthearts-weiweizzz/icm-week-2/
-   * Eamon Goodman -- [press for gas](https://editor.p5js.org/EamonGoodman/sketches/N5NVhA2Mu), [blog post](https://wp.nyu.edu/eamon_goodblog/2020/09/23/venusian-rises-icm-week-2/)
+   * Eamon Goodman -- [blog post](https://wp.nyu.edu/eamon_goodblog/2020/09/23/venusian-rises-icm-week-2/), [press for gas](https://editor.p5js.org/EamonGoodman/sketches/N5NVhA2Mu)
    * Lilo (Liraz Primo) -- https://editor.p5js.org/Llio2493/sketches/-oIIEcOwL
    * David Leyva -- [Blog Post](https://wp.nyu.edu/davidaleyva/week-2/), [Self-Portrait Part 2](https://editor.p5js.org/David9297/sketches/MiChqmoPH)
    * Wasif - [Blog Post](https://www.notion.so/wasifhyder/p5-Sketch-Week-2-7d98635a003c4be9809043ea364a52c3) | [Sketch](https://editor.p5js.org/wasifhyder/sketches/kAUI9KYmO)
