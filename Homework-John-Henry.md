@@ -8,6 +8,7 @@ Welcome to ICM Section 1's Wiki Page!
 - [Support](#-support)
 - [Week 1 Introduction and Drawing](#-week-1-introduction--drawing)
 - [Week 2 Animation: Variables](#-week-2-animation-variables)
+- [Week 3 Interaction: Conditionals](#-week-3-interaction-conditionals)
 
 ## ☆ Contacting John Henry
 
@@ -127,3 +128,44 @@ Meeting Wednesday, September 16 @ 8:00PM - 10:30PM ET
   - Or you could do the above but change color, alpha, and/or strokeWeight instead of position.
   - Or do something completely different!
 - Submit link to blog and sketch using the [homework form](https://docs.google.com/forms/d/1BSL4FSMtIlsRzz6Gs6nO5ioPYzT0RXhBjw9SKtkH-jA).
+
+## ☆ Week 3 Interaction: Conditionals
+
+Meeting Wednesday, September 23 @ 8:00PM - 10:30PM ET
+
+### 📚 Resources
+
+- [Week 3 Curriculum Outline](https://github.com/ITPNYU/ICM-2020-Code/blob/master/weeks/03_interaction.md)
+- GUI Interfaces Sketches using conditionals:
+  - [square rollover](https://editor.p5js.org/jht1493/sketches/fHPelvesv)
+  - [quadrant rollover](https://editor.p5js.org/jht1493/sketches/YuGfZGvKr)
+  - [circle rollover](https://editor.p5js.org/jht1493/sketches/L9A3pC14KD)
+  - [button switch](https://editor.p5js.org/jht1493/sketches/AAm-Tm0Ka)
+- GUI Using p5js DOM functions:
+  - [create_button](https://editor.p5js.org/jht1493/sketches/VZd9PSeU8)
+  - [create_slider](https://editor.p5js.org/jht1493/sketches/uVs5gdY_3)
+  - [create_checkbox grid](https://editor.p5js.org/jht1493/sketches/SKeY2q3MI)
+- [Coding Train Video: The Modulo Operator with Golan Levin](https://www.youtube.com/watch?v=r5Iy3v1co0A)
+
+### 📺 Watch / Read
+
+- For review and more tips:
+  - Interact with Allison Parrish's [Interaction](https://creative-coding.decontextualize.com/interaction/) tutorial
+  - [Getting Started with p5.js](https://bobcat.library.nyu.edu/primo-explore/search?query=any,contains,getting%20started%20with%20p5.js&tab=all&search_scope=all&sortby=date&vid=NYU&facet=frbrgroupid,include,655886890&lang=en_US&mode=basic&offset=0): Chapter 5 Response, examples 5-10 to 5-23 and Chapter 8 Motion, examples 8-3 to 8-5
+
+### 👉 Assignment
+
+- Test yourself: complete [Worksheet 3](https://docs.google.com/document/d/14iC_LoImN-RUQumYrOLWjEk24q-KXBzEh0cJoN3Dy3I/edit)
+- In general this week, you should work with rule-based animation, motion, and interaction. You can use the ideas below or invent your own assignment.
+  - Select one or more of the interface elements presented in class. [Class Collection](https://editor.p5js.org/jht1493/collections/HRfrA78ct)
+  - Tie the above two together and have the interface element(s) control the visual design or behavior of other elements in your sketch.
+- Submit link to blog and sketch using the [homework form](https://docs.google.com/forms/d/1BSL4FSMtIlsRzz6Gs6nO5ioPYzT0RXhBjw9SKtkH-jA).
+
+### 📺 Watch / Read - for next week
+
+- For next week's topic, Loops:
+  - [Videos 4.1 - 4.2](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) (~25 min)
+  - If you prefer reading:
+    - Allison Parrish's tutorial [Expressions and Variables](https://creative-coding.decontextualize.com/expressions-variables-and-loops/)
+    - [Getting Started with p5.js](https://bobcat.library.nyu.edu/primo-explore/search?query=any,contains,getting%20started%20with%20p5.js&tab=all&search_scope=all&sortby=date&vid=NYU&facet=frbrgroupid,include,655886890&lang=en_US&mode=basic&offset=0): Chapter 4 Variables, examples 4-5 to 4-13
+- Code examples: [The Coding Train](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js) and [Getting Started with p5.js](https://github.com/lmccart/gswp5.js-code)
