@@ -135,5 +135,5 @@ If you find yourself struggling, there are many forms of support at ITP:
    - [Getting Started with p5 Examples Chapters 9-10](https://github.com/lmccart/gswp5.js-code)
    - [Learning Processing examples ported to p5.js Chapters 7-8](https://github.com/shiffman/LearningProcessing-p5.js)
 
-* ASK
-   - Post at least 1 question on [Discourse](https://discourse.itp.io/c/icm/5/) with the tag _icm002_ Please feel free to answer each other's questions. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
+* DO: FEEDBACK
+   - Please complete[this feedback form](https://forms.gle/ChxnYWNCo1Ef5JP8A) - how is this class going so far?
