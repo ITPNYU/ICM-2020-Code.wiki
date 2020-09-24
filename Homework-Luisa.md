@@ -5,6 +5,7 @@
   - [Week 1. Introduction and Drawing](#Week-1-Introduction-and-Drawing)
   - [Week 2. Animation: Variables](#Week-2-Animation-Variables)
   - [Week 3. Interaction: Conditionals](#Week-3-Interaction-Conditionals) 
+  - [Week 4. Repetition: Loops](#Week-4-Repetition-Loops) 
 
 ## Guidelines
 
@@ -110,7 +111,7 @@ If you find yourself struggling, there are many forms of support at ITP:
    * [Videos 4.1-4.2](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) in the learning p5.js series. | [Code](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
    * Chapter 4.5-4.13 of [Getting Started with p5.js book](http://amzn.to/2ckixCW) | [Ebook (free with NYU Library login)](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728) | [Code](https://github.com/lmccart/gswp5.js-code)
 
-## Week 4
+## Week 4. Repetition: Loops
 * RESOURCES FROM CLASS:
    * [Loops](https://github.com/ITPNYU/ICM-2020-Code/blob/master/weeks/04_loops.md)
 
