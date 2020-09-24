@@ -136,4 +136,4 @@ If you find yourself struggling, there are many forms of support at ITP:
    - [Learning Processing examples ported to p5.js Chapters 7-8](https://github.com/shiffman/LearningProcessing-p5.js)
 
 * DO: FEEDBACK
-   - Please complete[this feedback form](https://forms.gle/ChxnYWNCo1Ef5JP8A) - how is this class going so far?
+   - Please take a few minutes to complete [this feedback form](https://forms.gle/ChxnYWNCo1Ef5JP8A) - how is this class going so far? 
