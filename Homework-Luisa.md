@@ -114,6 +114,13 @@ If you find yourself struggling, there are many forms of support at ITP:
 ## Week 4. Repetition: Loops
 * RESOURCES FROM CLASS:
    * [Loops](https://github.com/ITPNYU/ICM-2020-Code/blob/master/weeks/04_loops.md)
+   * Code from class: 
+       * [Map mouseX to background](https://editor.p5js.org/luisa/sketches/I6vWbaTKJ)
+       * [Map mouseX to Hue](https://editor.p5js.org/luisa/sketches/swCqrrAbI)
+       * [Use canvas as a 3D texture](https://editor.p5js.org/luisa/sketches/dNPB3eFtg)
+       * [Random vs Noise - line and color](https://editor.p5js.org/luisa/sketches/GRqofX7Cs)
+       * [While loop and for loop](https://editor.p5js.org/luisa/sketches/_O3Pv8V48)
+       * [Nested for loop](https://editor.p5js.org/luisa/sketches/I1U7lmunu)
 
 * TEST YOURSELF: Complete [Worksheet 4](https://docs.google.com/document/d/1Raqdm9yMFZF4nyRGxvM2FV4zfSCmmLf6cTU-YLGpa04/edit)
 
