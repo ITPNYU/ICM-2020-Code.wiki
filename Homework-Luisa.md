@@ -128,4 +128,4 @@ If you find yourself struggling, there are many forms of support at ITP:
    - [Learning Processing examples ported to p5.js Chapters 7-8](https://github.com/shiffman/LearningProcessing-p5.js)
 
 * ASK
-      * Post at least 1 question on [Discourse](https://discourse.itp.io/c/icm/5/) with the tag _icm003_ Please feel free to answer each other's questions. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
+   - Post at least 1 question on [Discourse](https://discourse.itp.io/c/icm/5/) with the tag _icm003_ Please feel free to answer each other's questions. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
