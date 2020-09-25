@@ -155,9 +155,13 @@ Or make something new!
 
 * [Whiteboard]()
 * [Miro Board]()  
-* Class Example 1 — [Random Square .5 Seconds with Millis()](https://editor.p5js.org/lisajamhoury/sketches/K6kwxa4h6)
+* Class Example 1 — [ICM Week 3 Question 4: Random Square .5 Seconds with millis()](https://editor.p5js.org/lisajamhoury/sketches/K6kwxa4h6)
 * Class Example 2 — [ICM Week 3 Question 2: Hovering](https://editor.p5js.org/lisajamhoury/sketches/cMGW7sHFw)
-
+* Class Example 3 — [ICM Week 4: For loop](https://editor.p5js.org/lisajamhoury/sketches/XNsTTvbf9)
+* Class Example 4 — [ICM Week 4: Nested For Loop - Square Grid](https://editor.p5js.org/lisajamhoury/sketches/kqih5AWNx)
+* Class Example 5 — [ICM Week 4: Nested For Loop 2 - Random Squares](https://editor.p5js.org/lisajamhoury/sketches/fY1O1ZTXU)
+* Class Example 6 — [ICM Week 4: Nested For Loop 3 - Random Shapes With Mouse](https://editor.p5js.org/lisajamhoury/sketches/vnmKzAR1P)
+* Class Example 7 — [ICM Week 4: Nested For Loop 4 - Random Lines With Mouse](https://editor.p5js.org/lisajamhoury/sketches/vnmKzAR1P)
 
 ### Class Links
 * Inspiration: [Vera Molnar](https://www.google.com/search?q=vera+molnar&sxsrf=ALeKk02IXN_2XIu4AMvKZy2FHw0QOT0kSg:1600977957648&source=lnms&tbm=isch&sa=X&ved=2ahUKEwi2qNXTy4LsAhVCpFkKHaYLDTsQ_AUoAXoECBsQAw&biw=960&bih=946) | [Bridget Riley](https://www.google.com/search?q=bridget+riley&sxsrf=ALeKk02lsIcZCThk7Yg8OjUJ1joyP8Vikg:1600977984353&source=lnms&tbm=isch&sa=X&ved=2ahUKEwiJtLPgy4LsAhVQiFkKHcxoDi0Q_AUoAXoECB8QAw&biw=960&bih=946)
