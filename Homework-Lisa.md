@@ -153,8 +153,7 @@ Or make something new!
 
 ### Class Notes
 
-* [Whiteboard]()
-* [Miro Board]()  
+* [Whiteboard](https://github.com/lisajamhoury/whiteboards/blob/master/icm-fall-2020/week4.png)
 * Class Example 1 — [ICM Week 3 Question 4: Random Square .5 Seconds with millis()](https://editor.p5js.org/lisajamhoury/sketches/K6kwxa4h6)
 * Class Example 2 — [ICM Week 3 Question 2: Hovering](https://editor.p5js.org/lisajamhoury/sketches/cMGW7sHFw)
 * Class Example 3 — [ICM Week 4: For loop](https://editor.p5js.org/lisajamhoury/sketches/XNsTTvbf9)
