@@ -163,7 +163,7 @@ Or make something new!
 * Class Example 7 — [ICM Week 4: Nested For Loop 4 - Random Lines With Mouse](https://editor.p5js.org/lisajamhoury/sketches/vnmKzAR1P)
 
 ### Class Links
-* Inspiration: [Vera Molnar](https://www.google.com/search?q=vera+molnar&sxsrf=ALeKk02IXN_2XIu4AMvKZy2FHw0QOT0kSg:1600977957648&source=lnms&tbm=isch&sa=X&ved=2ahUKEwi2qNXTy4LsAhVCpFkKHaYLDTsQ_AUoAXoECBsQAw&biw=960&bih=946) | [Bridget Riley](https://www.google.com/search?q=bridget+riley&sxsrf=ALeKk02lsIcZCThk7Yg8OjUJ1joyP8Vikg:1600977984353&source=lnms&tbm=isch&sa=X&ved=2ahUKEwiJtLPgy4LsAhVQiFkKHcxoDi0Q_AUoAXoECB8QAw&biw=960&bih=946)
+* Inspiration: [Vera Molnar](https://www.google.com/search?q=vera+molnar&sxsrf=ALeKk02IXN_2XIu4AMvKZy2FHw0QOT0kSg:1600977957648&source=lnms&tbm=isch&sa=X&ved=2ahUKEwi2qNXTy4LsAhVCpFkKHaYLDTsQ_AUoAXoECBsQAw&biw=960&bih=946) | [Bridget Riley](https://www.google.com/search?q=bridget+riley&sxsrf=ALeKk02lsIcZCThk7Yg8OjUJ1joyP8Vikg:1600977984353&source=lnms&tbm=isch&sa=X&ved=2ahUKEwiJtLPgy4LsAhVQiFkKHcxoDi0Q_AUoAXoECB8QAw&biw=960&bih=946) | [Inconvergent](https://twitter.com/inconvergent)
 
 ### Assignments 
 * [Complete this worksheet](https://docs.google.com/document/d/1TzsngH-79_WyiFJuoUqOBQqZn4TuZFn-hCzNph2Dxis/edit?usp=sharing). You must be logged in with your NYU account to access the worksheet. 
