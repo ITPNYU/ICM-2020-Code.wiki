@@ -155,7 +155,9 @@ Or make something new!
 
 * [Whiteboard]()
 * [Miro Board]()  
-* Class Example 1 — []()
+* Class Example 1 — [Random Square .5 Seconds with Millis()](https://editor.p5js.org/lisajamhoury/sketches/K6kwxa4h6)
+* Class Example 2 — [ICM Week 3 Question 2: Hovering](https://editor.p5js.org/lisajamhoury/sketches/cMGW7sHFw)
+
 
 ### Class Links
 * Inspiration: [Vera Molnar](https://www.google.com/search?q=vera+molnar&sxsrf=ALeKk02IXN_2XIu4AMvKZy2FHw0QOT0kSg:1600977957648&source=lnms&tbm=isch&sa=X&ved=2ahUKEwi2qNXTy4LsAhVCpFkKHaYLDTsQ_AUoAXoECBsQAw&biw=960&bih=946) | [Bridget Riley](https://www.google.com/search?q=bridget+riley&sxsrf=ALeKk02lsIcZCThk7Yg8OjUJ1joyP8Vikg:1600977984353&source=lnms&tbm=isch&sa=X&ved=2ahUKEwiJtLPgy4LsAhVQiFkKHcxoDi0Q_AUoAXoECB8QAw&biw=960&bih=946)
