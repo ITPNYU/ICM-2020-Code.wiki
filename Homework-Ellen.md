@@ -8,7 +8,7 @@ Welcome to ICM Section 7's Wiki Page!
 - [Week 1 Introduction and Drawing](https://github.com/ITPNYU/ICM-2020-Code/wiki/Homework-Ellen#-week-1-introduction--drawing)
 - [Week 2 Animation: Variables](https://github.com/ITPNYU/ICM-2020-Code/wiki/Homework-Ellen#-week-2-animation-variables)
 - [Week 3 Interaction: Conditionals](https://github.com/ITPNYU/ICM-2020-Code/wiki/Homework-Ellen#-week-3-interaction-conditionals)
-- [Week 4 Repetition: Loops]()
+- [Week 4 Repetition: Loops](https://github.com/ITPNYU/ICM-2020-Code/wiki/Homework-Ellen#-week-4-repetition-loops)
 
 
 ## ☆ Contacting Ellen
