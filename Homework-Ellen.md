@@ -8,6 +8,7 @@ Welcome to ICM Section 7's Wiki Page!
 - [Week 1 Introduction and Drawing](https://github.com/ITPNYU/ICM-2020-Code/wiki/Homework-Ellen#-week-1-introduction--drawing)
 - [Week 2 Animation: Variables](https://github.com/ITPNYU/ICM-2020-Code/wiki/Homework-Ellen#-week-2-animation-variables)
 - [Week 3 Interaction: Conditionals](https://github.com/ITPNYU/ICM-2020-Code/wiki/Homework-Ellen#-week-3-interaction-conditionals)
+- [Week 4 Repetition: Loops]()
 
 
 ## ☆ Contacting Ellen
@@ -163,3 +164,28 @@ Meeting Monday, September 21 @ 8:00PM - 10:30PM ET
 - **WORK IN PAIRS:** In general this week, you should work with rule-based animation, motion, and interaction. You can use the ideas below or invent your own assignment. Can you divide an idea into two parts and combine those parts? (e.g. One of you codes the input behaviors and the other one codes the output behaviors.) Can you swap sketches and riff of of your partner's work? You can complete the assignment together or break off and finish individually. Everyone should still submit their own blog post.
   - Try making a rollover, button, or slider from scratch. Compare your code to the [examples on github](https://github.com/ITPNYU/ICM-2015/tree/master/03_interaction/GUI). In Week 7 we'll look at how this compares to interface elements we get for free from the browser.
   - Tie the above two together and have an interface element control the visual design or behavior of other elements in your sketch.
+
+## ☆ Week 4 Repetition: Loops
+
+Meeting Monday, September 28 @ 8:00PM - 10:30PM ET
+
+### 📚 Resources
+
+- [Week 4 Curriculum Outline](https://github.com/ITPNYU/ICM-2020-Code/blob/master/weeks/04_loops.md)
+- [Our Miro Board](https://miro.com/app/board/o9J_km4d81w=/)
+-
+
+### 📺 Watch / Read
+
+- For a review, [Happy Coding Tutorial: For Loops](https://happycoding.io/tutorials/p5js/for-loops)
+- For next week's topic, Functions:
+  - [Videos 5.1 - 5.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) (~30 min)
+  - If you prefer reading, [Getting Started with p5.js](https://bobcat.library.nyu.edu/primo-explore/search?query=any,contains,getting%20started%20with%20p5.js&tab=all&search_scope=all&sortby=date&vid=NYU&facet=frbrgroupid,include,655886890&lang=en_US&mode=basic&offset=0): Chapter 9 Functions
+- Code examples: [The Coding Train](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js) and [Getting Started with p5.js](https://github.com/lmccart/gswp5.js-code)
+
+### 👉 Assignment
+
+- Test yourself: complete [Worksheet 4](https://docs.google.com/document/d/1rJ_SzTJgiFfSvuDftNk-7mA7KIxaskHYXW1W1-CL0JQ/edit)
+- Make something with a lot of repetition, more than you want to hand-code.
+  - You could take something you've already done where there was a lot of repetition in the code and see if you can re-write it using a loop so that instead of 28 lines of code that call rect(), you have 1 line of code calls rect() inside of a loop that goes around 28 times. How do you need to rework the way you position that rect() in order to make it work in a loop?
+  - Or try creating an algorithmic design with simple parameters. One example is to invent your own [10PRINT](https://10print.org/) design. Here are some resources: [Coding Train Coding Challenge: 10PRINT](https://www.youtube.com/watch?v=bEyTZ5ZZxZs&vl=en) and [example code](https://gist.github.com/shiffman/e683b93f5600dbb7495f). Another source of inspiration: [Sol Lewitt's Wall Drawings](https://massmoca.org/sol-lewitt/).
