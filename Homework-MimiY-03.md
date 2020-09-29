@@ -22,7 +22,7 @@
    * Nick Parisi & Jingyuan Li -- [Week 3 Post](http://wp.nyu.edu/spacethewhale/icm-week-3/), [Group Project](https://editor.p5js.org/Lea-0821/sketches/7UbAHbfSR)
    * Stephanie Chen + Rebecca Melman -- [ICM-Week3-Blog](https://stephaniechenitp.com/2020/09/24/icm-week3/), [Group Sketch](https://editor.p5js.org/stephaniechen55/sketches/Txl2PlCkx)
    * Keunjung Bae + Qiuyu Guo -- [Group Project](https://editor.p5js.org/qguo1/sketches/OzSI_y_6J)
-   * Kyungah kim & Shannon Hu -- [Group Sketch](https://editor.p5js.org/shannonhu96/sketches/EvEVKmHnM)
+   * Kyungah kim & Shannon Hu -- [Group Sketch](https://editor.p5js.org/shannonhu96/sketches/EvEVKmHnM), [Week3 Blog](https://wp.nyu.edu/shannonhu/icm-week3-blog/)
    * Michael Zhou & Jung Huh -- [Week3 Blog](http://junghuh.com/intro-to-comp-media-3/), [Group Project](https://editor.p5js.org/MichaelZ/sketches/9q7tI_Evs)
  
 ***
