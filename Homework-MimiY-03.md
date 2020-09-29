@@ -24,6 +24,7 @@
    * Keunjung Bae + Qiuyu Guo -- [Group Project](https://editor.p5js.org/qguo1/sketches/OzSI_y_6J)
    * Kyungah kim & Shannon Hu -- [Group Sketch](https://editor.p5js.org/shannonhu96/sketches/EvEVKmHnM), [Week3 Blog](https://wp.nyu.edu/shannonhu/icm-week3-blog/)
    * Michael Zhou & Jung Huh -- [Week3 Blog](http://junghuh.com/intro-to-comp-media-3/), [Group Project](https://editor.p5js.org/MichaelZ/sketches/9q7tI_Evs)
+ * Michael Zhou - [ Additional Week3 Blog ] (https://www.michaelzhou.news/icm/week3) -- group project see link above
    * MarcelW & CharlinW -- [Week3 sketch](https://editor.p5js.org/MarcelWang/sketches/RqAEALH6V)
  
  
