@@ -109,3 +109,28 @@
 * Nick Boss -- [ICM Week 1](https://www.notion.so/ICM-Week-1-1e891691f1e043b79557826a9f62d0cf)
 * Daniel Rautenbach -- [Blog Post & Portrait](https://www.notion.so/danielrautenbach/How-Computation-Applies-to-my-Interests-57f03339a524476f9ccd97ae49bd10eb)
 * Eamon Goodman -- [Blog Post](https://wp.nyu.edu/eamon_goodblog/category/intro-to-computational-media/), [Venusian Life](https://editor.p5js.org/EamonGoodman/sketches/K_PolW4Gp), [Bonus Venus](https://editor.p5js.org/EamonGoodman/sketches/EMAnBmPUp)
+
+***
+
+## Week 4
+* RESOURCES FROM CLASS:
+   * [Loops](https://github.com/ITPNYU/ICM-2020-Code/blob/master/weeks/04_loops.md)
+     
+* TEST YOURSELF: Complete [Worksheet 4](https://docs.google.com/document/d/1-6c8S_7GDtQyHAjPXZx5LlIz-J4wTir15nviWrPSwx0/edit?usp=sharing)
+
+* DO: Make something with a lot of repetition, more than you want to hand-code. You could take something you've already done where there was a lot of repetition in the code and see if you can re-write it using a loop so that instead of 28 lines of code that call rect(), you have 1 line of code calls rect() inside of a loop that goes around 28 times. How do you need to rework the way you position that rect() in order to make it work in a loop? Try creating an algorithmic design with simple parameters.  (One example is [10PRINT](htt://10print.org/), [example code](https://gist.github.com/shiffman/e683b93f5600dbb7495f)). 
+
+* READ / WATCH
+   * [Videos 5.1-5.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) in the learning p5.js series.
+   * Getting Started with p5.js chapters 9-10
+
+* RUN CODE
+   - [Examples for Videos 5.1-5.3](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
+   - [Getting Started with p5 Examples Chapters 9-10](https://github.com/lmccart/gswp5.js-code)
+   - [Learning Processing examples ported to p5.js Chapters 7-8](https://github.com/shiffman/LearningProcessing-p5.js)
+
+* ASK
+      * Post at least 1 question on [Discourse](https://discourse.itp.io/c/icm/5/) with the tag _icm003_ Please feel free to answer each other's questions. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
+ 
+#### Homework Links
+   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
