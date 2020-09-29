@@ -173,7 +173,10 @@ Meeting Monday, September 28 @ 8:00PM - 10:30PM ET
 
 - [Week 4 Curriculum Outline](https://github.com/ITPNYU/ICM-2020-Code/blob/master/weeks/04_loops.md)
 - [Our Miro Board](https://miro.com/app/board/o9J_km4d81w=/)
--
+- p5 Demo Sketches:
+  - [Loop as counter (anatomy of a loop)](https://editor.p5js.org/enickles/sketches/H5lky0KnZ)
+  - [Counting by columns vs pixels](https://editor.p5js.org/enickles/sketches/jBty2KmT9)
+  - [A grid with nested for loops](https://editor.p5js.org/enickles/sketches/sQcPhcbMx)
 
 ### 📺 Watch / Read
 
