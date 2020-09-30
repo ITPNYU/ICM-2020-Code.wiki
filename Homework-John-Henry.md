@@ -9,6 +9,7 @@ Welcome to ICM Section 1's Wiki Page!
 - [Week 1 Introduction and Drawing](#-week-1-introduction--drawing)
 - [Week 2 Animation: Variables](#-week-2-animation-variables)
 - [Week 3 Interaction: Conditionals](#-week-3-interaction-conditionals)
+- [Week 4 Repetition: Loops](#-week-4-repetition-loops)
 
 ## ☆ Contacting John Henry
 
@@ -169,4 +170,43 @@ Meeting Wednesday, September 23 @ 8:00PM - 10:30PM ET
   - If you prefer reading:
     - Allison Parrish's tutorial [Expressions and Variables](https://creative-coding.decontextualize.com/expressions-variables-and-loops/)
     - [Getting Started with p5.js](https://bobcat.library.nyu.edu/primo-explore/search?query=any,contains,getting%20started%20with%20p5.js&tab=all&search_scope=all&sortby=date&vid=NYU&facet=frbrgroupid,include,655886890&lang=en_US&mode=basic&offset=0): Chapter 4 Variables, examples 4-5 to 4-13
+- Code examples: [The Coding Train](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js) and [Getting Started with p5.js](https://github.com/lmccart/gswp5.js-code)
+
+## ☆ Week 4 Repetition: Loops
+
+Meeting Wednesday, September 30 @ 8:00PM - 10:30PM ET
+
+### Inspiration
+
+- Inspiration from the art world: [Vera Molnar](https://www.google.com/search?q=vera+molnar) | [Bridget Riley](https://www.google.com/search?q=bridget+riley)
+
+### 📚 Resources
+
+- [Week 4 Curriculum Outline](https://github.com/ITPNYU/ICM-2020-Code/blob/master/weeks/04_loops.md)
+- [Sketches for Class](https://editor.p5js.org/jht1493/collections/yUJfP7UdD)
+  - [parts 3 hover](https://editor.p5js.org/jht1493/sketches/FQuUs0kYM)
+  - [part_hit color](https://editor.p5js.org/jht1493/sketches/Un9KFJDLT)
+  - [create_checkbox grid](https://editor.p5js.org/jht1493/sketches/SKeY2q3MI)
+  - [grid loop starter](https://editor.p5js.org/jht1493/sketches/9jQy06NyD)
+
+### 📺 Watch / Read
+
+- For a review, [Happy Coding Tutorial: For Loops](https://happycoding.io/tutorials/p5js/for-loops)
+
+### 👉 Assignment
+
+- Test yourself: complete [Worksheet 4](https://docs.google.com/document/d/117Uk1eSS9yzf-H35RXndyp2o3l9c-w95cs7Cum79QN0/edit)
+- Make something with a lot of repetition, more than you want to hand-code.
+  - You could take something you've already done where there was a lot of repetition in the code and see if you can re-write it using a loop so that instead of 28 lines of code that call rect(), you have 1 line of code calls rect() inside of a loop that goes around 28 times. How do you need to rework the way you position that rect() in order to make it work in a loop?
+  - Or try creating an algorithmic design with simple parameters.
+    One example is to invent your own [10PRINT](https://10print.org/) design. Here are some resources:
+    [Coding Train Coding Challenge: 10PRINT](https://www.youtube.com/watch?v=bEyTZ5ZZxZs&vl=en) and
+    [example code](https://editor.p5js.org/jht1493/sketches/tZpRbsqHg).
+    Another source of inspiration: [Sol Lewitt's Wall Drawings](https://massmoca.org/sol-lewitt/).
+
+### 📺 Watch / Read - for next week
+
+- For next week's topic, Functions:
+  - [Videos 5.1 - 5.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) (~30 min)
+  - If you prefer reading, [Getting Started with p5.js](https://bobcat.library.nyu.edu/primo-explore/search?query=any,contains,getting%20started%20with%20p5.js&tab=all&search_scope=all&sortby=date&vid=NYU&facet=frbrgroupid,include,655886890&lang=en_US&mode=basic&offset=0): Chapter 9 Functions
 - Code examples: [The Coding Train](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js) and [Getting Started with p5.js](https://github.com/lmccart/gswp5.js-code)
