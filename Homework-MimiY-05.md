@@ -18,7 +18,7 @@
  
 #### Homework Links: 1 Sketch Per Pair
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code) -- any other comments
-
+    Team members:Zhaozhi Liu, Todd Whitney- https://editor.p5js.org/zhaliu20/sketches/Ps8060Auw
 ***
 
 ## Week 2
