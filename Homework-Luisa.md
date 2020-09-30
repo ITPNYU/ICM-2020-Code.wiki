@@ -140,14 +140,15 @@ If you find yourself struggling, there are many forms of support at ITP:
    - [Learning Processing examples ported to p5.js Chapters 7-8](https://github.com/shiffman/LearningProcessing-p5.js)
 
 ## Week 5. Organization: Functions
-* RESOURCES FROM CLASS:
-   * [Functions](https://github.com/ITPNYU/ICM-2019-Code/blob/master/weeks/05_functions.md)
+* RESOURCES FROM CLASS
+   - [Functions](https://github.com/ITPNYU/ICM-2019-Code/blob/master/weeks/05_functions.md)
 
 
 * TEST YOURSELF
    - Complete the [Worksheet](https://docs.google.com/document/d/1oZClztGYg-H89fWgJXpt9HiZtZZQWmGHqaN4S-RE7Uw/edit#heading=h.gjdgxs)
 
-* DO: The idea this week is to explore re-organizing your code.  It is 100% legitimate to turn in a version of a previous assignment where nothing changes for the end user, but the code has been restructured.  You may, however, choose to try a new experiment from scratch. Aim to keep `setup()` and `draw()` as clean as possible, and do everything (all calculations, drawing, etc.) in functions that you create yourself. Possibilities (choose one or more): 
+* DO 
+   - The idea this week is to explore re-organizing your code.  It is 100% legitimate to turn in a version of a previous assignment where nothing changes for the end user, but the code has been restructured.  You may, however, choose to try a new experiment from scratch. Aim to keep `setup()` and `draw()` as clean as possible, and do everything (all calculations, drawing, etc.) in functions that you create yourself. Possibilities (choose one or more): 
      - Reorganize "groups of variables" into objects. | [How to do this.](https://www.youtube.com/watch?v=-e5h4IGKZRY)
      - Break code out of `setup()` and `draw()` into functions.
      - Use a function to draw a complex design multiple times with different arguments.
