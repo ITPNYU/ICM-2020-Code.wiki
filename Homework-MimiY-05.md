@@ -1,7 +1,6 @@
 ## Week 4
 * RESOURCES FROM CLASS:
    * [Loops](https://github.com/ITPNYU/ICM-2020-Code/blob/master/weeks/04_loops.md)
-   * [Loops](https://github.com/ITPNYU/ICM-2020-Code/blob/master/weeks/04_loops.md)
    * [Leave the Light On](https://editor.p5js.org/icm4.0/sketches/3TgiknDXU)
    * [Deriving Bouncing Ball](https://editor.p5js.org/icm4.0/sketches/2_iBovi3q)
    * [Miro Board](https://miro.com/app/board/o9J_kkUeLEg=/)
