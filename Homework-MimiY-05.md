@@ -24,7 +24,7 @@
 * Lilo and Eamon - [Collab sketch](https://editor.p5js.org/EamonGoodman/sketches/qJQOPc6IT) | [Lilo's blog](https://lirazpprimo.wixsite.com/lilosblog/post/week-3-animation-motion-and-interaction) | [Eamon's blog]  
 * Tinrey and Wasif - [Collab Sketch](https://editor.p5js.org/tinreywang/sketches/O7LOxRPgU) | [Tinrey's Blog](https://www.notion.so/Class-3-9-23-2020-cdf32318973c468c889d8ec7d9c4e4cf)
 **
-* David Leyva and Morgan Chen -- [David's Blog Post] (https://wp.nyu.edu/davidaleyva/week-3/), [Collab Sketch] (https://editor.p5js.org/David9297/sketches/NNdzEmc6o)
+* David Leyva and Morgan Chen -- [David's Blog Post](https://wp.nyu.edu/davidaleyva/week-3/), [Collab Sketch](https://editor.p5js.org/David9297/sketches/NNdzEmc6o)
 
 ## Week 2
 
