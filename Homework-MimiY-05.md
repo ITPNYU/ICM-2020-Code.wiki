@@ -1,3 +1,37 @@
+## Week 4
+* RESOURCES FROM CLASS:
+   * [Loops](https://github.com/ITPNYU/ICM-2020-Code/blob/master/weeks/04_loops.md)
+   * [Leave the Light On](https://editor.p5js.org/icm4.0/sketches/3TgiknDXU)
+   * [Deriving Bouncing Ball](https://editor.p5js.org/icm4.0/sketches/2_iBovi3q)
+   * [Miro Board](https://miro.com/app/board/o9J_kkUeLEg=/)
+   * [Loop as Counter](https://editor.p5js.org/icm4.0/sketches/aqm59Md0A)
+   * [Counting Pixels versus Columns](https://editor.p5js.org/icm4.0/sketches/VX1SZC-v6)
+   * Worksheet answers to questions we didn't cover in class:
+      * [Q3: Code your own slider](https://editor.p5js.org/icm4.0/sketches/qGNranJ-J)
+      * [Q5: Sync bouncing the ball with bouncing the color without using map()](https://editor.p5js.org/icm4.0/sketches/ZUfrOWdjl)
+
+     
+* TEST YOURSELF: Complete [Worksheet 4](https://docs.google.com/document/d/1-6c8S_7GDtQyHAjPXZx5LlIz-J4wTir15nviWrPSwx0/edit?usp=sharing)
+
+* DO: Make something with a lot of repetition, more than you want to hand-code. You could take something you've already done where there was a lot of repetition in the code and see if you can re-write it using a loop so that instead of 28 lines of code that call rect(), you have 1 line of code calls rect() inside of a loop that goes around 28 times. How do you need to rework the way you position that rect() in order to make it work in a loop? Try creating an algorithmic design with simple parameters.  (One example is [10PRINT](htt://10print.org/), [example code](https://gist.github.com/shiffman/e683b93f5600dbb7495f)). 
+
+* READ / WATCH
+   * [Videos 5.1-5.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)(~40min) in the learning p5.js series.
+   * Getting Started with p5.js chapters 9-10
+
+* RUN CODE
+   - [Examples for Videos 5.1-5.3](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
+   - [Getting Started with p5 Examples Chapters 9-10](https://github.com/lmccart/gswp5.js-code)
+   - [Learning Processing examples ported to p5.js Chapters 7-8](https://github.com/shiffman/LearningProcessing-p5.js)
+
+* ASK
+      * Post at least 1 question on [Discourse](https://discourse.itp.io/c/icm/5/) with the tag _icm003_ Please feel free to answer each other's questions. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
+ 
+#### Homework Links
+   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
+
+***
+
 ## Week 3
 * RESOURCES FROM CLASS:
    * [Conditionals](https://github.com/ITPNYU/ICM-2020-Code/blob/master/weeks/03_interaction.md)
@@ -18,12 +52,14 @@
  
 #### Homework Links: 1 Sketch Per Pair
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code) -- any other comments
-    Team members:Zhaozhi Liu, Todd Whitney- https://editor.p5js.org/zhaliu20/sketches/Ps8060Auw
-   * LIU EN TUNG & Daniel Rautenbach - [Collab Sketch](https://editor.p5js.org/darnyill/sketches/HLiCKShEg) | [EN TUNG's Post](https://mini84928.wixsite.com/mysite/post/it-s-time-to-play-icm-w3) | [Daniel's Post]
-* Weiwei & Anh - Group Work[Collab Sketch](https://editor.p5js.org/MA2596/sketches/zwDsJfonQ) | Anh's Blog | WeiWei's Blog （https://wp.nyu.edu/tischschoolofthearts-weiweizzz/icm-week-3/）
-* Lilo and Eamon - [Collab sketch](https://editor.p5js.org/EamonGoodman/sketches/qJQOPc6IT) | [Lilo's blog]
-(https://lirazpprimo.wixsite.com/lilosblog/post/week-3-animation-motion-and-interaction). 
-***
+    Team members:
+   *Zhaozhi Liu, Todd Whitney- https://editor.p5js.org/zhaliu20/sketches/Ps8060Auw
+   * LIU EN TUNG & Daniel Rautenbach - [Collab Sketch](https://editor.p5js.org/darnyill/sketches/HLiCKShEg) | [EN TUNG's Post](https://mini84928.wixsite.com/mysite/post/it-s-time-to-play-icm-w3) | [Daniel's Post](https://www.notion.so/danielrautenbach/Collaboration-with-En-Tung-8052d1b3f4954172ad118f6915534387)
+* Weiwei & Anh - [Collab Sketch](https://editor.p5js.org/MA2596/sketches/zwDsJfonQ) | [Anh's Blog](https://wp.nyu.edu/anh/2020/09/30/week-3/) | [WeiWei's Blog](https://wp.nyu.edu/tischschoolofthearts-weiweizzz/icm-week-3/)
+* Lilo and Eamon - [Collab sketch](https://editor.p5js.org/EamonGoodman/sketches/qJQOPc6IT) | [Lilo's blog](https://lirazpprimo.wixsite.com/lilosblog/post/week-3-animation-motion-and-interaction) | [Eamon's blog](https://wp.nyu.edu/eamon_goodblog/2020/09/30/carousel-chaos-week-3/)
+* Tinrey and Wasif - [Collab Sketch](https://editor.p5js.org/wasifhyder/sketches/YQXqkV1Im) | [Tinrey's Blog](https://www.notion.so/Class-3-9-23-2020-cdf32318973c468c889d8ec7d9c4e4cf) | [Wasif's Blog](https://www.notion.so/wasifhyder/Rule-Based-Animation-Sketch-90b99046b66943d896838afe9317841b)
+**
+* David Leyva and Morgan Chen -- [David's Blog Post](https://wp.nyu.edu/davidaleyva/week-3/), [Collab Sketch](https://editor.p5js.org/David9297/sketches/NNdzEmc6o)
 
 ## Week 2
 
@@ -116,25 +152,3 @@
 
 ***
 
-## Week 4
-* RESOURCES FROM CLASS:
-   * [Loops](https://github.com/ITPNYU/ICM-2020-Code/blob/master/weeks/04_loops.md)
-     
-* TEST YOURSELF: Complete [Worksheet 4](https://docs.google.com/document/d/1-6c8S_7GDtQyHAjPXZx5LlIz-J4wTir15nviWrPSwx0/edit?usp=sharing)
-
-* DO: Make something with a lot of repetition, more than you want to hand-code. You could take something you've already done where there was a lot of repetition in the code and see if you can re-write it using a loop so that instead of 28 lines of code that call rect(), you have 1 line of code calls rect() inside of a loop that goes around 28 times. How do you need to rework the way you position that rect() in order to make it work in a loop? Try creating an algorithmic design with simple parameters.  (One example is [10PRINT](htt://10print.org/), [example code](https://gist.github.com/shiffman/e683b93f5600dbb7495f)). 
-
-* READ / WATCH
-   * [Videos 5.1-5.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) in the learning p5.js series.
-   * Getting Started with p5.js chapters 9-10
-
-* RUN CODE
-   - [Examples for Videos 5.1-5.3](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
-   - [Getting Started with p5 Examples Chapters 9-10](https://github.com/lmccart/gswp5.js-code)
-   - [Learning Processing examples ported to p5.js Chapters 7-8](https://github.com/shiffman/LearningProcessing-p5.js)
-
-* ASK
-      * Post at least 1 question on [Discourse](https://discourse.itp.io/c/icm/5/) with the tag _icm003_ Please feel free to answer each other's questions. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
- 
-#### Homework Links
-   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
