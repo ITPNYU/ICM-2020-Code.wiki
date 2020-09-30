@@ -20,7 +20,7 @@
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code) -- any other comments
     Team members:
    *Zhaozhi Liu, Todd Whitney- https://editor.p5js.org/zhaliu20/sketches/Ps8060Auw
-   * LIU EN TUNG & Daniel Rautenbach - [Collab Sketch](https://editor.p5js.org/darnyill/sketches/HLiCKShEg) | [EN TUNG's Post](https://mini84928.wixsite.com/mysite/post/it-s-time-to-play-icm-w3) | [Daniel's Post]
+   * LIU EN TUNG & Daniel Rautenbach - [Collab Sketch](https://editor.p5js.org/darnyill/sketches/HLiCKShEg) | [EN TUNG's Post](https://mini84928.wixsite.com/mysite/post/it-s-time-to-play-icm-w3) | [Daniel's Post] (https://www.notion.so/danielrautenbach/Collaboration-with-En-Tung-8052d1b3f4954172ad118f6915534387)
 * Weiwei & Anh - [Collab Sketch](https://editor.p5js.org/MA2596/sketches/zwDsJfonQ) | [Anh's Blog](https://wp.nyu.edu/anh/2020/09/30/week-3/) | [WeiWei's Blog](https://wp.nyu.edu/tischschoolofthearts-weiweizzz/icm-week-3/)
 * Lilo and Eamon - [Collab sketch](https://editor.p5js.org/EamonGoodman/sketches/qJQOPc6IT) | [Lilo's blog](https://lirazpprimo.wixsite.com/lilosblog/post/week-3-animation-motion-and-interaction) | [Eamon's blog]  
 * Tinrey and Wasif - [Collab Sketch](https://editor.p5js.org/tinreywang/sketches/O7LOxRPgU) | [Tinrey's Blog](https://www.notion.so/Class-3-9-23-2020-cdf32318973c468c889d8ec7d9c4e4cf)
