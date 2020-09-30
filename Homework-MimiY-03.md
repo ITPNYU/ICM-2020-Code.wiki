@@ -103,7 +103,7 @@
 * Jung Huh -- [ICM-W2-blog](http://junghuh.com/itp-intro-to-comp-media-2/), [W2 Assign](https://editor.p5js.org/jhuh3226/sketches/hYDT2R0To)
 * Shannon Hu -- [ICM-week 2-blog](http://wp.nyu.edu/shannonhu/icm-week2-blog/), [button&circle](https://editor.p5js.org/shannonhu96/sketches/-cdag45Gh)
 * Zack Kampf -- [Week 2](www.kampfz.com/icm/2020/9/21/week-2), [Mouse Ears 2](https://editor.p5js.org/zsk236/sketches/JusNk5bwg)
-* Rebecca Melman - [Flower](https://editor.p5js.org/rebox37/sketches/9whe_c4YK)
+* Rebecca Melman - [Flower](https://editor.p5js.org/rebox37/sketches/9whe_c4YK) [Week 2 blog](https://rebeccamelman1.wixsite.com/itpblog/post/week-2-1)
 * Qiuyu Guo - [ICM WEEK2](https://editor.p5js.org/qguo1/sketches/9O_Xsw0qp)
 * Keunjung Bae - [blog](http://www.keunjungbae.com/2020/09/21/icm-week-02-refactoring-my-sketch/)/ [sketch](https://editor.p5js.org/kjbae0101/sketches/wXozgSp07)
 * Michael Zhou - [ICM-Week2-Blog](https://www.michaelzhou.news/icm/week2), [attention](https://editor.p5js.org/MichaelZ/sketches/O_Y7TYxVS)
