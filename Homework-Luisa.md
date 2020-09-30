@@ -158,7 +158,7 @@ If you find yourself struggling, there are many forms of support at ITP:
    - [More resources and code examples](https://github.com/ITPNYU/ICM-2019-Code/blob/master/weeks/06_objects.md)
    - Getting Started with p5.js chapters 10-11
 
-* Examples
+* RUN CODE
    - [Week 4 Examples](https://github.com/ITPNYU/ICM-2020/blob/master/weeks/04_functions.md)
    - [New object syntax](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes)
    - Video Examples for [Objects](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js/06) and [Arrays](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js/07)
