@@ -21,7 +21,7 @@
     Team members:Zhaozhi Liu, Todd Whitney- https://editor.p5js.org/zhaliu20/sketches/Ps8060Auw
    * LIU EN TUNG & Daniel Rautenbach - [Collab Sketch](https://editor.p5js.org/darnyill/sketches/HLiCKShEg) | [EN TUNG's Post](https://mini84928.wixsite.com/mysite/post/it-s-time-to-play-icm-w3) | [Daniel's Post]
 * Weiwei & Anh - Group Work[Collab Sketch](https://editor.p5js.org/MA2596/sketches/zwDsJfonQ) | Anh's Blog | WeiWei's Blog （https://wp.nyu.edu/tischschoolofthearts-weiweizzz/icm-week-3/）
-* Lilo and Eamon - [Collab sketch](https://editor.p5js.org/EamonGoodman/sketches/qJQOPc6IT) | Lilo's blog(https://lirazpprimo.wixsite.com/lilosblog/post/week-3-animation-motion-and-interaction) 
+* Lilo and Eamon - [Collab sketch](https://editor.p5js.org/EamonGoodman/sketches/qJQOPc6IT) [Lilo's blog] (https://lirazpprimo.wixsite.com/lilosblog/post/week-3-animation-motion-and-interaction) 
 ***
 
 ## Week 2
