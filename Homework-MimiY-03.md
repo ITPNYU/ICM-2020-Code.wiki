@@ -4,6 +4,8 @@
    * [Leave the Light On](https://editor.p5js.org/icm4.0/sketches/3TgiknDXU)
    * [Deriving Bouncing Ball](https://editor.p5js.org/icm4.0/sketches/2_iBovi3q)
    * [Miro Board](https://miro.com/app/board/o9J_kkXtoEs=/)
+   * [Loop as Counter](https://editor.p5js.org/icm4.0/sketches/aqm59Md0A)
+   * [Counting Pixels versus Columns](https://editor.p5js.org/icm4.0/sketches/VX1SZC-v6)
    * Worksheet answers to questions we didn't cover in class:
       * [Q3: Code your own slider](https://editor.p5js.org/icm4.0/sketches/qGNranJ-J)
       * [Q5: Sync bouncing the ball with bouncing the color without using map()](https://editor.p5js.org/icm4.0/sketches/ZUfrOWdjl)
