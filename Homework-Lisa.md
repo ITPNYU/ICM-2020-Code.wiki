@@ -181,3 +181,34 @@ Or make something new!
 * [Getting Started with p5 Examples Chapters 9-10](https://github.com/lmccart/gswp5.js-code)
 * [Learning Processing examples ported to p5.js Chapters 7-8](https://github.com/shiffman/LearningProcessing-p5.js) 
 
+## Week 5 — Oct 2, 2020
+
+### Class Notes
+
+* [Whiteboard]()
+* Class Example 1 — 
+
+### Class Links
+
+### Assignments 
+* [Complete this worksheet](https://docs.google.com/document/d/1xmLcruMPHNp6LX3JZFfXvwxP6-v0qouBXTi_xfuP3N8/edit?usp=sharing). You must be logged in with your NYU account to access the worksheet. 
+*  The idea this week is to explore re-organizing your code. It is 100% legitimate to turn in a version of a previous assignment where nothing changes for the end user, but the code has been restructured.  You may, however, choose to try a new experiment from scratch. Aim to keep `setup()` and `draw()` as clean as possible, and do everything (all calculations, drawing, etc.) in functions that you create yourself. Possibilities (choose one or more): 
+     - Reorganize "groups of variables" into objects. | [How to do this.](https://www.youtube.com/watch?v=-e5h4IGKZRY)
+     - Break code out of `setup()` and `draw()` into functions.
+     - Use a function to draw a complex design multiple times with different arguments.
+     - If you are feeling ambitious, try embedding a function into an object.
+* Post at least 1 question on [Discourse](https://discourse.itp.io/c/icm/5/) with the tag _icm006_ Please feel free to answer each other's questions. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
+* Write a blog post documenting your work. 
+* Submit your homework using [this form](https://forms.gle/bMNhZboi1CG9dEtA7). Assignments are due the night before (or at least an hour before) class starts.  
+
+### Read / Watch for Next Class 
+* [Videos 2.3, 6.1-6.3, 7.1-7.7](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)(~2h 15m)
+* [More resources and code examples](https://github.com/ITPNYU/ICM-2019-Code/blob/master/weeks/06_objects.md)
+* Getting Started with p5.js chapters 10-11
+
+### Run Code 
+* [Week 5 Examples](https://github.com/ITPNYU/ICM-2020-Code/blob/master/weeks/05_functions.md)
+* [New object syntax](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes)
+* Video Examples for [Objects]https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js/06) and [Arrays](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js/07)
+    - [Getting Started with p5.js Chapters 10-11](https://github.com/lmccart/gswp5.js-code)
+    - [Learning Processing examples Chapters 8-9](https://github.com/shiffman/LearningProcessing-p5.js)
