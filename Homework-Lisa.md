@@ -209,6 +209,6 @@ Or make something new!
 ### Run Code 
 * [Week 5 Examples](https://github.com/ITPNYU/ICM-2020-Code/blob/master/weeks/05_functions.md)
 * [New object syntax](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes)
-* Video Examples for [Objects]https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js/06) and [Arrays](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js/07)
+* Video Examples for [Objects](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js/06) and [Arrays](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js/07)
     - [Getting Started with p5.js Chapters 10-11](https://github.com/lmccart/gswp5.js-code)
     - [Learning Processing examples Chapters 8-9](https://github.com/shiffman/LearningProcessing-p5.js)
