@@ -142,6 +142,11 @@ If you find yourself struggling, there are many forms of support at ITP:
 ## Week 5. Organization: Functions
 * RESOURCES FROM CLASS
    - [Functions](https://github.com/ITPNYU/ICM-2019-Code/blob/master/weeks/05_functions.md)
+   - Code: 
+        - [Ring: draw shapes around a circle](https://editor.p5js.org/luisa/sketches/KL3Pijs1m)
+        - [Rings function](https://editor.p5js.org/luisa/sketches/kRD2m057R)
+        - [Exclamator](https://editor.p5js.org/luisa/sketches/d1WWxzG1X) - Challenge: modify the function so that it returns the text plus _n_ exclamation marks
+
 
 
 * TEST YOURSELF
@@ -153,6 +158,9 @@ If you find yourself struggling, there are many forms of support at ITP:
      - Break code out of `setup()` and `draw()` into functions.
      - Use a function to draw a complex design multiple times with different arguments.
      - If you are feeling ambitious, try embedding a function into an object.
+
+* FEEDBACK:
+   - If you haven't yet, please take a few minutes to complete [this feedback form](https://forms.gle/ChxnYWNCo1Ef5JP8A) - how is this class going so far? 
 
 * READ / WATCH
    - [Videos 2.3, 6.1-6.3, 7.1-7.7](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)(~2h 15m)
