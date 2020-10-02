@@ -185,10 +185,13 @@ Or make something new!
 
 ### Class Notes
 
-* [Whiteboard]()
-* Class Example 1 — 
+* [Whiteboard](https://github.com/lisajamhoury/whiteboards/blob/master/icm-fall-2020/week5.png)
+* Class Example 1 — [Cross pattern maker with functions!](https://editor.p5js.org/lisajamhoury/sketches/zI1X2UpPz)
+* Class Example 2 — [Portable function that returns a number times two](https://editor.p5js.org/lisajamhoury/sketches/pWsr2qO8h)
+* Class Example 3 — [Nested loop with squares — refactored with functions](https://editor.p5js.org/lisajamhoury/sketches/1K56hOB4S)
 
 ### Class Links
+* [Guest Tutorial #6: The Modulo Operator with Golan Levin](https://www.youtube.com/watch?v=r5Iy3v1co0A)
 
 ### Assignments 
 * [Complete this worksheet](https://docs.google.com/document/d/1xmLcruMPHNp6LX3JZFfXvwxP6-v0qouBXTi_xfuP3N8/edit?usp=sharing). You must be logged in with your NYU account to access the worksheet. 
