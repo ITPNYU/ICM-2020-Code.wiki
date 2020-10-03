@@ -105,6 +105,7 @@
    * Morgan Chen -- [Vampira2](https://editor.p5js.org/princemorgan/sketches/8jjFmFmm1)
    * Nick Boss -- [Blog Post](https://www.notion.so/ICM-Week-3-35d46d55dd4c42fab9018aa747dadf45) | [Pikachu Perlin Painter](https://editor.p5js.org/nbossn/sketches/n7Oax5OXc)
    * Todd Whitney--[Blog to Come] | https://editor.p5js.org/raretodd/sketches/wtCdTFSQv
+   * Daniel Rautenbach -- [Blog Post](https://www.notion.so/danielrautenbach/Basics-of-movement-and-interaction-f5d132ba5c89411ab99271f8153c3c47) | [Animated Self Portrait](https://editor.p5js.org/darnyill/sketches/vwZKuqjxF)
 
 ***
 
