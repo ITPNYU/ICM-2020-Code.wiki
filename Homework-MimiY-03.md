@@ -29,6 +29,8 @@
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
    * Zack Kampf -- [Week 4](www.kampfz.com/icm/2020/10/1/week-4), [Geometric Pattern](https://editor.p5js.org/zsk236/sketches/Jc_yOX-6Q)
+* Michael Zhou -- [Week 4](https://www.michaelzhou.news/icm/week4), [Rings](https://editor.p5js.org/MichaelZ/sketches/ikQklfG79) -- Please view with a new window, as it the sketch might crash the window.
+
 
 *** 
 
