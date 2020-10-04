@@ -9,6 +9,7 @@ Welcome to ICM Section 7's Wiki Page!
 - [Week 2 Animation: Variables](https://github.com/ITPNYU/ICM-2020-Code/wiki/Homework-Ellen#-week-2-animation-variables)
 - [Week 3 Interaction: Conditionals](https://github.com/ITPNYU/ICM-2020-Code/wiki/Homework-Ellen#-week-3-interaction-conditionals)
 - [Week 4 Repetition: Loops](https://github.com/ITPNYU/ICM-2020-Code/wiki/Homework-Ellen#-week-4-repetition-loops)
+- [Week 5 Organization: Functions ...and Introducing Arrays and Objects](https://github.com/ITPNYU/ICM-2020-Code/wiki/Homework-Ellen#-week-5-organization-functions-and-introducing-arrays-and-objects)
 
 
 ## ☆ Contacting Ellen
@@ -180,7 +181,7 @@ Meeting Monday, September 28 @ 8:00PM - 10:30PM ET
 
 ### 📺 Watch / Read
 
-- For a review, [Happy Coding Tutorial: For Loops](https://happycoding.io/tutorials/p5js/for-loops)
+- For a review: [Happy Coding Tutorial: For Loops](https://happycoding.io/tutorials/p5js/for-loops)
 - For next week's topic, Functions:
   - [Videos 5.1 - 5.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) (~30 min)
   - If you prefer reading, [Getting Started with p5.js](https://bobcat.library.nyu.edu/primo-explore/search?query=any,contains,getting%20started%20with%20p5.js&tab=all&search_scope=all&sortby=date&vid=NYU&facet=frbrgroupid,include,655886890&lang=en_US&mode=basic&offset=0): Chapter 9 Functions
@@ -192,3 +193,34 @@ Meeting Monday, September 28 @ 8:00PM - 10:30PM ET
 - Make something with a lot of repetition, more than you want to hand-code.
   - You could take something you've already done where there was a lot of repetition in the code and see if you can re-write it using a loop so that instead of 28 lines of code that call rect(), you have 1 line of code calls rect() inside of a loop that goes around 28 times. How do you need to rework the way you position that rect() in order to make it work in a loop?
   - Or try creating an algorithmic design with simple parameters. One example is to invent your own [10PRINT](https://10print.org/) design. Here are some resources: [Coding Train Coding Challenge: 10PRINT](https://www.youtube.com/watch?v=bEyTZ5ZZxZs&vl=en) and [example code](https://gist.github.com/shiffman/e683b93f5600dbb7495f). Another source of inspiration: [Sol Lewitt's Wall Drawings](https://massmoca.org/sol-lewitt/).
+
+## ☆ Week 5 Organization: Functions ...and Introducing Arrays and Objects
+
+Meeting Monday, October 5 @ 8:00PM - 10:30PM ET
+
+### 📚 Resources
+
+- [Week 5 Curriculum Outline](https://github.com/ITPNYU/ICM-2020-Code/blob/master/weeks/05_functions.md)
+- [Our Miro Board](https://miro.com/app/board/o9J_km4d81w=/)
+-
+
+### 📺 Watch / Read
+
+- For review: 
+  - [Video 2.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) JavaScript Objects (~9 min)
+  - [Video 7.1](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) What is an array? (~13 min)
+- For next week's topic, Generating Multiple Objects with Arrays and Loops:
+  - [Videos 6.1-6.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) Object-oriented Programming (~30 min)
+  - [Videos 7.2-7.7](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) Objects, Arrays, and Loops (~1 hr 20 min)
+  - (Optional) [Uploading Media Files](https://www.youtube.com/watch?v=rO6M5hj0V-o&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&t=0s) and [7.8 Objects and Images](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) (~24 min)
+  - If you prefer reading, [Getting Started with p5.js](https://bobcat.library.nyu.edu/primo-explore/search?query=any,contains,getting%20started%20with%20p5.js&tab=all&search_scope=all&sortby=date&vid=NYU&facet=frbrgroupid,include,655886890&lang=en_US&mode=basic&offset=0): Chapter 10 Objects and Chapter 11 Arrays
+- Code examples: [The Coding Train](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js) and [Getting Started with p5.js](https://github.com/lmccart/gswp5.js-code)
+
+### 👉 Assignment
+
+- Test yourself: complete [Worksheet 5](https://docs.google.com/document/d/1N5Ytp2YQiWEgCRp7_oBZESDyOwkHVBlwaDUskESChow/edit?usp=sharing)
+- The idea this week is to explore reorganizing / refactoring your code. It is 100% legitimate to turn in a version of a previous assignment where nothing changes for the end user, but the code has been restructured. You may, however, choose to try a new experiment from scratch. Aim to keep `setup()` and `draw()` as clean as possible, and do everything (all calculations, drawing, etc.) in functions that you create yourself. Possibilities (choose one or more):
+  - Break code out of `setup()` and `draw()` into functions.
+  - Use a function to draw a complex design multiple times with different parameters.
+  - Reorganize "groups of variables" into objects (see Video 2.3 mentioned above).
+  - If you are feeling ambitious, try embedding a function into an object.
