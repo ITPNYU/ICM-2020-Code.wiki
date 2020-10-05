@@ -32,6 +32,7 @@
 * Michael Zhou -- [Week 4](https://www.michaelzhou.news/icm/week4), [Rings](https://editor.p5js.org/MichaelZ/sketches/ikQklfG79) -- Please view with a new window, as it the sketch might crash the window. lol
 * Sihan Zhang -- [ICM_Week 4](https://editor.p5js.org/SihanZhang/sketches/C7M5OKFh7)
 * Charlin/Rebecca -- [Week 4](https://editor.p5js.org/CharlinWu/sketches/AxJuZIb4H)
+* Marcel Wang -- [Week 4](https://editor.p5js.org/MarcelWang/sketches/xU3KRjhB2)
 
 
 *** 
