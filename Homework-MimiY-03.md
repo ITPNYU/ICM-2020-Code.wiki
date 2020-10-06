@@ -34,7 +34,7 @@
 * Charlin/Rebecca -- [Week 4](https://editor.p5js.org/CharlinWu/sketches/AxJuZIb4H)
 * Marcel Wang -- [Week 4](https://editor.p5js.org/MarcelWang/sketches/xU3KRjhB2)
 * Nick Parisi -- [Week 4](http://wp.nyu.edu/spacethewhale/icm-week-4-loops/), [Turbo Color Cubes](https://editor.p5js.org/NParisi/sketches/dw8FeGkVm)
-* Jung Huh -- [Time flies](https://editor.p5js.org/jhuh3226/sketches/l2jQ7MkT8)
+* Jung Huh -- [Week 4](http://junghuh.com/intro-to-icm-4/), [Time flies](https://editor.p5js.org/jhuh3226/sketches/l2jQ7MkT8)
 
 
 *** 
