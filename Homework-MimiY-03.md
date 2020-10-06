@@ -36,6 +36,7 @@
 * Nick Parisi -- [Week 4](http://wp.nyu.edu/spacethewhale/icm-week-4-loops/), [Turbo Color Cubes](https://editor.p5js.org/NParisi/sketches/dw8FeGkVm)
 * Jung Huh -- [Week 4](http://junghuh.com/intro-to-icm-4/), [Time flies](https://editor.p5js.org/jhuh3226/sketches/l2jQ7MkT8)
 * Jingyuan Li -- [Week 4 Blog](https://www.jingyuan-lee.com/intro-to-comp-media), [Ocean](https://editor.p5js.org/Lea-0821/sketches/LH3BYmLyw) 
+* Qiuyu Guo -- [ICM WEEK4]https://editor.p5js.org/qguo1/sketches/wprVibJbY
 
 
 *** 
