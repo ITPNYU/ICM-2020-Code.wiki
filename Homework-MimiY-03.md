@@ -40,6 +40,7 @@
 * Rachel Wang -- [Week04](https://editor.p5js.org/yw4874/sketches/ezA0q-8qr)
 * Kyungah Kim -- [repetitions](https://editor.p5js.org/kyungahkimitp/sketches/tvQ4hsBnZ)
 * Keunjung Bae --[Week 04](https://editor.p5js.org/kjbae0101/sketches/KolNviCs9)
+* Stephanie Chen -- [ICM-Week4-Blog](https://stephaniechenitp.com/2020/10/03/icm-week4/), [Geometric Pattern](https://editor.p5js.org/stephaniechen55/sketches/vUvBzmcxg)
 
 
 *** 
