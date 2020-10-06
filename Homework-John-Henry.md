@@ -203,6 +203,7 @@ Meeting Wednesday, September 30 @ 8:00PM - 10:30PM ET
     [Coding Train Coding Challenge: 10PRINT](https://www.youtube.com/watch?v=bEyTZ5ZZxZs&vl=en) and
     [example code](https://editor.p5js.org/jht1493/sketches/tZpRbsqHg).
     Another source of inspiration: [Sol Lewitt's Wall Drawings](https://massmoca.org/sol-lewitt/).
+  - Submit link to blog and sketch using the [homework form](https://docs.google.com/forms/d/1BSL4FSMtIlsRzz6Gs6nO5ioPYzT0RXhBjw9SKtkH-jA).
 
 ### 📺 Watch / Read - for next week
 
