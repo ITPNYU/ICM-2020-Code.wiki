@@ -38,7 +38,7 @@
 * Jingyuan Li -- [Week 4 Blog](https://www.jingyuan-lee.com/intro-to-comp-media), [Ocean](https://editor.p5js.org/Lea-0821/sketches/LH3BYmLyw) 
 * Qiuyu Guo -- [ICM WEEK4](https://editor.p5js.org/qguo1/sketches/wprVibJbY)
 * Rachel Wang -- [Week04](https://editor.p5js.org/yw4874/sketches/ezA0q-8qr)
-* Kyungah Kim -- [line repetitions](https://editor.p5js.org/kyungahkimitp/sketches/9m0dM9fxS)
+* Kyungah Kim -- [repetitions](https://editor.p5js.org/kyungahkimitp/sketches/tvQ4hsBnZ)
 
 
 *** 
