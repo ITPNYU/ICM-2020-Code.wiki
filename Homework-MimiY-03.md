@@ -250,8 +250,9 @@ function draw() {
 ```
 
 ### READ / WATCH
-   * [Videos 8.1-8.10](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX) 
-   * [More resources from syllabus](https://github.com/ITPNYU/ICM-2019-Code/blob/master/weeks/07_dom.md)
+   * [Videos 8.1-8.10](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)(~2 hours)
+      * There's a lot, so if it's too much new information, just focus on the basics, videos 8.1, 8.2, 8.4 (~30 minute)
+   * [More resources from syllabus](https://github.com/ITPNYU/ICM-2020-Code/blob/master/weeks/07_dom.md)
    * p5.dom section of Chapter 13.4-13.6 in Getting Started with P5.js
 
 ### Examples
