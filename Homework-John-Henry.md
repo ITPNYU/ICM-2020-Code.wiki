@@ -10,7 +10,7 @@ Welcome to ICM Section 1's Wiki Page!
 - [Week 2 Animation: Variables](#-week-2-animation-variables)
 - [Week 3 Interaction: Conditionals](#-week-3-interaction-conditionals)
 - [Week 4 Repetition: Loops](#-week-4-repetition-loops)
-- [Week 4 Repetition: Loops](#-week-5-functions-objects-arrays)
+- [Week 5 Functions Objects Arrays](#-week-5-functions-objects-arrays)
 
 ## ☆ Contacting John Henry
 
