@@ -37,6 +37,8 @@
 * Morgan Chen [Sketch](https://editor.p5js.org/princemorgan/sketches/SxF5hlnMf)
 * Weiwei Zhou [Sketch](https://editor.p5js.org/wz2044/sketches/dlDjm6M7N) [Blog](https://wp.nyu.edu/tischschoolofthearts-weiweizzz/icm-week-4/)
 * David Leyva -- [Blog Post](https://wp.nyu.edu/davidaleyva/week-4/), [Week 4 HW](https://editor.p5js.org/David9297/sketches/33yLjM0u_)
+* Lilo -- [Blog post](https://lirazpprimo.wixsite.com/lilosblog/post/week-4-loops-and-repetition), [Sketch](https://editor.p5js.org/Llio2493/sketches/hgvxB5bz4)
+
 ***
 
 ## Week 3
@@ -159,4 +161,3 @@
 * Eamon Goodman -- [Blog Post](https://wp.nyu.edu/eamon_goodblog/category/intro-to-computational-media/), [Venusian Life](https://editor.p5js.org/EamonGoodman/sketches/K_PolW4Gp), [Bonus Venus](https://editor.p5js.org/EamonGoodman/sketches/EMAnBmPUp)
 
 ***
-
