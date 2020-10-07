@@ -202,7 +202,10 @@ Meeting Monday, October 5 @ 8:00PM - 10:30PM ET
 
 - [Week 5 Curriculum Outline](https://github.com/ITPNYU/ICM-2020-Code/blob/master/weeks/05_functions.md)
 - [Our Miro Board](https://miro.com/app/board/o9J_km4d81w=/)
--
+- p5 Demo Sketches:
+  - [Functions (with a penguin head)](https://editor.p5js.org/enickles/sketches/Z0EpnxfP8)
+  - [Random name generator](https://editor.p5js.org/enickles/sketches/ApEoW3lUW)
+  - [Start to generic bounce function](https://editor.p5js.org/enickles/sketches/CLqZa6Jtb)
 
 ### 📺 Watch / Read
 

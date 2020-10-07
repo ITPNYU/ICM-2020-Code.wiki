@@ -1,3 +1,40 @@
+## Week 5
+* RESOURCES FROM CLASS:
+   * [Functions](https://github.com/ITPNYU/ICM-2019-Code/blob/master/weeks/05_functions.md)
+   * [Checkerboard](https://editor.p5js.org/icm4.0/sketches/O4Dtwdaxo)
+   * [% for timing](https://editor.p5js.org/icm4.0/sketches/kKjnvj-Gq)
+   * [What is a function?](https://editor.p5js.org/icm4.0/sketches/pFTvbz_wF)
+   * [Functionalizing bouncing ball](https://editor.p5js.org/icm4.0/sketches/CYMHtZApe)
+
+* TEST YOURSELF
+   - Complete the [Quiz](https://docs.google.com/document/d/1V2zeWFwicBIAdTHX73ymrRK11zcQ-0FN25-CfmZdZoI/edit?usp=sharing)
+
+* DO: The idea this week is to explore re-organizing your code.  It is 100% legitimate to turn in a version of a previous assignment where nothing changes for the end user, but the code has been restructured.  You may, however, choose to try a new experiment from scratch. Aim to keep `setup()` and `draw()` as clean as possible, and do everything (all calculations, drawing, etc.) in functions that you create yourself. Possibilities (choose one or more): 
+     - Reorganize "groups of variables" into objects. | [How to do this.](https://www.youtube.com/watch?v=-e5h4IGKZRY)
+     - Break code out of `setup()` and `draw()` into functions.
+     - Use a function to draw a complex design multiple times with different arguments.
+     - If you are feeling ambitious, try embedding a function into an object.
+
+* READ / WATCH
+   - [Videos 2.3, 6.1-6.3, 7.1-7.7](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)(~2h 15m)
+   - [More resources and code examples](https://github.com/ITPNYU/ICM-2019-Code/blob/master/weeks/06_objects.md)
+   - Getting Started with p5.js chapters 10-11
+
+* Examples
+   - [Week 4 Examples](https://github.com/ITPNYU/ICM-2020/blob/master/weeks/04_functions.md)
+   - [New object syntax](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes)
+   - Video Examples for [Objects](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js/06) and [Arrays](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js/07)
+   - [Getting Started with p5.js Chapters 10-11](https://github.com/lmccart/gswp5.js-code)
+   - [Learning Processing examples Chapters 8-9](https://github.com/shiffman/LearningProcessing-p5.js)
+
+* ASK
+      * Post at least 1 question on [Discourse](https://discourse.itp.io/c/icm/5/) with the tag _icm003_ Please feel free to answer each other's questions. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
+
+#### Homework Links
+   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other 
+
+***
+
 ## Week 4
 * RESOURCES FROM CLASS:
    * [Loops](https://github.com/ITPNYU/ICM-2020-Code/blob/master/weeks/04_loops.md)
@@ -28,7 +65,7 @@
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
-   * Zack Kampf -- [Week 4](www.kampfz.com/icm/2020/10/1/week-4), [Geometric Pattern](https://editor.p5js.org/zsk236/sketches/Jc_yOX-6Q)
+   * Zack Kampf/Shannon Hu -- [Week 4](www.kampfz.com/icm/2020/10/1/week-4), [ICM Week-4 Blog](https://wp.nyu.edu/shannonhu/icm-week-4-blog/), [Geometric Pattern](https://editor.p5js.org/zsk236/sketches/Jc_yOX-6Q)
 * Michael Zhou -- [Week 4](https://www.michaelzhou.news/icm/week4), [Rings](https://editor.p5js.org/MichaelZ/sketches/ikQklfG79) -- Please view with a new window, as it the sketch might crash the window. lol
 * Sihan Zhang -- [ICM_Week 4](https://editor.p5js.org/SihanZhang/sketches/C7M5OKFh7)
 * Charlin/Rebecca -- [Week 4](https://editor.p5js.org/CharlinWu/sketches/AxJuZIb4H)
@@ -36,6 +73,11 @@
 * Nick Parisi -- [Week 4](http://wp.nyu.edu/spacethewhale/icm-week-4-loops/), [Turbo Color Cubes](https://editor.p5js.org/NParisi/sketches/dw8FeGkVm)
 * Jung Huh -- [Week 4](http://junghuh.com/intro-to-icm-4/), [Time flies](https://editor.p5js.org/jhuh3226/sketches/l2jQ7MkT8)
 * Jingyuan Li -- [Week 4 Blog](https://www.jingyuan-lee.com/intro-to-comp-media), [Ocean](https://editor.p5js.org/Lea-0821/sketches/LH3BYmLyw) 
+* Qiuyu Guo/Casta Zhu -- [ICM WEEK4](https://editor.p5js.org/qguo1/sketches/wprVibJbY) ,[WEEK4](https://editor.p5js.org/CastaZ/sketches/0RE-TslhY)
+* Rachel Wang -- [Week04](https://editor.p5js.org/yw4874/sketches/ezA0q-8qr)
+* Kyungah Kim -- [repetitions](https://editor.p5js.org/kyungahkimitp/sketches/tvQ4hsBnZ)
+* Keunjung Bae --[Week 04](https://editor.p5js.org/kjbae0101/sketches/KolNviCs9)
+* Stephanie Chen -- [ICM-Week4-Blog](https://stephaniechenitp.com/2020/10/03/icm-week4/), [Geometric Pattern](https://editor.p5js.org/stephaniechen55/sketches/vUvBzmcxg)
 
 
 *** 
@@ -172,36 +214,54 @@
 
 ***
 
-## Week 5
-* RESOURCES FROM CLASS:
-   * [Functions](https://github.com/ITPNYU/ICM-2019-Code/blob/master/weeks/05_functions.md)
-   * [notBot()](https://editor.p5js.org/icm4.0/sketches/y3grUnV6O)
-   * [bounce()](https://editor.p5js.org/icm4.0/sketches/CuLYCYjKA)
-   * [rotate()](https://editor.p5js.org/icm4.0/sketches/1BKNALUtf)
+# Week 6
+* RESOURCES FROM CLASS
+   * [Week 6 in the Syllabus](https://github.com/ITPNYU/ICM-2020-Code/blob/master/weeks/06_objects.md)
 
 * TEST YOURSELF
-   - Complete the [Quiz](https://docs.google.com/document/d/1V2zeWFwicBIAdTHX73ymrRK11zcQ-0FN25-CfmZdZoI/edit?usp=sharing)
+   * Complete the [Worksheet](https://docs.google.com/document/d/1Cjqax0OLTwrtR8hMEKgspY12zR1Lg5xLQheCKKFmuzE/edit?usp=sharing)
 
-* DO: The idea this week is to explore re-organizing your code.  It is 100% legitimate to turn in a version of a previous assignment where nothing changes for the end user, but the code has been restructured.  You may, however, choose to try a new experiment from scratch. Aim to keep `setup()` and `draw()` as clean as possible, and do everything (all calculations, drawing, etc.) in functions that you create yourself. Possibilities (choose one or more): 
-     - Reorganize "groups of variables" into objects. | [How to do this.](https://www.youtube.com/watch?v=-e5h4IGKZRY)
-     - Break code out of `setup()` and `draw()` into functions.
-     - Use a function to draw a complex design multiple times with different arguments.
-     - If you are feeling ambitious, try embedding a function into an object.
+* DO: 
+   * Next week you will be presenting your own assignments. Time limit is 5 minutes. Be prepared to point out 3 things in your sketch and how they're working. (e.g. Here's a loop, it's limit is being set by the mouse. This doohicky is an object and I have an array of 100 of them. They flicker and change color and when I click, I flip a boolean to make them start and stop flickering.)
+   * Design a sketch in an object-oriented fashion. Follow these steps and see how far you get (even just doing the first couple steps is ok!)
+      1. Make one single object with just variables.
+      1. Put one or more functions in the object.
+      1. Try manually making two objects.
+      1. Duplicate the object using an array and make as many as you like!
+   * If you are already working with classes/objects and arrays:
+      1. Re-organize / break-down your classes into the "smallest functional units" possible.
+      1. Try different ways to have your objects "communicate" with each other in some way.
+   * In the end the goal is to have code in `draw()` that only makes calls to objects.  Something like:
+
+```javascript
+function draw() {
+  background(0);
+  
+  // A single object
+  apple.chop();
+  // Another object
+  orange.peel();
+  
+  // Calling a function on all of the objects in an array
+  for (var i = 0; i < grapes.length; i++) {
+    grapes[i].pluck();
+  }
+}
+```
 
 * READ / WATCH
-   - [Videos 2.3, 6.1-6.3, 7.1-7.7](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)(~2h 15m)
-   - [More resources and code examples](https://github.com/ITPNYU/ICM-2019-Code/blob/master/weeks/06_objects.md)
-   - Getting Started with p5.js chapters 10-11
+   * [Videos 8.1-8.10](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)(~2 hours)
+      * There's a lot, so if it's too much new information, just focus on the basics, videos 8.1, 8.2, 8.4 (~30 minute)
+   * [More resources from syllabus](https://github.com/ITPNYU/ICM-2020-Code/blob/master/weeks/07_dom.md)
+   * p5.dom section of Chapter 13.4-13.6 in Getting Started with P5.js
 
 * Examples
-   - [Week 4 Examples](https://github.com/ITPNYU/ICM-2020/blob/master/weeks/04_functions.md)
-   - [New object syntax](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes)
-   - Video Examples for [Objects](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js/06) and [Arrays](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js/07)
-   - [Getting Started with p5.js Chapters 10-11](https://github.com/lmccart/gswp5.js-code)
-   - [Learning Processing examples Chapters 8-9](https://github.com/shiffman/LearningProcessing-p5.js)
+   * [Video Examples](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js/08)
+   * [Getting Started with p5.js Chapters 13_05 + 13_06](https://github.com/lmccart/gswp5.js-code/tree/master/13_Extend)
 
 * ASK
-      * Post at least 1 question on [Discourse](https://discourse.itp.io/c/icm/5/) with the tag _icm003_ Please feel free to answer each other's questions. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
+   * Post at least 1 question on [Discourse](https://discourse.itp.io/c/icm/5/) with the tag _icm003_ Please feel free to answer each other's questions. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
+ 
+* Homework Links
+   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
 
-#### Homework Links
-   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other 
