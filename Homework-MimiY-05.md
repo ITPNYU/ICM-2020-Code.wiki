@@ -39,7 +39,7 @@
 * David Leyva -- [Blog Post](https://wp.nyu.edu/davidaleyva/week-4/), [Week 4 HW](https://editor.p5js.org/David9297/sketches/33yLjM0u_)
 * Lilo -- [Blog post](https://lirazpprimo.wixsite.com/lilosblog/post/week-4-loops-and-repetition), [Sketch](https://editor.p5js.org/Llio2493/sketches/hgvxB5bz4)
 * Nick -- [Blog post](https://www.notion.so/ICM-Week-4-20f8b54124714105ab50419137a1511a), [Sketch](https://editor.p5js.org/nbossn/sketches/3LDu57S7F)
-
+* Zhaozhi Liu-[sketch](https://editor.p5js.org/zhaliu20/sketches/qrXez5Wrt),[Blog](https://wp.nyu.edu/tischschoolofthearts-joelzz1995/week-4/)
 ***
 
 ## Week 3
