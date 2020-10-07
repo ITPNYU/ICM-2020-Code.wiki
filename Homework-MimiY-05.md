@@ -33,6 +33,7 @@
    * LIU EN TUNG -- [Blog](https://mini84928.wixsite.com/mysite/post/loooooooop-icm-w4), [Rainy Day](https://editor.p5js.org/ENTUNG/sketches/lHcOa11At)
    * Todd Whitney --[Blog](https://wp.nyu.edu/itptodd/week-4-do/), [Sunrise Sketch ](https://editor.p5js.org/raretodd/sketches/8QTuedaM-)
 * Anh Le -- Blog, [Bombed](https://editor.p5js.org/MA2596/sketches/I0IIXRLDW)
+* Wasif [Blog](https://www.notion.so/wasifhyder/p5-js-Week-4-a59f68b3866c43098696c852f8914e0f), [Sketch](https://editor.p5js.org/wasifhyder/sketches/jn6zRw_QR)
 
 ***
 
