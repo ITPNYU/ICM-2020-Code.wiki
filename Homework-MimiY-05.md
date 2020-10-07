@@ -171,8 +171,7 @@
    * [What is a function?](https://editor.p5js.org/icm4.0/sketches/pFTvbz_wF)
    * [Functionalizing bouncing ball](https://editor.p5js.org/icm4.0/sketches/CYMHtZApe)
 
-* TEST YOURSELF
-   - Complete the [Quiz](https://docs.google.com/document/d/1V2zeWFwicBIAdTHX73ymrRK11zcQ-0FN25-CfmZdZoI/edit?usp=sharing)
+* TEST YOURSELF: Complete [Worksheet 5](https://docs.google.com/document/d/1fXy9GpqIG26QmFfbf8G4YfQJ1ORXb0aa5j5RiuvWmM8/edit?usp=sharing)
 
 * DO: The idea this week is to explore re-organizing your code.  It is 100% legitimate to turn in a version of a previous assignment where nothing changes for the end user, but the code has been restructured.  You may, however, choose to try a new experiment from scratch. Aim to keep `setup()` and `draw()` as clean as possible, and do everything (all calculations, drawing, etc.) in functions that you create yourself. Possibilities (choose one or more): 
      - Reorganize "groups of variables" into objects. | [How to do this.](https://www.youtube.com/watch?v=-e5h4IGKZRY)
