@@ -40,7 +40,7 @@
 * Lilo -- [Blog post](https://lirazpprimo.wixsite.com/lilosblog/post/week-4-loops-and-repetition), [Sketch](https://editor.p5js.org/Llio2493/sketches/hgvxB5bz4)
 * Nick -- [Blog post](https://www.notion.so/ICM-Week-4-20f8b54124714105ab50419137a1511a), [Sketch](https://editor.p5js.org/nbossn/sketches/3LDu57S7F)
 * Zhaozhi Liu-[sketch](https://editor.p5js.org/zhaliu20/sketches/qrXez5Wrt),[Blog](https://wp.nyu.edu/tischschoolofthearts-joelzz1995/week-4/)
-* Eamon Goodman -- [sketch](https://editor.p5js.org/EamonGoodman/sketches/s0l2bzNUJ), [blog](https://wp.nyu.edu/eamon_goodblog/2020/10/07/icm-week-4/)
+* Eamon Goodman --  [Blog](https://wp.nyu.edu/eamon_goodblog/2020/10/07/icm-week-4/), [Sketch](https://editor.p5js.org/EamonGoodman/sketches/s0l2bzNUJ)
 * Daniel Rautenbach -- [sketch](https://editor.p5js.org/darnyill/sketches/vgeBgLlcF)
 ***
 
