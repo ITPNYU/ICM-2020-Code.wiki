@@ -32,7 +32,7 @@
    * Tinrey Wang -- [Blog](https://www.notion.so/Intro-to-Computational-Media-fdd39df037d444758455d4f797182f8f), [Sketch](https://editor.p5js.org/tinreywang/sketches/4IwXlWzn8)
    * LIU EN TUNG -- [Blog](https://mini84928.wixsite.com/mysite/post/loooooooop-icm-w4), [Rainy Day](https://editor.p5js.org/ENTUNG/sketches/lHcOa11At)
    * Todd Whitney [Blog](https://wp.nyu.edu/itptodd/week-4-do/), [Sunrise Sketch ](https://editor.p5js.org/raretodd/sketches/8QTuedaM-)
-* Anh Le [Blog], [Bomb] (https://editor.p5js.org/MA2596/sketches/I0IIXRLDW)
+* Anh Le [Blog], [Bomb](https://editor.p5js.org/MA2596/sketches/I0IIXRLDW)
 
 ***
 
