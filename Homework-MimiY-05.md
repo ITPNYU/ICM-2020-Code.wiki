@@ -31,6 +31,17 @@
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
    * Tinrey Wang -- [Blog](https://www.notion.so/Intro-to-Computational-Media-fdd39df037d444758455d4f797182f8f), [Sketch](https://editor.p5js.org/tinreywang/sketches/4IwXlWzn8)
    * LIU EN TUNG -- [Blog](https://mini84928.wixsite.com/mysite/post/loooooooop-icm-w4), [Rainy Day](https://editor.p5js.org/ENTUNG/sketches/lHcOa11At)
+   * Todd Whitney --[Blog](https://wp.nyu.edu/itptodd/week-4-do/), [Sunrise Sketch ](https://editor.p5js.org/raretodd/sketches/8QTuedaM-)
+* Anh Le -- Blog, [Bombed](https://editor.p5js.org/MA2596/sketches/I0IIXRLDW)
+* Wasif [Blog](https://www.notion.so/wasifhyder/p5-js-Week-4-a59f68b3866c43098696c852f8914e0f), [Sketch](https://editor.p5js.org/wasifhyder/sketches/jn6zRw_QR)
+* Morgan Chen [Sketch](https://editor.p5js.org/princemorgan/sketches/SxF5hlnMf)
+* Weiwei Zhou [Sketch](https://editor.p5js.org/wz2044/sketches/dlDjm6M7N) [Blog](https://wp.nyu.edu/tischschoolofthearts-weiweizzz/icm-week-4/)
+* David Leyva -- [Blog Post](https://wp.nyu.edu/davidaleyva/week-4/), [Week 4 HW](https://editor.p5js.org/David9297/sketches/33yLjM0u_)
+* Lilo -- [Blog post](https://lirazpprimo.wixsite.com/lilosblog/post/week-4-loops-and-repetition), [Sketch](https://editor.p5js.org/Llio2493/sketches/hgvxB5bz4)
+* Nick -- [Blog post](https://www.notion.so/ICM-Week-4-20f8b54124714105ab50419137a1511a), [Sketch](https://editor.p5js.org/nbossn/sketches/3LDu57S7F)
+* Zhaozhi Liu-[sketch](https://editor.p5js.org/zhaliu20/sketches/qrXez5Wrt),[Blog](https://wp.nyu.edu/tischschoolofthearts-joelzz1995/week-4/)
+* Eamon Goodman --  [Blog](https://wp.nyu.edu/eamon_goodblog/2020/10/07/icm-week-4/), [Sketch](https://editor.p5js.org/EamonGoodman/sketches/s0l2bzNUJ)
+* Daniel Rautenbach -- [sketch](https://editor.p5js.org/darnyill/sketches/vgeBgLlcF)
 ***
 
 ## Week 3
@@ -153,4 +164,38 @@
 * Eamon Goodman -- [Blog Post](https://wp.nyu.edu/eamon_goodblog/category/intro-to-computational-media/), [Venusian Life](https://editor.p5js.org/EamonGoodman/sketches/K_PolW4Gp), [Bonus Venus](https://editor.p5js.org/EamonGoodman/sketches/EMAnBmPUp)
 
 ***
+
+## Week 5
+* RESOURCES FROM CLASS:
+   * [Functions](https://github.com/ITPNYU/ICM-2019-Code/blob/master/weeks/05_functions.md)
+   * [Checkerboard](https://editor.p5js.org/icm4.0/sketches/O4Dtwdaxo)
+   * [% for timing](https://editor.p5js.org/icm4.0/sketches/kKjnvj-Gq)
+   * [What is a function?](https://editor.p5js.org/icm4.0/sketches/pFTvbz_wF)
+   * [Functionalizing bouncing ball](https://editor.p5js.org/icm4.0/sketches/CYMHtZApe)
+
+* TEST YOURSELF: Complete [Worksheet 5](https://docs.google.com/document/d/1fXy9GpqIG26QmFfbf8G4YfQJ1ORXb0aa5j5RiuvWmM8/edit?usp=sharing)
+
+* DO: The idea this week is to explore re-organizing your code.  It is 100% legitimate to turn in a version of a previous assignment where nothing changes for the end user, but the code has been restructured.  You may, however, choose to try a new experiment from scratch. Aim to keep `setup()` and `draw()` as clean as possible, and do everything (all calculations, drawing, etc.) in functions that you create yourself. Possibilities (choose one or more): 
+     - Reorganize "groups of variables" into objects. | [How to do this.](https://www.youtube.com/watch?v=-e5h4IGKZRY)
+     - Break code out of `setup()` and `draw()` into functions.
+     - Use a function to draw a complex design multiple times with different arguments.
+     - If you are feeling ambitious, try embedding a function into an object.
+
+* READ / WATCH
+   - [Videos 2.3, 6.1-6.3, 7.1-7.7](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)(~2h 15m)
+   - [More resources and code examples](https://github.com/ITPNYU/ICM-2019-Code/blob/master/weeks/06_objects.md)
+   - Getting Started with p5.js chapters 10-11
+
+* Examples
+   - [Week 4 Examples](https://github.com/ITPNYU/ICM-2020/blob/master/weeks/04_functions.md)
+   - [New object syntax](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes)
+   - Video Examples for [Objects](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js/06) and [Arrays](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js/07)
+   - [Getting Started with p5.js Chapters 10-11](https://github.com/lmccart/gswp5.js-code)
+   - [Learning Processing examples Chapters 8-9](https://github.com/shiffman/LearningProcessing-p5.js)
+
+* ASK
+      * Post at least 1 question on [Discourse](https://discourse.itp.io/c/icm/5/) with the tag _icm003_ Please feel free to answer each other's questions. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
+
+#### Homework Links
+   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other 
 
