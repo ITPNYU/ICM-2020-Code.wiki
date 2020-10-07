@@ -10,6 +10,7 @@ Welcome to ICM Section 1's Wiki Page!
 - [Week 2 Animation: Variables](#-week-2-animation-variables)
 - [Week 3 Interaction: Conditionals](#-week-3-interaction-conditionals)
 - [Week 4 Repetition: Loops](#-week-4-repetition-loops)
+- [Week 4 Repetition: Loops](#-week-5-functions-objects-arrays)
 
 ## ☆ Contacting John Henry
 
@@ -204,7 +205,7 @@ Meeting Wednesday, September 30 @ 8:00PM - 10:30PM ET
     [Coding Train Coding Challenge: 10PRINT](https://www.youtube.com/watch?v=bEyTZ5ZZxZs&vl=en) and
     [example code](https://editor.p5js.org/jht1493/sketches/tZpRbsqHg).
     Another source of inspiration: [Sol Lewitt's Wall Drawings](https://massmoca.org/sol-lewitt/).
-  - Submit link to blog and sketch using the [homework form](https://docs.google.com/forms/d/1BSL4FSMtIlsRzz6Gs6nO5ioPYzT0RXhBjw9SKtkH-jA).
+- Submit link to blog and sketch using the [homework form](https://docs.google.com/forms/d/1BSL4FSMtIlsRzz6Gs6nO5ioPYzT0RXhBjw9SKtkH-jA).
 
 ### 📺 Watch / Read - for next week
 
@@ -212,3 +213,46 @@ Meeting Wednesday, September 30 @ 8:00PM - 10:30PM ET
   - [Videos 5.1 - 5.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) (~30 min)
   - If you prefer reading, [Getting Started with p5.js](https://bobcat.library.nyu.edu/primo-explore/search?query=any,contains,getting%20started%20with%20p5.js&tab=all&search_scope=all&sortby=date&vid=NYU&facet=frbrgroupid,include,655886890&lang=en_US&mode=basic&offset=0): Chapter 9 Functions
 - Code examples: [The Coding Train](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js) and [Getting Started with p5.js](https://github.com/lmccart/gswp5.js-code)
+
+## ☆ Week 5 Functions Objects Arrays
+
+Meeting Wednesday, October 7 @ 8:00PM - 10:30PM ET
+
+### 📚 Resources
+
+- [Week 5 Curriculum Outline](https://github.com/ITPNYU/ICM-2020-Code/blob/master/weeks/05_functions.md)
+- [Week 5 Slides](https://docs.google.com/presentation/d/1kCoAhgbD_TA0P0Dyplvg5YM8n1BMmmFpRROwKfnJSZc/edit#slide=id.g9635765682_1_369)
+- [Office Hours](https://calendar.google.com/calendar/u/0/selfsched?sstoken=UU9jUThoemdoTVY1fGRlZmF1bHR8ODQ5NDZhM2JjY2ZmMDMzMmI3Nzc3MTk1Yjk2NTY2M2Y)
+
+### 📺 Watch / Read
+
+- For review:
+  - [Video 2.3: JavaScript Objects](https://www.youtube.com/watch?v=-e5h4IGKZRY) (~9 min)
+  - [Video 5.1: Function Basics](https://www.youtube.com/watch?v=wRHAitGzBrg) (~13 min)
+  - [Video 5.2: Function Parameters and Arguments](https://www.youtube.com/watch?v=zkc417YapfE) (~11 min)
+  - [Video 5.3: Functions and Return](https://www.youtube.com/watch?v=qRnUBiTJ66Y) (~8 min)
+  - [Video: The Modulo Operator with Golan Levin](https://www.youtube.com/watch?v=r5Iy3v1co0A)
+  - [Allison Parrish's tutorial on Arrays and objects](https://creative-coding.decontextualize.com/arrays-and-objects/)
+
+### 👉 Assignment
+
+- Test yourself: complete [Worksheet 5](https://docs.google.com/document/d/1-3Ti4n0kBs7TeI5E9ZDPDwqP7IZqMn2ckHZxaS9ihYg/edit#)
+- The idea this week is to explore the advantage of using functions:
+  - Draw a complex design that uses multiple shapes with different parameters.
+  - Have at least two shapes move independently on the screen.
+  - Use DOM UI elements, [such as a slider](https://editor.p5js.org/jht1493/sketches/uVs5gdY_3), to control some of the shape parameters.
+  - Reorganize "groups of variables" into objects (see Video 2.3 mentioned above).
+- Submit link to blog and sketch using the [homework form](https://docs.google.com/forms/d/1BSL4FSMtIlsRzz6Gs6nO5ioPYzT0RXhBjw9SKtkH-jA).
+
+### 📺 Watch / Read - for next week
+
+We are deviating slighty from the course outline by delaying the use of ES6 classes, as prescribed for week 6.
+Instead we will spend more time on loops, functions and javascript object.
+Focus your time on completing the worksheet, completing the assignment, and writing up any questions that come up.
+
+If you are comforable with all the material cover so far,
+you may watch Videos listed in the [Week 6 curriculum outline](https://github.com/ITPNYU/ICM-2020-Code/blob/master/weeks/06_objects.md).
+
+### Feed back please
+
+If you haven't yet, please take a few minutes to complete [this feedback form](https://docs.google.com/forms/d/e/1FAIpQLSfQS5sUhLyX5xM9wr15LIxDoaw5wnEOCso-xFlwUHnc6BPteA/viewform?usp=sf_link) - how is this class going so far?
