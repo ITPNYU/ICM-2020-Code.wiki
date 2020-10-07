@@ -78,7 +78,7 @@
 * Kyungah Kim -- [repetitions](https://editor.p5js.org/kyungahkimitp/sketches/tvQ4hsBnZ)
 * Keunjung Bae --[Week 04](https://editor.p5js.org/kjbae0101/sketches/KolNviCs9)
 * Stephanie Chen -- [ICM-Week4-Blog](https://stephaniechenitp.com/2020/10/03/icm-week4/), [Geometric Pattern]
-* Zhaozhi Liu--https://editor.p5js.org/zhaliu20/sketches/qrXez5Wrt
+* Zhaozhi Liu--[week4-sketch]https://editor.p5js.org/zhaliu20/sketches/qrXez5Wrt,[week4-blog]https://wp.nyu.edu/tischschoolofthearts-joelzz1995/week-4/
 (https://editor.p5js.org/stephaniechen55/sketches/vUvBzmcxg)
 
 
