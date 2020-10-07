@@ -36,7 +36,7 @@
 * Wasif [Blog](https://www.notion.so/wasifhyder/p5-js-Week-4-a59f68b3866c43098696c852f8914e0f), [Sketch](https://editor.p5js.org/wasifhyder/sketches/jn6zRw_QR)
 * Morgan Chen [Sketch](https://editor.p5js.org/princemorgan/sketches/SxF5hlnMf)
 * Weiwei Zhou [Sketch](https://editor.p5js.org/wz2044/sketches/dlDjm6M7N) [Blog](https://wp.nyu.edu/tischschoolofthearts-weiweizzz/icm-week-4/)
-
+* David Leyva -- [Blog Post](https://wp.nyu.edu/davidaleyva/week-4/), [Week 4 HW](https://editor.p5js.org/David9297/sketches/33yLjM0u_)
 ***
 
 ## Week 3
