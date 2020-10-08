@@ -246,12 +246,13 @@ Meeting Wednesday, October 7 @ 8:00PM - 10:30PM ET
 
 ### 📺 Watch / Read - for next week
 
-We are deviating slighty from the course outline by delaying the use of ES6 classes, as prescribed for week 6.
+We are deviating slightly from the course outline by delaying the use of ES6 classes, as prescribed for week 6.
 Instead we will spend more time on loops, functions and javascript object.
 Focus your time on completing the worksheet, completing the assignment, and writing up any questions that come up.
 
-If you are comforable with all the material cover so far,
+If you are total comfortable with all the material covered so far,
 you may watch Videos listed in the [Week 6 curriculum outline](https://github.com/ITPNYU/ICM-2020-Code/blob/master/weeks/06_objects.md).
+For next week these videos are total optional.
 
 ### Feed back please
 
