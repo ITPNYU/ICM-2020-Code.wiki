@@ -231,7 +231,7 @@ Meeting Wednesday, October 7 @ 8:00PM - 10:30PM ET
   - [Video 5.1: Function Basics](https://www.youtube.com/watch?v=wRHAitGzBrg) (~13 min)
   - [Video 5.2: Function Parameters and Arguments](https://www.youtube.com/watch?v=zkc417YapfE) (~11 min)
   - [Video 5.3: Functions and Return](https://www.youtube.com/watch?v=qRnUBiTJ66Y) (~8 min)
-  - [Video: The Modulo Operator with Golan Levin](https://www.youtube.com/watch?v=r5Iy3v1co0A)
+  - [Video: The Modulo Operator with Golan Levin](https://www.youtube.com/watch?v=r5Iy3v1co0A) (~18min)
   - [Allison Parrish's tutorial on Arrays and objects](https://creative-coding.decontextualize.com/arrays-and-objects/)
 
 ### 👉 Assignment
