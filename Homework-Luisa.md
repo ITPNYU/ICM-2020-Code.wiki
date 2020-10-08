@@ -177,3 +177,51 @@ If you find yourself struggling, there are many forms of support at ITP:
 * ASK
    - Post at least 1 question on [Discourse](https://discourse.itp.io/c/icm/5/) with the tag _icm002_ Please feel free to answer each other's questions. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
 
+# Week 6. More Repetition: Objects and Arrays
+* RESOURCES FROM CLASS
+   * [Week 6 in the Syllabus](https://github.com/ITPNYU/ICM-2020-Code/blob/master/weeks/06_objects.md)
+
+* TEST YOURSELF
+   * Complete the [Worksheet](https://docs.google.com/document/d/1cyin4sIP00dgByEbRADMhDcCG6CVNYPOxdtaWBbLQzs/edit)
+
+* DO: 
+   * Next week you will be presenting your own assignments. Time limit is 5 minutes. Focus on what's happening in your sketch computationally. Write out what you're going to say and prepare any diagrams that will help you explain what's going on.
+      * Give yourself time to properly demo your sketch. Show us what's interesting about the interaction.
+      * What programming concepts are you using? (e.g. objects and arrays, nested for loops, toggle logic, re-usable functions)
+      * De-construct for us 1 thing you think is interesting about how your sketch works.  
+   * Design a sketch in an object-oriented fashion. Follow these steps and see how far you get (even just doing the first couple steps is ok!)
+      1. Make one single object with just variables.
+      1. Put one or more functions in the object.
+      1. Try manually making two objects.
+      1. Duplicate the object using an array and make as many as you like!
+   * If you are already working with classes/objects and arrays:
+      1. Re-organize / break-down your classes into the "smallest functional units" possible.
+      1. Try different ways to have your objects "communicate" with each other in some way.
+   * In the end the goal is to have code in `draw()` that only makes calls to objects.  Something like:
+
+```javascript
+function draw() {
+  background(0);
+  
+  // A single object
+  apple.chop();
+  // Another object
+  orange.peel();
+  
+  // Calling a function on all of the objects in an array
+  for (var i = 0; i < grapes.length; i++) {
+    grapes[i].pluck();
+  }
+}
+```
+
+* READ / WATCH
+   * [Videos 8.1-8.10](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)(~2 hours)
+      * There's a lot, so if it's too much new information, just focus on the basics, videos 8.1, 8.2, 8.4 (~30 minute)
+   * [More resources from syllabus](https://github.com/ITPNYU/ICM-2020-Code/blob/master/weeks/07_dom.md)
+   * p5.dom section of Chapter 13.4-13.6 in Getting Started with P5.js
+
+* Examples
+   * [Video Examples](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js/08)
+   * [Getting Started with p5.js Chapters 13_05 + 13_06](https://github.com/lmccart/gswp5.js-code/tree/master/13_Extend)
+
