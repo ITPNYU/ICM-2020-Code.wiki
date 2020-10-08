@@ -252,7 +252,7 @@ Focus your time on completing the worksheet, completing the assignment, and writ
 
 If you are total comfortable with all the material covered so far,
 you may watch Videos listed in the [Week 6 curriculum outline](https://github.com/ITPNYU/ICM-2020-Code/blob/master/weeks/06_objects.md).
-For next week these videos are total optional.
+For next week these videos are optional.
 
 ### Feed back please
 
