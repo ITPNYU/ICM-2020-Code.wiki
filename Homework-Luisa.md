@@ -6,7 +6,8 @@
   - [Week 2. Animation: Variables](#Week-2-Animation-Variables)
   - [Week 3. Interaction: Conditionals](#Week-3-Interaction-Conditionals) 
   - [Week 4. Repetition: Loops](#Week-4-Repetition-Loops) 
-  - [Week 5. Organization: Functions](#Week-5-Organization-Functions) 
+  - [Week 5. Organization: Functions](#Week-5-Organization-Functions)
+  - [Week 6. More Repetition: Objects and Arrays](#Week-6-More-Repetition-Objects-and-Arrays) 
 
 ## Guidelines
 
@@ -177,7 +178,7 @@ If you find yourself struggling, there are many forms of support at ITP:
 * ASK
    - Post at least 1 question on [Discourse](https://discourse.itp.io/c/icm/5/) with the tag _icm002_ Please feel free to answer each other's questions. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
 
-# Week 6. More Repetition: Objects and Arrays
+## Week 6. More Repetition: Objects and Arrays
 * RESOURCES FROM CLASS
    * [Week 6 in the Syllabus](https://github.com/ITPNYU/ICM-2020-Code/blob/master/weeks/06_objects.md)
 
