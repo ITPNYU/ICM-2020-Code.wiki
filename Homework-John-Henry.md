@@ -256,4 +256,4 @@ For next week these videos are optional.
 
 ### Feed back please
 
-how is this class going so far? If you haven't yet, please take a few minutes to complete [this feedback form](https://docs.google.com/forms/d/e/1FAIpQLSfQS5sUhLyX5xM9wr15LIxDoaw5wnEOCso-xFlwUHnc6BPteA/viewform?usp=sf_link)
+How is this class going so far? If you haven't yet, please take a few minutes to complete [this feedback form](https://docs.google.com/forms/d/e/1FAIpQLSfQS5sUhLyX5xM9wr15LIxDoaw5wnEOCso-xFlwUHnc6BPteA/viewform?usp=sf_link)
