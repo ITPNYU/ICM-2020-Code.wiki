@@ -268,7 +268,7 @@ function draw() {
 * [More resources from syllabus](https://github.com/ITPNYU/ICM-2020-Code/blob/master/weeks/07_dom.md)
 * p5.dom section of Chapter 13.4-13.6 in Getting Started with P5.js
 
-### Examples
+### Code Examples
 * [Video Examples](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js/08)
 * [Getting Started with p5.js Chapters 13_05 + 13_06](https://github.com/lmccart/gswp5.js-code/tree/master/13_Extend)
  
