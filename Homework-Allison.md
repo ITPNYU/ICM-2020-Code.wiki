@@ -145,7 +145,7 @@ Allison's notes:
 Re-work an existing assignment, using functions to compartmentalize your code. Write at least one function that takes parameters and one function that has a return value. If your existing assignments already make use of functions, or if you don't want to build on existing work, feel free to make a new experiment from scratch. Goals and things to try:
 
 * Break code out of `setup()` and `draw()` into functions.
-* Use a function to draw a complex design ([like this](https://alpha.editor.p5js.org/projects/rylf4S5K6)) multiple times with different arguments.
+* Use a function to draw a complex design ([like this](https://editor.p5js.org/allison.parrish/sketches/vphDN2zq3)) multiple times with different arguments.
 * Write a function to that returns the result of a mathematical operation that you need to do several times in your code.  
 * Reorganize "groups of variables" into objects.
 * If you are feeling ambitious, try embedding a function into an object.
