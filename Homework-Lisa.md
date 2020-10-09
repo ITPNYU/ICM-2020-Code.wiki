@@ -235,8 +235,9 @@ Or make something new!
     * De-construct for us 1 thing you think is interesting about how your sketch works.  
     * Design a sketch in an object-oriented fashion. Follow these steps and see how far you get (even just doing the first couple steps is ok!)
       1. Make one single object with just variables.
-      1. Put one or more functions in the object.
-      1. Try manually making two objects.
+      1. Make a class to create the object.
+      1. Put one or more functions in the class.
+      1. Try manually making two objects using the class.
       1. Duplicate the object using an array and make as many as you like!
    * If you are already working with classes/objects and arrays:
       1. Re-organize / break-down your classes into the "smallest functional units" possible.
