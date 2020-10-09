@@ -221,11 +221,14 @@ Or make something new!
 
 ### Class Notes
 
-* [Whiteboard]()
-* Class Example 1 — []()
+* Whiteboard | [View](https://raw.githubusercontent.com/lisajamhoury/whiteboards/master/icm-fall-2020/week6.png) | [Download](https://github.com/lisajamhoury/whiteboards/blob/master/icm-fall-2020/week6.png)
+* Class Example 1 — [Object Basics](https://editor.p5js.org/lisajamhoury/sketches/ztcFFt8Bu)
+* Class Example 2 — [Array Basics](https://editor.p5js.org/lisajamhoury/sketches/Kj4HxvrfD)
+* Class Example 3 — [Class + Array](https://editor.p5js.org/lisajamhoury/sketches/NRfaDhiAX)
+* Class Example 4 — Cross patterns | [With functions "functional"](https://editor.p5js.org/lisajamhoury/sketches/zI1X2UpPz) | [With classes "object-oriented"](https://editor.p5js.org/lisajamhoury/sketches/xJjuqhiN_) 
 
 ### Class Links
-* 
+* Happy Coding Tutorials | [All p5 tutorials](https://happycoding.io/tutorials/p5js/) | [Creating functions](https://happycoding.io/tutorials/p5js/creating-functions) | [Calling functions](https://happycoding.io/tutorials/p5js/calling-functions)
 
 ### Assignments 
 * [Complete this worksheet](https://docs.google.com/document/d/1nccZVjtUEoVh93FgERNP6dVj-jfF1m0azf5n92JRf4I/edit?usp=sharing). You must be logged in with your NYU account to access the worksheet. 
@@ -235,10 +238,11 @@ Or make something new!
     * De-construct for us 1 thing you think is interesting about how your sketch works.  
     * Design a sketch in an object-oriented fashion. Follow these steps and see how far you get (even just doing the first couple steps is ok!)
       1. Make one single object with just variables.
+      1. Put one or more functions in the object. 
       1. Make a class to create the object.
       1. Put one or more functions in the class.
       1. Try manually making two objects using the class.
-      1. Duplicate the object using an array and make as many as you like!
+      1. Use the class and an array to make as many objects as you like!
    * If you are already working with classes/objects and arrays:
       1. Re-organize / break-down your classes into the "smallest functional units" possible.
       1. Try different ways to have your objects "communicate" with each other in some way.
