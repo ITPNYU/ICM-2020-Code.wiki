@@ -33,6 +33,7 @@
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other 
    * Sihan Zhang --[Week 5_self-portrait ver.2](https://editor.p5js.org/SihanZhang/sketches/oQvkxDTge)
+   * Qiuyu Guo -- [ICM-Week5](https://editor.p5js.org/qguo1/sketches/RHNaDX_a5)
 
 ***
 
