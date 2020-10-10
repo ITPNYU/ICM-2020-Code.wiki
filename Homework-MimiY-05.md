@@ -31,7 +31,7 @@
 
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other 
-
+   * Tinrey Wang -- [Blog Post](https://www.notion.so/Functions-Objects-Arrays-36d7933246b4422da11bfc3d2181f28b), [CrayonMan](https://editor.p5js.org/tinreywang/sketches/GOJ-K1eWK)
 ***
 
 ## Week 4
