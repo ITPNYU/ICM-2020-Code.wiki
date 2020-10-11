@@ -33,7 +33,7 @@
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other 
    * Tinrey Wang -- [Blog Post](https://www.notion.so/Functions-Objects-Arrays-36d7933246b4422da11bfc3d2181f28b), [CrayonMan](https://editor.p5js.org/tinreywang/sketches/GOJ-K1eWK)
    * David Leyva -- [Blog Post](https://wp.nyu.edu/davidaleyva/week-5/), [Week 5 Sketch](https://editor.p5js.org/David9297/sketches/YphVFaLZT)
-   * Weiwei Zhou - [Week 5 Sketch]https://editor.p5js.org/wz2044/sketches/JcIf01RWF
+   * Weiwei Zhou - [Week 5 Sketch](https://editor.p5js.org/wz2044/sketches/JcIf01RWF)
 
 ***
 ## Week 4
