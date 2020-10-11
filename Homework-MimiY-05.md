@@ -34,6 +34,7 @@
    * Tinrey Wang -- [Blog Post](https://www.notion.so/Functions-Objects-Arrays-36d7933246b4422da11bfc3d2181f28b), [CrayonMan](https://editor.p5js.org/tinreywang/sketches/GOJ-K1eWK)
    * David Leyva -- [Blog Post](https://wp.nyu.edu/davidaleyva/week-5/), [Week 5 Sketch](https://editor.p5js.org/David9297/sketches/YphVFaLZT)
    * Weiwei Zhou - [Week 5 Sketch](https://editor.p5js.org/wz2044/sketches/JcIf01RWF)
+   * Morgan Chen -- [Reorganized Sketch](https://editor.p5js.org/princemorgan/sketches/QMt1ZZ_twF) 
 
 ***
 ## Week 4
