@@ -39,7 +39,7 @@
    * Jingyuan Li -- [Week 5 - Rain](https://editor.p5js.org/Lea-0821/sketches/x7mOLX6KL)
    * Marcel Wang -- [Week 5 - self portrait](https://editor.p5js.org/MarcelWang/sketches/6RQ9CF4Xh)
    * Stephanie Chen -- [ICM-Week5-Blog](https://stephaniechenitp.com/2020/10/09/icm-week5/), [House Ver.2](https://editor.p5js.org/stephaniechen55/sketches/eadmmoLlh)
-*Jung Huh -- [screenDrawing v.2](https://editor.p5js.org/jhuh3226/sketches/oam_JXhkp)
+* Jung Huh -- [screenDrawing v.2](https://editor.p5js.org/jhuh3226/sketches/oam_JXhkp)
 
 
 ***
