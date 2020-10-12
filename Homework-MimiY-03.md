@@ -37,6 +37,8 @@
    * Zack Kampf --[Week 5](www.kampfz.com/icm/2020/10/10/week-5), [Week 5](https://editor.p5js.org/zsk236/sketches/_u4eiPsDV)
    * Nick Parisi -- [Week 5 Self Portrait](https://editor.p5js.org/NParisi/sketches/DRrY6bwTy)
    * Jingyuan Li -- [Week 5 - Rain](https://editor.p5js.org/Lea-0821/sketches/x7mOLX6KL)
+   * Marcel Wamg -- [Week 5 - self portrait](https://editor.p5js.org/MarcelWang/sketches/6RQ9CF4Xh)
+
 
 ***
 
