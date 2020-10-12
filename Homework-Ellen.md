@@ -10,6 +10,7 @@ Welcome to ICM Section 7's Wiki Page!
 - [Week 3 Interaction: Conditionals](https://github.com/ITPNYU/ICM-2020-Code/wiki/Homework-Ellen#-week-3-interaction-conditionals)
 - [Week 4 Repetition: Loops](https://github.com/ITPNYU/ICM-2020-Code/wiki/Homework-Ellen#-week-4-repetition-loops)
 - [Week 5 Organization: Functions ...and Introducing Arrays and Objects](https://github.com/ITPNYU/ICM-2020-Code/wiki/Homework-Ellen#-week-5-organization-functions-and-introducing-arrays-and-objects)
+- [Week 6 More Repetition: Generating Multiple Objects with Classes, Arrays, and Loops]()
 
 
 ## ☆ Contacting Ellen
@@ -227,3 +228,62 @@ Meeting Monday, October 5 @ 8:00PM - 10:30PM ET
   - Use a function to draw a complex design multiple times with different parameters.
   - Reorganize "groups of variables" into objects (see Video 2.3 mentioned above).
   - If you are feeling ambitious, try embedding a function into an object.
+
+## ☆ Week 6 More Repetition: Generating Multiple Objects with Classes, Arrays, and Loops
+
+Meeting Monday, October 12 @ 8:00PM - 10:30PM ET
+
+### 📚 Resources
+
+- [Week 6 Curriculum Outline](https://github.com/ITPNYU/ICM-2020-Code/blob/master/weeks/06_objects.md)
+- [Our Miro Board](https://miro.com/app/board/o9J_km4d81w=/)
+- p5 Demo Sketches
+  - TBA
+- Ellen's Zoom Backgrounds
+  - [Underwater Bubbles](https://editor.p5js.org/enickles/sketches/PmOIza5Zc)
+  - [Bouncing Clouds](https://editor.p5js.org/enickles/sketches/3qesdMHOz)
+  - [Ever-changing Columns](https://editor.p5js.org/enickles/sketches/orfTlLTAl)
+  - [Magic Underwater Coin Bubbles](https://editor.p5js.org/enickles/sketches/SzfdwEIuN)
+
+
+### 📺 Watch / Read
+
+- Is your p5 sketch getting way too long? Here's how to organize your code into separate files: [Video 6.4](https://www.youtube.com/watch?v=5nf41qLeagU&t=213s) (~5 min)
+- Allison Parrish's tutorial on [Browser Controls](https://creative-coding.decontextualize.com/browser-controls/)
+- HTML / CSS / DOM [Videos 8.1-8.10](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) (~2 hr). There's a lot, and if it's too much information, just focus on the basics:
+  - **Method 1:** Creating HTML elements with HTML tags, [Video 8.1](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) (~13 min)
+  - **Method 2:** Creating HTML elements with JavaScript (p5), [Video 8.2](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) (~9 min) and [Video 8.4](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) (~12 min)
+- Code examples: [The Coding Train](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
+
+### 👉 Assignment
+
+- Test yourself: complete [Worksheet 6](https://docs.google.com/document/d/1xy0vmfOoZfvO9vM3vV1EDOl1ZmCy7CSr_1b0dBb9DmE/edit?usp=sharing)
+- **Part 1:** Design a sketch in an object-oriented fashion. 
+  - You might follow these steps and see how far you get. Even just doing the first couple steps is okay!
+    - Make one single object with just variables.
+    - Put one or more functions in the object.
+    - Try manually making two objects.
+    - Duplicate the object using an array and make as many as you like!
+  - If you are already working with classes / objects and arrays, re-organize your classes into the "smallest functional units" possible (e.g. make properties in your classes that are functions, also called methods). 
+  - Try different ways to have your objects "communicate" with each other in some way.
+  - In the end the goal is to have code in draw() that only makes calls to objects. Something like:
+```javascript
+function draw() {
+  background(0);
+  
+  // A single object
+  apple.chop();
+  // Another object
+  orange.peel();
+  
+  // Calling a function on all of the objects in an array
+  for (var i = 0; i < grapes.length; i++) {
+    grapes[i].pluck();
+  }
+}
+```
+
+- **Part 2:** Next week you will be presenting your own assignments. Time limit is four minutes. Focus on what's happening in your sketch computationally. Write out what you're going to say and prepare any diagrams that will help you explain what's going on.
+  - Give yourself time to properly demo your sketch. Show us what's interesting about the interaction.
+  - Tell us the programming concepts are you using (e.g. objects and arrays, nested for loops, toggle logic, re-usable functions)
+  - De-construct for us one thing you think is interesting about how your sketch works.
