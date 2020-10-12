@@ -81,11 +81,8 @@
 * Rachel Wang -- [Week04](https://editor.p5js.org/yw4874/sketches/ezA0q-8qr)
 * Kyungah Kim -- [repetitions](https://editor.p5js.org/kyungahkimitp/sketches/tvQ4hsBnZ)
 * Keunjung Bae --[Week 04](https://editor.p5js.org/kjbae0101/sketches/KolNviCs9)
-* Stephanie Chen -- [ICM-Week4-Blog](https://stephaniechenitp.com/2020/10/03/icm-week4/), [Geometric Pattern]
+* Stephanie Chen -- [ICM-Week4-Blog](https://stephaniechenitp.com/2020/10/03/icm-week4/), [Geometric Pattern](https://editor.p5js.org/stephaniechen55/sketches/vUvBzmcxg)
 * Zhaozhi Liu--[sketch](https://editor.p5js.org/zhaliu20/sketches/qrXez5Wrt), [blog](https://wp.nyu.edu/tischschoolofthearts-joelzz1995/week-4/)
-
-(https://editor.p5js.org/stephaniechen55/sketches/vUvBzmcxg)
-
 
 *** 
 
@@ -274,4 +271,3 @@ function draw() {
  
 * Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
-
