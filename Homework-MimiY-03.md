@@ -42,7 +42,7 @@
 * Jung Huh -- [W5 Blog](http://junghuh.com/intro-to-comp-media-5/), [screenDrawing v.2](https://editor.p5js.org/jhuh3226/sketches/oam_JXhkp)
 * Rebecca Melman -- [Week 5](https://editor.p5js.org/rebox37/sketches/a5MiWhnOn)
 * CHARLIN -- [Week 5 ](https://editor.p5js.org/CharlinWu/sketches/4oMYUmI7F) 
-* Shannon Hu -- [Week 5] (https://editor.p5js.org/shannonhu96/sketches/a2IXJtsXt)
+* Shannon Hu -- [Week 5](https://editor.p5js.org/shannonhu96/sketches/a2IXJtsXt)
 
 
 ***
