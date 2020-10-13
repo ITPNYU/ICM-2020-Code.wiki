@@ -13,9 +13,8 @@
 
 * DO: 
    * Next week you will be presenting your own assignments. Time limit is 3 minutes. Focus on what's happening in your sketch computationally. Write out what you're going to say and prepare any diagrams that will help you explain what's going on. [See my demo video](https://drive.google.com/file/d/1AmhHdLk39jlOHPu3ZlvCUivD9soA58tx/view?usp=sharing) (It is much longer than the time you will have!)
-      * Give yourself time to properly demo your sketch. Show us what's interesting about the interaction.
-      * What programming concepts are you using? (e.g. objects and arrays, nested for loops, toggle logic, re-usable functions)
-      * De-construct for us 1 thing you think is interesting about how your sketch works.  
+      * Give yourself time to properly demo 1 aspect of your sketch. 
+      * Explain 1 thing you learned in making your sketch.  Talk about what programming concept(s) you are using (e.g. objects and arrays, nested for loops, toggle logic, portable functions) 
    * Design a sketch in an object-oriented fashion. Follow these steps and see how far you get (even just doing the first couple steps is ok!)
       1. Make one single object with just variables.
       1. Put one or more functions in the object.
