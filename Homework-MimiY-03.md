@@ -12,7 +12,7 @@
    * Complete the [Worksheet](https://docs.google.com/document/d/1Cjqax0OLTwrtR8hMEKgspY12zR1Lg5xLQheCKKFmuzE/edit?usp=sharing)
 
 * DO: 
-   * Next week you will be presenting your own assignments. Time limit is 5 minutes. Focus on what's happening in your sketch computationally. Write out what you're going to say and prepare any diagrams that will help you explain what's going on.
+   * Next week you will be presenting your own assignments. Time limit is 3 minutes. Focus on what's happening in your sketch computationally. Write out what you're going to say and prepare any diagrams that will help you explain what's going on. [See my demo video](https://drive.google.com/file/d/1AmhHdLk39jlOHPu3ZlvCUivD9soA58tx/view?usp=sharing) (It is much longer than the time you will have!)
       * Give yourself time to properly demo your sketch. Show us what's interesting about the interaction.
       * What programming concepts are you using? (e.g. objects and arrays, nested for loops, toggle logic, re-usable functions)
       * De-construct for us 1 thing you think is interesting about how your sketch works.  
