@@ -45,7 +45,7 @@
 * Shannon Hu -- [Week 5](https://editor.p5js.org/shannonhu96/sketches/a2IXJtsXt)
 * Keunjung Bae --[Week 5](https://editor.p5js.org/kjbae0101/sketches/kkspIKg4Y)
 * Kyungah Kim -- [week5](https://editor.p5js.org/kyungahkimitp/sketches/6PjYr7foA)
-* Michael Zhou -- [Sunflower filed](https://editor.p5js.org/MichaelZ/sketches/Y2tKnfER6)
+* Michael Zhou -- [Sunflower field](https://editor.p5js.org/MichaelZ/sketches/Y2tKnfER6)
 * Rachel Wang -- [Week5](https://editor.p5js.org/yw4874/sketches/s9rXu1tHQ)
 * Casta Zhu -- [Week5](https://editor.p5js.org/CastaZ/sketches/a6Y5BJ2UP)
 ***
