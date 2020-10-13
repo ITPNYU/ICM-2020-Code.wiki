@@ -37,6 +37,7 @@
    * Morgan Chen -- [Reorganized Sketch](https://editor.p5js.org/princemorgan/sketches/QMt1ZZ_tw)
    * Zhaozhi Liu--[Reorganized Sketch](https://editor.p5js.org/zhaliu20/sketches/_TKoCdVaR)
    * LIU EN TUNG--[Blog Post](https://mini84928.wixsite.com/mysite/post/make-it-function-icm-w5), [Reorganized Sketch](https://editor.p5js.org/ENTUNG/sketches/Vb6YyLoKX)
+   * Eamon Goodman -- [Blog Post](), [LiloandEamon v2](https://editor.p5js.org/EamonGoodman/sketches/Y5sgqDHfZ)
 
 ***
 ## Week 4
