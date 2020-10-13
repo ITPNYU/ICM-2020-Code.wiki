@@ -15,11 +15,13 @@
    * Next week you will be presenting your own assignments. Time limit is 3 minutes. Focus on what's happening in your sketch computationally. Write out what you're going to say and prepare any diagrams that will help you explain what's going on. [See my demo video](https://drive.google.com/file/d/1AmhHdLk39jlOHPu3ZlvCUivD9soA58tx/view?usp=sharing) (It is much longer than the time you will have!)
       * Give yourself time to properly demo 1 aspect of your sketch. 
       * Explain 1 thing you learned in making your sketch.  Talk about what programming concept(s) you are using (e.g. objects and arrays, nested for loops, toggle logic, portable functions) 
-   * Design a sketch that has lots of something (balls, sheep, eyes) using either arrays or arrays and objects.
-   * IF you are already working with classes/objects and arrays:
-      1. Re-organize / break-down your classes into the "smallest functional units" possible.
-      1. Try different ways to have your objects "communicate" with each other in some way.
-   * In the end the goal is to have code in `draw()` that only makes calls to objects.  Something like:
+      * Write down what you're going to say ahead of time. Prepare diagrams to help get your point across!
+   * WHAT TO DO:
+      * Design a sketch that has lots of something (balls, sheep, eyes) using either arrays or arrays and objects.
+      * IF you are already working with classes/objects and arrays:
+         1. Re-organize / break-down your classes into the "smallest functional units" possible.
+         1. Try different ways to have your objects "communicate" with each other in some way.
+      * In the end the goal is to have code in `draw()` that only makes calls to objects.  Something like:
 
 ```javascript
 function draw() {
