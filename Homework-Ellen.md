@@ -252,9 +252,9 @@ Meeting Monday, October 12 @ 8:00PM - 10:30PM ET
 
 - Is your p5 sketch getting way too long? Here's how to organize your code into separate files: [Video 6.4](https://www.youtube.com/watch?v=5nf41qLeagU&t=213s) (~5 min)
 - Allison Parrish's tutorial on [Browser Controls](https://creative-coding.decontextualize.com/browser-controls/)
-- HTML / CSS / DOM [Videos 8.1-8.10](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) (~2 hr). There's a lot, and if it's too much information, just focus on the basics:
-  - **Method 1:** Creating HTML elements with HTML tags, [Video 8.1](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) (~13 min)
-  - **Method 2:** Creating HTML elements with JavaScript (p5), [Video 8.2](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) (~9 min) and [Video 8.4](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) (~12 min)
+- HTML / CSS / DOM [Videos 8.1-8.10](https://www.youtube.com/watch?v=URSH0QpxKo8&list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX) (~2 hr). There's a lot, and if it's too much information, just focus on the basics:
+  - **Method 1:** Creating HTML elements with HTML tags, [Video 8.1](https://www.youtube.com/watch?v=URSH0QpxKo8&list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX&index=1) (~13 min)
+  - **Method 2:** Creating HTML elements with JavaScript (p5), [Video 8.2](https://www.youtube.com/watch?v=lAtoaRz78I4&list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX&index=2) (~9 min) and [Video 8.4](https://www.youtube.com/watch?v=NcCEzzd9BGE&list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX&index=4) (~10 min)
 - Code examples: [The Coding Train](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
 
 ### 👉 Assignment
