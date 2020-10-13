@@ -238,7 +238,9 @@ Meeting Monday, October 12 @ 8:00PM - 10:30PM ET
 - [Week 6 Curriculum Outline](https://github.com/ITPNYU/ICM-2020-Code/blob/master/weeks/06_objects.md)
 - [Our Miro Board](https://miro.com/app/board/o9J_km4d81w=/)
 - p5 Demo Sketches
-  - TBA
+  - [3 Balls, Object Literals](https://editor.p5js.org/enickles/sketches/lSYi501sN)
+  - [An Array Ball() Objects](https://editor.p5js.org/enickles/sketches/49sp_O7On)
+  - [Random Name Generator - updated!](https://editor.p5js.org/enickles/sketches/2xjT7VR2d)
 - Ellen's Zoom Backgrounds
   - [Underwater Bubbles](https://editor.p5js.org/enickles/sketches/PmOIza5Zc)
   - [Bouncing Clouds](https://editor.p5js.org/enickles/sketches/3qesdMHOz)
