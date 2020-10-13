@@ -36,6 +36,7 @@
    * Weiwei Zhou - [Week 5 Sketch](https://editor.p5js.org/wz2044/sketches/JcIf01RWF)
    * Morgan Chen -- [Reorganized Sketch](https://editor.p5js.org/princemorgan/sketches/QMt1ZZ_tw)
    * Zhaozhi Liu--[Reorganized Sketch](https://editor.p5js.org/zhaliu20/sketches/_TKoCdVaR)
+   * LIU EN TUNG--[Blog Post](https://mini84928.wixsite.com/mysite/post/make-it-function-icm-w5),[Reorganized Sketch](https://editor.p5js.org/ENTUNG/sketches/Vb6YyLoKX)
 
 ***
 ## Week 4
