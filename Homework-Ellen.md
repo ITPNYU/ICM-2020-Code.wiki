@@ -265,7 +265,7 @@ Meeting Monday, October 12 @ 8:00PM - 10:30PM ET
     - Make one single object with just variables.
     - Put one or more functions in the object.
     - Try manually making two objects.
-    - Duplicate the object using an array and for loop to make as many as you like!
+    - Duplicate the object using a for loop and an array to make as many as you like!
   - If you are already working with classes / objects and arrays, re-organize your classes into the "smallest functional units" possible (e.g. make properties in your classes that are functions, also called methods). 
   - Try different ways to have your objects "communicate" with each other in some way.
   - In the end the goal is to have code in draw() that only makes calls to objects. Something like:
