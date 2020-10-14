@@ -1,3 +1,62 @@
+# Week 6
+* RESOURCES FROM CLASS
+   * [Week 6 in the Syllabus](https://github.com/ITPNYU/ICM-2020-Code/blob/master/weeks/06_objects.md)
+   * [Rebecca's Question re: add() function](https://discourse.itp.io/t/difference-between-two-codes-with-same-result/165)
+   * [Portable add() function](https://editor.p5js.org/icm4.0/sketches/wAc80m9HG)
+   * [Portable bounce() function](https://editor.p5js.org/icm4.0/sketches/p--XZWc-v)
+   * [Array syntax](https://editor.p5js.org/icm4.0/sketches/uVvQH-Pg2)
+   * [Lots of balls with lots of arrays](https://editor.p5js.org/icm4.0/sketches/Oq8jLUQtF)
+   * [Miro](https://miro.com/app/board/o9J_kioIeX0=/)
+
+* TEST YOURSELF
+   * Complete the [Worksheet](https://docs.google.com/document/d/1Cjqax0OLTwrtR8hMEKgspY12zR1Lg5xLQheCKKFmuzE/edit?usp=sharing)
+
+* DO: 
+   * Next week you will be presenting your own assignments. Time limit is 3 minutes. Focus on what's happening in your sketch computationally. Write out what you're going to say and prepare any diagrams that will help you explain what's going on. [See my demo video](https://drive.google.com/file/d/1AmhHdLk39jlOHPu3ZlvCUivD9soA58tx/view?usp=sharing) (It is much longer than the time you will have!)
+      * Give yourself time to properly demo 1 aspect of your sketch. 
+      * Explain 1 thing you learned in making your sketch.  Talk about what programming concept(s) you are using (e.g. objects and arrays, nested for loops, toggle logic, portable functions) 
+      * Write down what you're going to say ahead of time. Prepare diagrams to help get your point across!
+   * WHAT TO DO:
+      * Design a sketch that has lots of something (balls, sheep, eyes) using either arrays or arrays and objects.
+      * IF you are already working with classes/objects and arrays:
+         1. Re-organize / break-down your classes into the "smallest functional units" possible.
+         1. Try different ways to have your objects "communicate" with each other in some way.
+      * In the end the goal is to have code in `draw()` that only makes calls to objects.  Something like:
+
+```javascript
+function draw() {
+  background(0);
+  
+  // A single object
+  apple.chop();
+  // Another object
+  orange.peel();
+  
+  // Calling a function on all of the objects in an array
+  for (var i = 0; i < grapes.length; i++) {
+    grapes[i].pluck();
+  }
+}
+```
+
+* READ / WATCH
+   * [Videos 8.1-8.10](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)(~2 hours)
+      * There's a lot, so if it's too much new information, just focus on the basics, videos 8.1, 8.2, 8.4 (~30 minute)
+   * [More resources from syllabus](https://github.com/ITPNYU/ICM-2020-Code/blob/master/weeks/07_dom.md)
+   * p5.dom section of Chapter 13.4-13.6 in Getting Started with P5.js
+
+* Examples
+   * [Video Examples](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js/08)
+   * [Getting Started with p5.js Chapters 13_05 + 13_06](https://github.com/lmccart/gswp5.js-code/tree/master/13_Extend)
+
+* ASK
+   * Post at least 1 question on [Discourse](https://discourse.itp.io/c/icm/5/) with the tag _icm003_ Please feel free to answer each other's questions. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
+ 
+* Homework Links
+   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
+
+***
+
 ## Week 5
 * RESOURCES FROM CLASS:
    * [Functions](https://github.com/ITPNYU/ICM-2019-Code/blob/master/weeks/05_functions.md)
