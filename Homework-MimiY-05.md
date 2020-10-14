@@ -41,7 +41,7 @@
 * Anh -- [Reorganised Sketch](https://editor.p5js.org/MA2596/sketches/ayHHrS5wx)
 * Wasif - [Reorganised Sketch](https://editor.p5js.org/wasifhyder/sketches/_gl0KU-C-)
 * Todd Whitney--[Blog Post](https://wp.nyu.edu/itptodd/week-5/)/[Sketch ](https://editor.p5js.org/raretodd/sketches/ytCGjFOBY)
-* Nick Boss -- [Blog Post](https://www.notion.so/ICM-Week-5-451083b12a6c44a2a209620927ed33fc)/[MS Paint 2.0](https://editor.p5js.org/nbossn/sketches/-ly6SYaCf)
+* Nick Boss -- [Blog Post](https://www.notion.so/ICM-Week-5-451083b12a6c44a2a209620927ed33fc), [MS Paint 2.0](https://editor.p5js.org/nbossn/sketches/-ly6SYaCf)
 
 ***
 ## Week 4
