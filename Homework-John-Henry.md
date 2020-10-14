@@ -291,7 +291,7 @@ If you prefer to read:
 
 - There is no worksheet for this week. Complete any missing home work or worksheet from prior weeks. If you cannot fully complete, document your struggles and questions in your blog entry for that week. Next week I'll begin reviewing your work to date for your midterm grade. This is your chance to catch up to ensure all your work is considered.
 
-- For your homework sketch build on your assignment from last week - add additional shapes and controls. Use arrays where appropriate. You can choose to uses classes or functions as illustracted in [Week 6 Collection](https://editor.p5js.org/jht1493/collections/6AL7KgTON)
+- For your homework sketch build on your assignment from last week - add additional shapes and controls. Use arrays where appropriate. You can choose to uses classes or functions as illustrated in [Week 6 Collection](https://editor.p5js.org/jht1493/collections/6AL7KgTON)
 
 - Submit link to blog and sketch using the [homework form](https://docs.google.com/forms/d/1BSL4FSMtIlsRzz6Gs6nO5ioPYzT0RXhBjw9SKtkH-jA).
 
