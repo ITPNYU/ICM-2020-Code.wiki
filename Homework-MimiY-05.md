@@ -1,12 +1,13 @@
 # Week 6
 * RESOURCES FROM CLASS
    * [Week 6 in the Syllabus](https://github.com/ITPNYU/ICM-2020-Code/blob/master/weeks/06_objects.md)
-   * [Rebecca's Question re: add() function](https://discourse.itp.io/t/difference-between-two-codes-with-same-result/165)
+   * [Rebecca's Question re: sumOfA() versus sumOfB()](https://discourse.itp.io/t/difference-between-two-codes-with-same-result/165)
    * [Portable add() function](https://editor.p5js.org/icm4.0/sketches/wAc80m9HG)
    * [Portable bounce() function](https://editor.p5js.org/icm4.0/sketches/p--XZWc-v)
    * [Array syntax](https://editor.p5js.org/icm4.0/sketches/uVvQH-Pg2)
+   * [Generating 1, 3, 5... with a loop](https://editor.p5js.org/icm4.0/sketches/9F6KQ6Jij)
    * [Lots of balls with lots of arrays](https://editor.p5js.org/icm4.0/sketches/Oq8jLUQtF)
-   * [Miro](https://miro.com/app/board/o9J_kioIeX0=/)
+   * [Miro](https://miro.com/app/board/o9J_kiwsIZk=/)
 
 * TEST YOURSELF
    * Complete the [Worksheet](https://docs.google.com/document/d/1SIcEaQf7pOZk2JILDiP5MX-iQHNKpsPTmVlHvXaSsbc/edit?usp=sharing)
