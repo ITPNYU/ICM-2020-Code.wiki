@@ -9,7 +9,7 @@
    * [Miro](https://miro.com/app/board/o9J_kioIeX0=/)
 
 * TEST YOURSELF
-   * Complete the [Worksheet](https://docs.google.com/document/d/1Cjqax0OLTwrtR8hMEKgspY12zR1Lg5xLQheCKKFmuzE/edit?usp=sharing)
+   * Complete the [Worksheet](https://docs.google.com/document/d/1SIcEaQf7pOZk2JILDiP5MX-iQHNKpsPTmVlHvXaSsbc/edit?usp=sharing)
 
 * DO: 
    * Next week you will be presenting your own assignments. Time limit is 3 minutes. Focus on what's happening in your sketch computationally. Write out what you're going to say and prepare any diagrams that will help you explain what's going on. [See my demo video](https://drive.google.com/file/d/1AmhHdLk39jlOHPu3ZlvCUivD9soA58tx/view?usp=sharing) (It is much longer than the time you will have!)
