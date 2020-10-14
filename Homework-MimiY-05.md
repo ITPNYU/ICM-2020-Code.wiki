@@ -42,6 +42,7 @@
 * Wasif - [Reorganised Sketch](https://editor.p5js.org/wasifhyder/sketches/_gl0KU-C-)
 * Todd Whitney--[Blog Post](https://wp.nyu.edu/itptodd/week-5/)/[Sketch ](https://editor.p5js.org/raretodd/sketches/ytCGjFOBY)
 * Nick Boss -- [Blog Post](https://www.notion.so/ICM-Week-5-451083b12a6c44a2a209620927ed33fc), [MS Paint 2.0](https://editor.p5js.org/nbossn/sketches/-ly6SYaCf)
+* Lilo -- [Reorganized Sketch](https://editor.p5js.org/Llio2493/sketches/-oIIEcOwL)  
 
 ***
 ## Week 4
@@ -210,6 +211,5 @@
 * Eamon Goodman -- [Blog Post](https://wp.nyu.edu/eamon_goodblog/category/intro-to-computational-media/), [Venusian Life](https://editor.p5js.org/EamonGoodman/sketches/K_PolW4Gp), [Bonus Venus](https://editor.p5js.org/EamonGoodman/sketches/EMAnBmPUp)
 
 ***
-
 
 
