@@ -40,7 +40,7 @@
    * Eamon Goodman -- [Blog Post](https://wp.nyu.edu/eamon_goodblog/2020/10/14/carousel-revisited-icm-week-5/), [LiloandEamon v2](https://editor.p5js.org/EamonGoodman/sketches/Y5sgqDHfZ)
 * Anh -- [Reorganised Sketch](https://editor.p5js.org/MA2596/sketches/ayHHrS5wx)
 * Wasif - [Reorganised Sketch](https://editor.p5js.org/wasifhyder/sketches/_gl0KU-C-)
-*Todd Whitney--[Blog Post](https://wp.nyu.edu/itptodd/week-5/)/[Sketch ](https://editor.p5js.org/raretodd/sketches/ytCGjFOBY)
+* Todd Whitney--[Blog Post](https://wp.nyu.edu/itptodd/week-5/)/[Sketch ](https://editor.p5js.org/raretodd/sketches/ytCGjFOBY)
 
 ***
 ## Week 4
