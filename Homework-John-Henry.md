@@ -11,6 +11,7 @@ Welcome to ICM Section 1's Wiki Page!
 - [Week 3 Interaction: Conditionals](#-week-3-interaction-conditionals)
 - [Week 4 Repetition: Loops](#-week-4-repetition-loops)
 - [Week 5 Functions Objects Arrays](#-week-5-functions-objects-arrays)
+- [Week 6 More Functions Objects and Arrays](#-week-6-more-functions-objects-arrays)
 
 ## ☆ Contacting John Henry
 
@@ -257,3 +258,49 @@ For next week these videos are optional.
 ### Feed back please
 
 How is this class going so far? If you haven't yet, please take a few minutes to complete [this feedback form](https://docs.google.com/forms/d/e/1FAIpQLSfQS5sUhLyX5xM9wr15LIxDoaw5wnEOCso-xFlwUHnc6BPteA/viewform?usp=sf_link)
+
+## ☆ Week 6 More Functions Objects and Arrays
+
+### 📚 Resources
+
+- [Week 6 Slides](https://docs.google.com/presentation/d/1f07ZUqljHmu-zcTp3Eq2OqV_cesvc5mKJ5CnYeRdeik/edit#slide=id.g9635765682_1_369)
+
+To expand your understanding of JavaScript:
+
+- [mozilla's javascript guide](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide)
+- [learnprogramming.online](https://learnprogramming.online)
+- [learnjavascript.online](https://learnjavascript.online)
+
+### 📺 Watch / Read
+
+Videos listed in the [Week 6 curriculum outline](https://github.com/ITPNYU/ICM-2020-Code/blob/master/weeks/06_objects.md). Lots here. You can narrow your focus by starting with these videos that focus on arrays:
+
+- [7.1 What is an array? - video tutorial](https://www.youtube.com/watch?v=VIQoUghHSxU)
+- [7.2 Arrays and loops - video tutorial](https://www.youtube.com/watch?v=RXWO3mFuW-I)
+
+Also you can find the purely functional implementation of the same ideas in my collection for week 6:
+
+- [Week 6 Collection](https://editor.p5js.org/jht1493/collections/6AL7KgTON)
+
+If you prefer to read:
+
+- [Allison Parrish's tutorial on Classes as object factories](https://creative-coding.decontextualize.com/object-factories/)
+- [Getting Started with p5.js](https://bobcat.library.nyu.edu/primo-explore/search?query=any,contains,getting%20started%20with%20p5.js&tab=all&search_scope=all&sortby=date&vid=NYU&facet=frbrgroupid,include,655886890&lang=en_US&mode=basic&offset=0): Chapter 10 Objects and Chapter 11 Arrays
+
+### 👉 Assignment
+
+- There is no worksheet for this week. Complete any missing home work or worksheet from prior weeks. If you cannot fully complete, document your struggles and questions in your blog entry for that week. Next week I'll begin reviewing your work to date for your midterm grade. This is your chance to catch up to ensure all your work is considered.
+
+- For your homework sketch build on your assignment from last week - add additional shapes and controls. Use arrays where appropriate. You can choose to uses classes or functions as illustracted in [Week 6 Collection](https://editor.p5js.org/jht1493/collections/6AL7KgTON)
+
+- Submit link to blog and sketch using the [homework form](https://docs.google.com/forms/d/1BSL4FSMtIlsRzz6Gs6nO5ioPYzT0RXhBjw9SKtkH-jA).
+
+### 📺 Watch / Read - for next week
+
+- Allison Parrish's tutorial on [Browser Controls](https://creative-coding.decontextualize.com/browser-controls/)
+- HTML / CSS / DOM [Videos 8.1-8.10](https://www.youtube.com/watch?v=URSH0QpxKo8&list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX) (~2 hr). There's a lot, and if it's too much information, just focus on the basics:
+  - **Method 1:** Creating HTML elements with HTML tags,
+    -- [Video 8.1](https://www.youtube.com/watch?v=URSH0QpxKo8&list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX&index=1) (~13 min)
+  - **Method 2:** Creating HTML elements with JavaScript (p5),
+    -- [Video 8.2](https://www.youtube.com/watch?v=lAtoaRz78I4&list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX&index=2) (~9 min) and
+    -- [Video 8.4](https://www.youtube.com/watch?v=NcCEzzd9BGE&list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX&index=4) (~10 min)
