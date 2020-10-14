@@ -11,7 +11,7 @@ Welcome to ICM Section 1's Wiki Page!
 - [Week 3 Interaction: Conditionals](#-week-3-interaction-conditionals)
 - [Week 4 Repetition: Loops](#-week-4-repetition-loops)
 - [Week 5 Functions Objects Arrays](#-week-5-functions-objects-arrays)
-- [Week 6 More Functions Objects and Arrays](#-week-6-more-functions-objects-arrays)
+- [Week 6 More Functions Objects and Arrays](#-week-6-more-functions-objects-and-arrays)
 
 ## ☆ Contacting John Henry
 
