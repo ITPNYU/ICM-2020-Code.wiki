@@ -239,7 +239,7 @@ Meeting Monday, October 12 @ 8:00PM - 10:30PM ET
 - [Our Miro Board](https://miro.com/app/board/o9J_km4d81w=/)
 - p5 Demo Sketches
   - [3 Balls, Object Literals](https://editor.p5js.org/enickles/sketches/lSYi501sN)
-  - [An Array Ball() Objects](https://editor.p5js.org/enickles/sketches/49sp_O7On)
+  - [An Array of Ball() Objects](https://editor.p5js.org/enickles/sketches/49sp_O7On)
   - [Random Name Generator - updated!](https://editor.p5js.org/enickles/sketches/2xjT7VR2d)
 - Ellen's Zoom Backgrounds
   - [Underwater Bubbles](https://editor.p5js.org/enickles/sketches/PmOIza5Zc)
