@@ -281,11 +281,14 @@ function draw() {
 
 ### Class Notes
 
-* Whiteboard | [View]() | [Download]()
-* Class Example 1 — 
+* Whiteboard | [View](https://raw.githubusercontent.com/lisajamhoury/whiteboards/master/icm-fall-2020/week7.png) | [Download](https://github.com/lisajamhoury/whiteboards/blob/master/icm-fall-2020/week7.png)
+* Class Example 1 — [Wacky Dom](https://editor.p5js.org/lisajamhoury/sketches/h9HFvY1F6)
 
 ### Class Links
 * [MDN Introduction to the DOM](https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model/Introduction)
+* [p5.js Instructions for working with local server](https://github.com/processing/p5.js/wiki/Local-server)
+* [9.12: Local Server, Text Editor, JavaScript Console - p5.js Tutorial (2016)](https://www.youtube.com/watch?v=UCHzlUiDD10)
+* [Coding Train Workflow Playlist (2018)](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zu_uqEA6NqhLzKLACwU74X)
 
 ### Assignments 
 * [Complete this worksheet](https://docs.google.com/document/d/14EaNOHT62eRu8FSyLbkD2GvBxo_f4URQvkpXrOfYrJM/edit?usp=sharing). You must be logged in with your NYU account to access the worksheet. 
