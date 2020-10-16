@@ -289,6 +289,7 @@ function draw() {
 * [p5.js Instructions for working with local server (updated 2019)](https://github.com/processing/p5.js/wiki/Local-server)
 * [Coding Train 9.12: Local Server, Text Editor, JavaScript Console - p5.js Tutorial (2016)](https://www.youtube.com/watch?v=UCHzlUiDD10)
 * [Coding Train Workflow Playlist (2018)](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zu_uqEA6NqhLzKLACwU74X)
+* [p5 Autofill for VSCode](https://stackoverflow.com/questions/54581512/make-vscode-understand-p5js) — Sign up for office hours if you need help with this!
 
 ### Assignments 
 * [Complete this worksheet](https://docs.google.com/document/d/14EaNOHT62eRu8FSyLbkD2GvBxo_f4URQvkpXrOfYrJM/edit?usp=sharing). You must be logged in with your NYU account to access the worksheet. 
