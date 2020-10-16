@@ -286,7 +286,7 @@ function draw() {
 
 ### Class Links
 * [MDN Introduction to the DOM](https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model/Introduction)
-* [p5.js Instructions for working with local server](https://github.com/processing/p5.js/wiki/Local-server)
+* [p5.js Instructions for working with local server (updated 2019)](https://github.com/processing/p5.js/wiki/Local-server)
 * [9.12: Local Server, Text Editor, JavaScript Console - p5.js Tutorial (2016)](https://www.youtube.com/watch?v=UCHzlUiDD10)
 * [Coding Train Workflow Playlist (2018)](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zu_uqEA6NqhLzKLACwU74X)
 
