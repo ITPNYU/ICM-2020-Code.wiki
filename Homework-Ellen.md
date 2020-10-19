@@ -324,4 +324,4 @@ Meeting Monday, October 19 @ 8:00PM - 10:30PM ET
 
 
 ***
-Starting in Week 8, we'll use the [ICM-2020-Media Homework Ellen Wiki](https://github.com/ITPNYU/ICM-2020-Media/wiki/Homework-Ellen)
+Starting Week 8, we'll use the [ICM-2020-Media Homework Ellen Wiki](https://github.com/ITPNYU/ICM-2020-Media/wiki/Homework-Ellen)
