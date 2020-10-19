@@ -315,7 +315,7 @@ Meeting Monday, October 19 @ 8:00PM - 10:30PM ET
 
 ### 👉 Assignment
   - Test yourself: Complete these [ICM Quizzes](https://itpnyu.github.io/ICM-Quizzes/) (you can skip Week 1 Question 4) and write a blog post with any questions that you have about the topics or specific problems/solutions. Is there anything that is confusing? What would would you like to spend more time learning and practicing (including beyond these weekly topics)? Here are some resources for the Week 7 DOM section:
-     - [Beyond the Canvas](https://github.com/processing/p5.js/wiki/Beyond-the-canvas), using p5 with HTML elements
+     - [Beyond the Canvas](https://github.com/processing/p5.js/wiki/Beyond-the-canvas), using p5.js with HTML elements
      - [p5 DOM Reference](https://p5js.org/reference/#group-DOM)
      - [p5 Element](https://p5js.org/reference/#/p5.Element)
      - [p5 style()](https://p5js.org/reference/#/p5.Element/style)
