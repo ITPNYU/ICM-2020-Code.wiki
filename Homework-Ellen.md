@@ -299,11 +299,14 @@ Meeting Monday, October 19 @ 8:00PM - 10:30PM ET
 
 - [Week 7 Curriculum Outline](https://github.com/ITPNYU/ICM-2020-Code/blob/master/weeks/07_dom.md)
 - [Our Miro Board](https://miro.com/app/board/o9J_km4d81w=/)
+- p5 Demo Sketches
+  - [Best Website Ever v1](https://editor.p5js.org/enickles/sketches/7lJQlKogq) (HTML tags)
+  - [Best Website Ever v2](https://editor.p5js.org/enickles/sketches/Ro6U0IAJ9) (Javascript/p5.js)
 - DOM Resources
   - [MDN - Introduction to the DOM](https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model/Introduction)
   - [MDN - HTML Elements Reference](https://developer.mozilla.org/en-US/docs/Web/HTML/Element), a list of all possible tags
   - [MDN - Intro to  CSS](https://developer.mozilla.org/en-US/docs/Glossary/CSS)
-- For general p5 review and even more practice!
+- For general p5.js review and even more practice!
   - [Happy Coding Tutorials: Learn to Code with p5.js](https://happycoding.io/tutorials/p5js/)
   - [ITP Residents' Help Sessions GitHub Repository](https://github.com/itpresidents/icm-help-sessions-2020)
 
@@ -318,3 +321,7 @@ Meeting Monday, October 19 @ 8:00PM - 10:30PM ET
      - [p5 style()](https://p5js.org/reference/#/p5.Element/style)
      - HTML / CSS / DOM [Videos 8.1-8.10](https://www.youtube.com/watch?v=URSH0QpxKo8&list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX) 
      - Allison Parrish's tutorial on [Browser Controls](https://creative-coding.decontextualize.com/browser-controls/)
+
+
+***
+Starting in Week 8, we'll use the [ICM-2020-Media Homework Ellen Wiki](https://github.com/ITPNYU/ICM-2020-Media/wiki/Homework-Ellen)
