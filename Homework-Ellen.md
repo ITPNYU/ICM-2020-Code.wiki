@@ -301,12 +301,12 @@ Meeting Monday, October 19 @ 8:00PM - 10:30PM ET
 - [Our Miro Board](https://miro.com/app/board/o9J_km4d81w=/)
 - p5 Demo Sketches
   - [Best Website Ever v1](https://editor.p5js.org/enickles/sketches/7lJQlKogq) (HTML tags)
-  - [Best Website Ever v2](https://editor.p5js.org/enickles/sketches/Ro6U0IAJ9) (Javascript/p5.js)
+  - [Best Website Ever v2](https://editor.p5js.org/enickles/sketches/Ro6U0IAJ9) (Javascript/p5)
 - DOM Resources
   - [MDN - Introduction to the DOM](https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model/Introduction)
   - [MDN - HTML Elements Reference](https://developer.mozilla.org/en-US/docs/Web/HTML/Element), a list of all possible tags
   - [MDN - Intro to  CSS](https://developer.mozilla.org/en-US/docs/Glossary/CSS)
-- For general p5.js review and even more practice!
+- For general p5 review and even more practice!
   - [Happy Coding Tutorials: Learn to Code with p5.js](https://happycoding.io/tutorials/p5js/)
   - [ITP Residents' Help Sessions GitHub Repository](https://github.com/itpresidents/icm-help-sessions-2020)
 
@@ -315,7 +315,7 @@ Meeting Monday, October 19 @ 8:00PM - 10:30PM ET
 
 ### 👉 Assignment
   - Test yourself: Complete these [ICM Quizzes](https://itpnyu.github.io/ICM-Quizzes/) (you can skip Week 1 Question 4) and write a blog post with any questions that you have about the topics or specific problems/solutions. Is there anything that is confusing? What would would you like to spend more time learning and practicing (including beyond these weekly topics)? Here are some resources for the Week 7 DOM section:
-     - [Beyond the Canvas](https://github.com/processing/p5.js/wiki/Beyond-the-canvas), using p5.js with HTML elements
+     - [Beyond the Canvas](https://github.com/processing/p5.js/wiki/Beyond-the-canvas), using p5 with HTML elements
      - [p5 DOM Reference](https://p5js.org/reference/#group-DOM)
      - [p5 Element](https://p5js.org/reference/#/p5.Element)
      - [p5 style()](https://p5js.org/reference/#/p5.Element/style)
