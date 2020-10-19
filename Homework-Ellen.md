@@ -311,7 +311,7 @@ Meeting Monday, October 19 @ 8:00PM - 10:30PM ET
 - Video and Pixels, [Videos 11.1 - 11.7](https://www.youtube.com/watch?v=bkGf4fEHKak&feature=youtu.be&list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig) ([Code](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js_video))
 
 ### 👉 Assignment
-  - Test yourself: Complete these [ICM Quizzes](https://itpnyu.github.io/ICM-Quizzes/) (you can skip Week 1 Question 4) and write a blog post with any questions that you have about the topics or specific problems/solutions. Is there anything that is confusing? What would would you like to spend more time learning and practicing? Here are some resources for the Week 7 DOM section:
+  - Test yourself: Complete these [ICM Quizzes](https://itpnyu.github.io/ICM-Quizzes/) (you can skip Week 1 Question 4) and write a blog post with any questions that you have about the topics or specific problems/solutions. Is there anything that is confusing? What would would you like to spend more time learning and practicing (including beyond these weekly topics)? Here are some resources for the Week 7 DOM section:
      - [Beyond the Canvas](https://github.com/processing/p5.js/wiki/Beyond-the-canvas), using p5 with HTML elements
      - [p5 DOM Reference](https://p5js.org/reference/#group-DOM)
      - [p5 Element](https://p5js.org/reference/#/p5.Element)
