@@ -55,6 +55,7 @@ function draw() {
 * Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
    * Nick Parisi -- [Raining on Ooo](https://editor.p5js.org/NParisi/sketches/OSlGw1SEB)
+   * Jingyuan Li -- [Pond](https://editor.p5js.org/Lea-0821/sketches/daW5Uslyn)
 
 ***
 
