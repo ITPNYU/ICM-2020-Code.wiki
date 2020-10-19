@@ -11,6 +11,7 @@ Welcome to ICM Section 7's Wiki Page!
 - [Week 4 Repetition: Loops](https://github.com/ITPNYU/ICM-2020-Code/wiki/Homework-Ellen#-week-4-repetition-loops)
 - [Week 5 Organization: Functions ...and Introducing Arrays and Objects](https://github.com/ITPNYU/ICM-2020-Code/wiki/Homework-Ellen#-week-5-organization-functions-and-introducing-arrays-and-objects)
 - [Week 6 More Repetition: Generating Multiple Objects with Classes, Arrays, and Loops](https://github.com/ITPNYU/ICM-2020-Code/wiki/Homework-Ellen#-week-6-more-repetition-generating-multiple-objects-with-classes-arrays-and-loops)
+- [Week 7 The DOM]()
 
 
 ## ☆ Contacting Ellen
@@ -289,3 +290,26 @@ function draw() {
   - Give yourself time to properly demo your sketch. Show us what's interesting about the interaction.
   - Tell us the programming concepts are you using (e.g. objects and arrays, nested for loops, toggle logic, re-usable functions)
   - De-construct for us one thing you think is interesting about how your sketch works.
+
+## ☆ Week 7 The DOM
+
+Meeting Monday, October 19 @ 8:00PM - 10:30PM ET
+
+### 📚 Resources
+
+- [Week 7 Curriculum Outline](https://github.com/ITPNYU/ICM-2020-Code/blob/master/weeks/07_dom.md)
+- [Our Miro Board](https://miro.com/app/board/o9J_km4d81w=/)
+- DOM Resources
+  - [Beyond the Canvas](https://github.com/processing/p5.js/wiki/Beyond-the-canvas), using p5 with HTML elements
+  - [MDN - Introduction to the DOM](https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model/Introduction)
+  - [MDN - HTML Elements Reference](https://developer.mozilla.org/en-US/docs/Web/HTML/Element), a list of all possible tags
+  - [MDN - Intro to  CSS](https://developer.mozilla.org/en-US/docs/Glossary/CSS)
+- For general p5 review and even more practice!
+  - [Happy Coding Tutorials: Learn to Code with p5.js](https://happycoding.io/tutorials/p5js/)
+  - [ITP Residents' Help Sessions GitHub Repository](https://github.com/itpresidents/icm-help-sessions-2020)
+
+### 📺 Watch / Read
+- Video and Pixels, [Videos 11.1 - 11.7](https://www.youtube.com/watch?v=bkGf4fEHKak&feature=youtu.be&list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig) ([Code](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js_video))
+
+### 👉 Assignment
+  - Test yourself: Complete these [ICM Quizzes](https://itpnyu.github.io/ICM-Quizzes/)
