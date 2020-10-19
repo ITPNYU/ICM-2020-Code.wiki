@@ -11,7 +11,7 @@ Welcome to ICM Section 7's Wiki Page!
 - [Week 4 Repetition: Loops](https://github.com/ITPNYU/ICM-2020-Code/wiki/Homework-Ellen#-week-4-repetition-loops)
 - [Week 5 Organization: Functions ...and Introducing Arrays and Objects](https://github.com/ITPNYU/ICM-2020-Code/wiki/Homework-Ellen#-week-5-organization-functions-and-introducing-arrays-and-objects)
 - [Week 6 More Repetition: Generating Multiple Objects with Classes, Arrays, and Loops](https://github.com/ITPNYU/ICM-2020-Code/wiki/Homework-Ellen#-week-6-more-repetition-generating-multiple-objects-with-classes-arrays-and-loops)
-- [Week 7 The DOM]()
+- [Week 7 The DOM](https://github.com/ITPNYU/ICM-2020-Code/wiki/Homework-Ellen#-week-7-the-dom)
 
 
 ## ☆ Contacting Ellen
