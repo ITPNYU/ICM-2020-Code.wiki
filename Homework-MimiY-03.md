@@ -61,7 +61,7 @@ function draw() {
    * Charlin -- [Witness](https://editor.p5js.org/CharlinWu/sketches/FXGRiUEno)
    * Marcel -- [blog](https://www.marcelwang.site/icm-w6/), Line Drawing [version 1](https://editor.p5js.org/MarcelWang/sketches/aSlkJDfvu), [version 2](https://editor.p5js.org/MarcelWang/sketches/5g-IBh4Qn)
    * Kyungah Kim -- [traffic](https://editor.p5js.org/kyungahkimitp/sketches/qHLs4IJ5I)
-   * Stephanie Chen -- [Cherry Blossom & Snow](https://editor.p5js.org/stephaniechen55/sketches/bq1VDyoWa)
+   * Stephanie Chen -- [ICM-Week6-Blog](https://stephaniechenitp.com/2020/10/20/icm-week6/), [Cherry Blossom & Snow](https://editor.p5js.org/stephaniechen55/sketches/bq1VDyoWa)
    * Rebecca Melman -- [Raining Petals](https://editor.p5js.org/rebox37/sketches/Kvv5k2FWq)
    * Sihan Zhang -- [Meteor Shower](https://editor.p5js.org/SihanZhang/sketches/81BhkSPXK)
    * Michael Zhou -- [Bouncing Tails](https://editor.p5js.org/MichaelZ/sketches/Rjg_38ADj)
