@@ -60,7 +60,7 @@ function draw() {
    * Shannon Hu -- [Week6](https://wp.nyu.edu/shannonhu/icm-week6-blog-arrays/), [Snowing](https://editor.p5js.org/shannonhu96/sketches/liBQUfzPV)
    * Charlin -- [Witness](https://editor.p5js.org/CharlinWu/sketches/FXGRiUEno)
    * Marcel -- [blog](https://www.marcelwang.site/icm-w6/), Line Drawing [version 1](https://editor.p5js.org/MarcelWang/sketches/aSlkJDfvu), [version 2](https://editor.p5js.org/MarcelWang/sketches/5g-IBh4Qn)
-* Kyungah Kim -- [traffic](https://editor.p5js.org/kyungahkimitp/sketches/qHLs4IJ5I)
+   * Kyungah Kim -- [traffic](https://editor.p5js.org/kyungahkimitp/sketches/qHLs4IJ5I)
 ***
 
 ## Week 5
