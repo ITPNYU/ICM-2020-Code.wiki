@@ -66,7 +66,7 @@ function draw() {
    * Sihan Zhang -- [Meteor Shower](https://editor.p5js.org/SihanZhang/sketches/81BhkSPXK)
    * Michael Zhou -- [Bouncing Tails](https://editor.p5js.org/MichaelZ/sketches/Rjg_38ADj)
    * Rachel Wang -- [Week 6](https://editor.p5js.org/yw4874/sketches/-we1edz1y)
-   * Keunjung Bae --[Week 06](https://editor.p5js.org/kjbae0101/sketches/PV0xJVGV6)
+   * Keunjung Bae --[Week 6](https://editor.p5js.org/kjbae0101/sketches/PV0xJVGV6)
 
 ***
 
