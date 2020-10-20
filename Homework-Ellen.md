@@ -311,7 +311,7 @@ Meeting Monday, October 19 @ 8:00PM - 10:30PM ET
   - [ITP Residents' Help Sessions GitHub Repository](https://github.com/itpresidents/icm-help-sessions-2020)
 
 ### 📺 Watch / Read
-- Video and Pixels, [Videos 11.1 - 11.7](https://www.youtube.com/watch?v=bkGf4fEHKak&feature=youtu.be&list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig) ([Code](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js_video)) ~1 hr 40 min
+- Video and Pixels, [Videos 11.1 - 11.7](https://www.youtube.com/watch?v=bkGf4fEHKak&feature=youtu.be&list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig) ([Code](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js_video)) ~1 hr 40 min (Focus on 11.1 and 11.3)
 
 ### 👉 Assignment
   - Test yourself: Complete these [ICM Quizzes](https://itpnyu.github.io/ICM-Quizzes/) (you can skip Week 1 Question 4) and write a blog post with any questions that you have about the topics or specific problems/solutions. Is there anything that is confusing? What would would you like to spend more time learning and practicing (including beyond these weekly topics)? Here are some resources for the Week 7 DOM section:
