@@ -68,6 +68,7 @@ function draw() {
    * Rachel Wang -- [Week 6](https://editor.p5js.org/yw4874/sketches/-we1edz1y)
    * Keunjung Bae --[Week 6](https://editor.p5js.org/kjbae0101/sketches/PV0xJVGV6)
    * Qiuyu Guo --[Fishing](https://editor.p5js.org/qguo1/sketches/NgT77SMpw)
+   * Casta Zhu -- [Green lines](https://editor.p5js.org/CastaZ/sketches/j1PgaPfWP)
 
 ***
 
