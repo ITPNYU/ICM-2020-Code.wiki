@@ -7,10 +7,10 @@
    - [Miro](https://miro.com/app/board/o9J_kiYh_tU=/)
    - [Mozilla Developers Network Documentation of the Web Application Programming Interface](https://developer.mozilla.org/en-US/docs/Web/API)
 
-* TEST YOURSELF
+#### TEST YOURSELF
    * [Complete worksheet](https://docs.google.com/document/d/16lzsRvX7f0hTVJ9KYxeRhaDnL9bZCblyA4w7BFyDMY8/edit?usp=sharing)
 
-* ASK
+#### ASK
    * Post at least 1 question on [Discourse](https://discourse.itp.io/c/icm/5/) with the tag _icm003_ Please feel free to answer each other's questions. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
 
 #### Questions ([example questions](Example-Questions))
