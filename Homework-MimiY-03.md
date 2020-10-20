@@ -61,6 +61,7 @@ function draw() {
    * Charlin -- [Witness](https://editor.p5js.org/CharlinWu/sketches/FXGRiUEno)
    * Marcel -- [blog](https://www.marcelwang.site/icm-w6/), Line Drawing [version 1](https://editor.p5js.org/MarcelWang/sketches/aSlkJDfvu), [version 2](https://editor.p5js.org/MarcelWang/sketches/5g-IBh4Qn)
    * Kyungah Kim -- [traffic](https://editor.p5js.org/kyungahkimitp/sketches/qHLs4IJ5I)
+   * Stephanie Chen -- [Cherry Blossom & Snow](https://editor.p5js.org/stephaniechen55/sketches/bq1VDyoWa)
 ***
 
 ## Week 5
