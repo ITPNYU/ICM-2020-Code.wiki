@@ -57,6 +57,7 @@ function draw() {
    * Nick Parisi -- [Raining on Ooo](https://editor.p5js.org/NParisi/sketches/OSlGw1SEB)
    * Jingyuan Li -- [Pond](https://editor.p5js.org/Lea-0821/sketches/daW5Uslyn)
    * Zack Kampf -- [Week 6](www.kampfz.com/icm/2020/10/19/week-6),[Personal Logo](https://editor.p5js.org/zsk236/sketches/RAm8Nee8f)
+   * Shannon Hu -- [Snowing](https://editor.p5js.org/shannonhu96/sketches/liBQUfzPV)
 
 ***
 
