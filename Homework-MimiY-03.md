@@ -63,6 +63,7 @@ function draw() {
    * Kyungah Kim -- [traffic](https://editor.p5js.org/kyungahkimitp/sketches/qHLs4IJ5I)
    * Stephanie Chen -- [Cherry Blossom & Snow](https://editor.p5js.org/stephaniechen55/sketches/bq1VDyoWa)
    * Rebecca Melman -- [Raining Petals](https://editor.p5js.org/rebox37/sketches/Kvv5k2FWq)
+   * Sihan Zhang -- [Meteor Shower](https://editor.p5js.org/SihanZhang/sketches/81BhkSPXK)
 ***
 
 ## Week 5
