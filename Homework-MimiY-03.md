@@ -69,6 +69,7 @@ function draw() {
    * Keunjung Bae --[Week 6](https://editor.p5js.org/kjbae0101/sketches/PV0xJVGV6)
    * Qiuyu Guo --[Fishing](https://editor.p5js.org/qguo1/sketches/NgT77SMpw)
    * Casta Zhu -- [Green lines](https://editor.p5js.org/CastaZ/sketches/j1PgaPfWP)
+* Jung Huh -- [Fianl](https://editor.p5js.org/jhuh3226/sketches/581K3r_e7)
 
 ***
 
