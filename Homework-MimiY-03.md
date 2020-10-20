@@ -64,6 +64,8 @@ function draw() {
    * Stephanie Chen -- [Cherry Blossom & Snow](https://editor.p5js.org/stephaniechen55/sketches/bq1VDyoWa)
    * Rebecca Melman -- [Raining Petals](https://editor.p5js.org/rebox37/sketches/Kvv5k2FWq)
    * Sihan Zhang -- [Meteor Shower](https://editor.p5js.org/SihanZhang/sketches/81BhkSPXK)
+   * Michael Zhou -- [Bouncing Tails](https://editor.p5js.org/MichaelZ/sketches/Rjg_38ADj)
+
 ***
 
 ## Week 5
