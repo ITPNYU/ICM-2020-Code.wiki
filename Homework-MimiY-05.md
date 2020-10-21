@@ -61,6 +61,7 @@ function draw() {
    * David Leyva -- [Blog Post](https://wp.nyu.edu/davidaleyva/week-6/), [Midterm Sketch](https://editor.p5js.org/David9297/sketches/C0BAR319K)
    * LIU EN TUNG--[Blog](TBD), [The Snowy Day](https://editor.p5js.org/ENTUNG/sketches/-1Yy_VzAY), [The Snowy Day 2](https://editor.p5js.org/ENTUNG/sketches/tgfCHm55E)
    * Daniel Rautenbach --[Blog Post](https://www.notion.so/danielrautenbach/Morphing-Typography-fd6b93aa6e43455a815249e4c5825239), [Life & Death Sketch](https://editor.p5js.org/darnyill/sketches/sT85d52Ob)
+Todd Whitney [Sketch ](https://editor.p5js.org/raretodd/sketches/aLidrVg0E)
 ***
 
 ## Week 5
