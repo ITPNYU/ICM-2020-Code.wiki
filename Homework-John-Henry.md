@@ -326,7 +326,7 @@ If you prefer to read:
 
 ### 👉 Assignment
 
-- Test yourself: Complete this [DOM Quiz](https://itpnyu.github.io/ICM-Quizzes/week7-dom/) and write a blog post with any questions that you have about the topics or specific problems/solutions. Create a colletion for your sketches to submit in the homework form.
+- Test yourself: Complete this [DOM Quiz](https://itpnyu.github.io/ICM-Quizzes/week7-dom/) and write a blog post with any questions that you have about the topics or specific problems/solutions. Create a collection for your sketches to submit in the homework form.
 
 - Here are some resources for the Week 7 DOM section:
 
