@@ -57,7 +57,6 @@ function draw() {
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
    * Zhaozhi Liu--[Art](https://editor.p5js.org/zhaliu20/sketches/fiTiYx55O),[Blog](https://wp.nyu.edu/tischschoolofthearts-joelzz1995/week-6/)
    * Eamon -- [Blog Post](http://wp.nyu.edu/eamon_goodblog/2020/10/21/modular-sequencer-icm-week-6/), [Sequencer](https://editor.p5js.org/EamonGoodman/sketches/geEX9jVHt)
-
    * David Leyva -- [Blog Post](https://wp.nyu.edu/davidaleyva/week-6/), [Midterm Sketch](https://editor.p5js.org/David9297/sketches/C0BAR319K)
    * LIU EN TUNG--[Blog](TBD), [The Snowy Day](https://editor.p5js.org/ENTUNG/sketches/-1Yy_VzAY), [The Snowy Day 2](https://editor.p5js.org/ENTUNG/sketches/tgfCHm55E)
    * Daniel Rautenbach --[Blog Post](https://www.notion.so/danielrautenbach/Morphing-Typography-fd6b93aa6e43455a815249e4c5825239), [Life & Death Sketch](https://editor.p5js.org/darnyill/sketches/sT85d52Ob)
