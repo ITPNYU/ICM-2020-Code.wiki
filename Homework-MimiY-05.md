@@ -65,7 +65,7 @@ function draw() {
    * Morgan Chen [Moiré Circles](https://editor.p5js.org/princemorgan/sketches/UvDButqng)
    * Lilo [MeetTheKnit](https://editor.p5js.org/Llio2493/sketches/nxNPqlFY0)
    * Anh -- [Kaleidoscope](https://editor.p5js.org/MA2596/sketches/5x2eJf7A2) or[ exploding flowers](https://editor.p5js.org/MA2596/sketches/qA28RKBLN)
-
+   * Tinrey --[sketch](https://editor.p5js.org/tinreywang/sketches/RDQ2rDtZp)
 
 
 ***
