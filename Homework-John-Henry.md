@@ -314,27 +314,29 @@ If you prefer to read:
 - [Week 7 Video Sketches](https://editor.p5js.org/jht1493/collections/Gr9aCJs6t)
 
 - DOM Resources:
-- [MDN - Introduction to the DOM](https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model/Introduction)
-- [MDN - HTML Elements Reference](https://developer.mozilla.org/en-US/docs/Web/HTML/Element), a list of all possible tags
-- [MDN - Intro to CSS](https://developer.mozilla.org/en-US/docs/Glossary/CSS)
+
+  - [MDN - Introduction to the DOM](https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model/Introduction)
+  - [MDN - HTML Elements Reference](https://developer.mozilla.org/en-US/docs/Web/HTML/Element), a list of all possible tags
+  - [MDN - Intro to CSS](https://developer.mozilla.org/en-US/docs/Glossary/CSS)
 
 - For general p5 review and more practice:
-- [Happy Coding Tutorials: Learn to Code with p5.js](https://happycoding.io/tutorials/p5js/)
-- [ITP Residents' Help Sessions GitHub Repository](https://github.com/itpresidents/icm-help-sessions-2020)
-- [ICM Quizzes](https://itpnyu.github.io/ICM-Quizzes/)
+  - [Happy Coding Tutorials: Learn to Code with p5.js](https://happycoding.io/tutorials/p5js/)
+  - [ITP Residents' Help Sessions GitHub Repository](https://github.com/itpresidents/icm-help-sessions-2020)
+  - [ICM Quizzes](https://itpnyu.github.io/ICM-Quizzes/)
 
 ### 👉 Assignment
 
 - Test yourself: Complete this [DOM Quiz](https://itpnyu.github.io/ICM-Quizzes/week7-dom/) and write a blog post with any questions that you have about the topics or specific problems/solutions. Create a colletion for your sketches to submit in the homework form.
 
 - Here are some resources for the Week 7 DOM section:
-- [Beyond the Canvas](https://github.com/processing/p5.js/wiki/Beyond-the-canvas), using p5 with HTML elements
-- [p5 DOM Reference](https://p5js.org/reference/#group-DOM)
-- [p5 Element](https://p5js.org/reference/#/p5.Element)
-- [p5 style()](https://p5js.org/reference/#/p5.Element/style)
-- [Week 7 Videos 8.1-8.10](https://www.youtube.com/watch?v=URSH0QpxKo8&list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)
-- [Week 7 Video Sketches](https://editor.p5js.org/jht1493/collections/Gr9aCJs6t)
-- Allison Parrish's tutorial on [Browser Controls](https://creative-coding.decontextualize.com/browser-controls/)
+
+  - [Beyond the Canvas](https://github.com/processing/p5.js/wiki/Beyond-the-canvas), using p5 with HTML elements
+  - [p5 DOM Reference](https://p5js.org/reference/#group-DOM)
+  - [p5 Element](https://p5js.org/reference/#/p5.Element)
+  - [p5 style()](https://p5js.org/reference/#/p5.Element/style)
+  - [Week 7 Videos 8.1-8.10](https://www.youtube.com/watch?v=URSH0QpxKo8&list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)
+  - [Week 7 Video Sketches](https://editor.p5js.org/jht1493/collections/Gr9aCJs6t)
+  - Allison Parrish's tutorial on [Browser Controls](https://creative-coding.decontextualize.com/browser-controls/)
 
 - Submit link to blog and collection of sketches using the [homework form](https://docs.google.com/forms/d/1BSL4FSMtIlsRzz6Gs6nO5ioPYzT0RXhBjw9SKtkH-jA).
 
