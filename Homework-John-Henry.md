@@ -315,7 +315,7 @@ If you prefer to read:
 ### 📚 Resources
 
 - [Week 7 Curriculum Outline](https://github.com/ITPNYU/ICM-2020-Code/blob/master/weeks/07_dom.md)
-- [Week 7 Video Sketches](https://editor.p5js.org/jht1493/collections/Gr9aCJs6t)
+- [Week 7 Sketches for Videos](https://editor.p5js.org/jht1493/collections/Gr9aCJs6t)
 
 - DOM Resources:
 
@@ -339,7 +339,7 @@ If you prefer to read:
   - [p5 Element](https://p5js.org/reference/#/p5.Element)
   - [p5 style()](https://p5js.org/reference/#/p5.Element/style)
   - [Week 7 Videos 8.1-8.10](https://www.youtube.com/watch?v=URSH0QpxKo8&list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)
-  - [Week 7 Video Sketches](https://editor.p5js.org/jht1493/collections/Gr9aCJs6t)
+  - [Week 7 Sketches for Videos](https://editor.p5js.org/jht1493/collections/Gr9aCJs6t)
   - Allison Parrish's tutorial on [Browser Controls](https://creative-coding.decontextualize.com/browser-controls/)
 
 - Submit link to blog and collection of sketches using the [homework form](https://docs.google.com/forms/d/1BSL4FSMtIlsRzz6Gs6nO5ioPYzT0RXhBjw9SKtkH-jA).
@@ -348,6 +348,6 @@ If you prefer to read:
 
 - Video and Pixels, [Videos 11.1 - 11.7](https://www.youtube.com/watch?v=bkGf4fEHKak&feature=youtu.be&list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig) ~1 hr 40 min (Focus on 11.1 and 11.3)
 - [Source Code for Videos](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js_video)
-- [Week 8 Video Sketches](https://editor.p5js.org/jht1493/collections/XKr_AXpaT)
+- [Week 8 Sketches for Videos](https://editor.p5js.org/jht1493/collections/XKr_AXpaT)
 - OR read Chapter 7 in _Getting Started with P5.js_ through Ex 7-9 | [Code](https://github.com/lmccart/gswp5.js-code/tree/master/07_Media)
 - [Full Resources](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/01_pixels.md)
