@@ -59,7 +59,7 @@ function draw() {
    * Eamon -- [Blog Post](http://wp.nyu.edu/eamon_goodblog/2020/10/21/modular-sequencer-icm-week-6/), [Sequencer](https://editor.p5js.org/EamonGoodman/sketches/geEX9jVHt)
 
    * David Leyva -- [Blog Post](https://wp.nyu.edu/davidaleyva/week-6/), [Midterm Sketch](https://editor.p5js.org/David9297/sketches/C0BAR319K)
-   * LIU EN TUNG--[The Snowy Day](https://editor.p5js.org/ENTUNG/sketches/-1Yy_VzAY),[Blog](TBD)
+   * LIU EN TUNG--[Blog](TBD), [The Snowy Day](https://editor.p5js.org/ENTUNG/sketches/-1Yy_VzAY)
 ***
 
 ## Week 5
