@@ -64,6 +64,8 @@ function draw() {
    * Todd Whitney [Sketch ](https://editor.p5js.org/raretodd/sketches/aLidrVg0E)
    * Morgan Chen [Moiré Circles](https://editor.p5js.org/princemorgan/sketches/UvDButqng)
    * Lilo [MeetTheKnit](https://editor.p5js.org/Llio2493/sketches/nxNPqlFY0)
+* Anh [Kalidoscope](https://editor.p5js.org/MA2596/sketches/5x2eJf7A2) or [exploding flowers (https://editor.p5js.org/MA2596/sketches/qA28RKBLN)
+
 
 
 ***
