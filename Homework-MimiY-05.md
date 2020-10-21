@@ -63,6 +63,7 @@ function draw() {
    * Daniel Rautenbach --[Blog Post](https://www.notion.so/danielrautenbach/Morphing-Typography-fd6b93aa6e43455a815249e4c5825239), [Life & Death Sketch](https://editor.p5js.org/darnyill/sketches/sT85d52Ob)
    * Todd Whitney [Sketch ](https://editor.p5js.org/raretodd/sketches/aLidrVg0E)
    * Morgan Chen [Moiré Circles](https://editor.p5js.org/princemorgan/sketches/UvDButqng)
+   * Lilo [MeetTheKnit](https://editor.p5js.org/Llio2493/sketches/nxNPqlFY0)
 
 
 ***
@@ -282,5 +283,4 @@ function draw() {
 * Eamon Goodman -- [Blog Post](https://wp.nyu.edu/eamon_goodblog/category/intro-to-computational-media/), [Venusian Life](https://editor.p5js.org/EamonGoodman/sketches/K_PolW4Gp), [Bonus Venus](https://editor.p5js.org/EamonGoodman/sketches/EMAnBmPUp)
 
 ***
-
 
