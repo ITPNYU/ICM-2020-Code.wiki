@@ -66,6 +66,7 @@ function draw() {
    * Lilo [MeetTheKnit](https://editor.p5js.org/Llio2493/sketches/nxNPqlFY0)
    * Anh -- [Kaleidoscope](https://editor.p5js.org/MA2596/sketches/5x2eJf7A2) or[ exploding flowers](https://editor.p5js.org/MA2596/sketches/qA28RKBLN)
    * Tinrey --[sketch](https://editor.p5js.org/tinreywang/sketches/RDQ2rDtZp)
+   * Nick -- [sketch](https://editor.p5js.org/nbossn/sketches/0oh0rxELj), [blogpost](https://www.notion.so/ICM-Week-6-36cb70ca6e8f403d81676b0879641711)
 
 
 ***
