@@ -1,3 +1,23 @@
+## Week 7
+### RESOURCES FROM CLASS
+   - [The DOM](https://github.com/ITPNYU/ICM-2020-Code/blob/master/weeks/07_dom.md)
+   - [Trying to make lots of bouncing balls work with arrays](https://editor.p5js.org/icm4.0/sketches/2A500eWKi)
+   - [Ball class](https://editor.p5js.org/icm4.0/sketches/zVY23T_6Y)
+   - [Event-based programming: Click button to say hi!](https://editor.p5js.org/icm4.0/sketches/wIb00OMMQ)
+   - [Miro](https://miro.com/app/board/o9J_kiYh_tU=/)
+   - [Mozilla Developers Network Documentation of the Web Application Programming Interface](https://developer.mozilla.org/en-US/docs/Web/API)
+
+#### TEST YOURSELF
+   * [Complete worksheet](https://docs.google.com/document/d/1LaYkUh0rMBPoCp98Xz3j6kyBdcZkmdl22eY2UJbOleo/edit?usp=sharing)
+
+#### ASK
+   * Post at least 1 question on [Discourse](https://discourse.itp.io/c/icm/5/) with the tag _icm003_ Please feel free to answer each other's questions. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
+
+#### Questions ([example questions](Example-Questions))
+   - Your questions here
+
+***
+
 # Week 6
 * RESOURCES FROM CLASS
    * [Week 6 in the Syllabus](https://github.com/ITPNYU/ICM-2020-Code/blob/master/weeks/06_objects.md)
