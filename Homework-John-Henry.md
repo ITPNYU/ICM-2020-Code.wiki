@@ -349,3 +349,5 @@ If you prefer to read:
 - Video and Pixels, [Videos 11.1 - 11.7](https://www.youtube.com/watch?v=bkGf4fEHKak&feature=youtu.be&list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig) ~1 hr 40 min (Focus on 11.1 and 11.3)
 - [Source Code for Videos](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js_video)
 - [Week 8 Video Sketches](https://editor.p5js.org/jht1493/collections/XKr_AXpaT)
+- OR read Chapter 7 in _Getting Started with P5.js_ through Ex 7-9 | [Code](https://github.com/lmccart/gswp5.js-code/tree/master/07_Media)
+- [Full Resources](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/01_pixels.md)
