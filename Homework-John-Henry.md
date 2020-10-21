@@ -316,6 +316,7 @@ If you prefer to read:
 
 - [Week 7 Curriculum Outline](https://github.com/ITPNYU/ICM-2020-Code/blob/master/weeks/07_dom.md)
 - [Week 7 Sketches for Videos](https://editor.p5js.org/jht1493/collections/Gr9aCJs6t)
+- [Week 7 Class Slides](https://docs.google.com/presentation/d/1c7E6KK3COWzfKlftKsT0b3GuaX0gDbGrEemt5B6VYlc/edit#slide=id.g97f990d707_20_0)
 
 - DOM Resources:
 
