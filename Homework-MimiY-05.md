@@ -4,7 +4,7 @@
    - [Trying to make lots of bouncing balls work with arrays](https://editor.p5js.org/icm4.0/sketches/2A500eWKi)
    - [Ball class](https://editor.p5js.org/icm4.0/sketches/zVY23T_6Y)
    - [Event-based programming: Click button to say hi!](https://editor.p5js.org/icm4.0/sketches/wIb00OMMQ)
-   - [Miro](https://miro.com/app/board/o9J_kiYh_tU=/)
+   - [Miro](https://miro.com/app/board/o9J_kho9K1w=/)
    - [Mozilla Developers Network Documentation of the Web Application Programming Interface](https://developer.mozilla.org/en-US/docs/Web/API)
 
 #### TEST YOURSELF
