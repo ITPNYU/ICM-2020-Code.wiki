@@ -57,7 +57,8 @@ function draw() {
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
 
      Zhaozhi Liu--[Art](https://editor.p5js.org/zhaliu20/sketches/fiTiYx55O),[Blog](https://wp.nyu.edu/tischschoolofthearts-joelzz1995/week-6/)
-     Eamon Goodman -- [Blog Post](http://wp.nyu.edu/eamon_goodblog/2020/10/21/modular-sequencer-icm-week-6/), [Sequencer](https://editor.p5js.org/EamonGoodman/sketches/geEX9jVHt)
+     
+     Eamon -- [Blog Post](http://wp.nyu.edu/eamon_goodblog/2020/10/21/modular-sequencer-icm-week-6/), [Sequencer](https://editor.p5js.org/EamonGoodman/sketches/geEX9jVHt)
 ***
 
 ## Week 5
