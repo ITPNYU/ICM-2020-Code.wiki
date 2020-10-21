@@ -37,7 +37,7 @@ Assignments are due the night before class each week. I will not give credit for
 
 Use [this form](https://forms.gle/bMNhZboi1CG9dEtA7) to turn in your homework assignments. 
 
-Here's the [spreadsheet with everyone's responses](https://docs.google.com/spreadsheets/d/1q0nAMtY_FKb7Y3KSLzxZ1J6-gymLbAB00UbRUwweEcw/edit?usp=sharing).
+Here's the [spreadsheet with everyone's responses](https://docs.google.com/spreadsheets/d/1cIBN4Ofuov14_bskDVfnXxa4FtHglLetfTIn-0ey0tw/edit?usp=sharing).
 
 ## Sharing Homework  
 Each week we will start class with breakout groups to discuss the homework from the previous week. This is an _informal_ presentation of documentation, code, process, challenges, successes, questions. Please do the assignment and documentation so you are able to contribute to the conversation. 
