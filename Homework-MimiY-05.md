@@ -67,7 +67,7 @@ function draw() {
    * Anh -- [Kaleidoscope](https://editor.p5js.org/MA2596/sketches/5x2eJf7A2) or[ exploding flowers](https://editor.p5js.org/MA2596/sketches/qA28RKBLN)
    * Tinrey --[sketch](https://editor.p5js.org/tinreywang/sketches/RDQ2rDtZp)
    * Nick -- [sketch](https://editor.p5js.org/nbossn/sketches/0oh0rxELj), [blogpost](https://www.notion.so/ICM-Week-6-36cb70ca6e8f403d81676b0879641711)
-   * Weiwei -- [Sketch](https://editor.p5js.org/wz2044/sketches/ilB7q8FpZ)
+   * Weiwei -- [Sketch](https://editor.p5js.org/wz2044/sketches/ilB7q8FpZ) , [blog](https://wp.nyu.edu/tischschoolofthearts-weiweizzz/icm-week-6/)
 
 
 ***
