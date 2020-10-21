@@ -12,6 +12,7 @@ Welcome to ICM Section 1's Wiki Page!
 - [Week 4 Repetition: Loops](#-week-4-repetition-loops)
 - [Week 5 Functions Objects Arrays](#-week-5-functions-objects-arrays)
 - [Week 6 More Functions Objects and Arrays](#-week-6-more-functions-objects-and-arrays)
+- [Week 7 The DOM](#-week-7-the-dom)
 
 ## ☆ Contacting John Henry
 
@@ -304,3 +305,41 @@ If you prefer to read:
   - **Method 2:** Creating HTML elements with JavaScript (p5),
     -- [Video 8.2](https://www.youtube.com/watch?v=lAtoaRz78I4&list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX&index=2) (~9 min) and
     -- [Video 8.4](https://www.youtube.com/watch?v=NcCEzzd9BGE&list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX&index=4) (~10 min)
+
+## ☆ Week 7 The DOM
+
+### 📚 Resources
+
+- [Week 7 Curriculum Outline](https://github.com/ITPNYU/ICM-2020-Code/blob/master/weeks/07_dom.md)
+- [Week 7 Video Sketches](https://editor.p5js.org/jht1493/collections/Gr9aCJs6t)
+
+- DOM Resources:
+- [MDN - Introduction to the DOM](https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model/Introduction)
+- [MDN - HTML Elements Reference](https://developer.mozilla.org/en-US/docs/Web/HTML/Element), a list of all possible tags
+- [MDN - Intro to CSS](https://developer.mozilla.org/en-US/docs/Glossary/CSS)
+
+- For general p5 review and more practice:
+- [Happy Coding Tutorials: Learn to Code with p5.js](https://happycoding.io/tutorials/p5js/)
+- [ITP Residents' Help Sessions GitHub Repository](https://github.com/itpresidents/icm-help-sessions-2020)
+- [ICM Quizzes](https://itpnyu.github.io/ICM-Quizzes/)
+
+### 👉 Assignment
+
+- Test yourself: Complete this [DOM Quiz](https://itpnyu.github.io/ICM-Quizzes/week7-dom/) and write a blog post with any questions that you have about the topics or specific problems/solutions. Create a colletion for your sketches to submit in the homework form.
+
+- Here are some resources for the Week 7 DOM section:
+- [Beyond the Canvas](https://github.com/processing/p5.js/wiki/Beyond-the-canvas), using p5 with HTML elements
+- [p5 DOM Reference](https://p5js.org/reference/#group-DOM)
+- [p5 Element](https://p5js.org/reference/#/p5.Element)
+- [p5 style()](https://p5js.org/reference/#/p5.Element/style)
+- [Week 7 Videos 8.1-8.10](https://www.youtube.com/watch?v=URSH0QpxKo8&list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)
+- [Week 7 Video Sketches](https://editor.p5js.org/jht1493/collections/Gr9aCJs6t)
+- Allison Parrish's tutorial on [Browser Controls](https://creative-coding.decontextualize.com/browser-controls/)
+
+- Submit link to blog and collection of sketches using the [homework form](https://docs.google.com/forms/d/1BSL4FSMtIlsRzz6Gs6nO5ioPYzT0RXhBjw9SKtkH-jA).
+
+### 📺 Watch / Read - for next week
+
+- Video and Pixels, [Videos 11.1 - 11.7](https://www.youtube.com/watch?v=bkGf4fEHKak&feature=youtu.be&list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig) ~1 hr 40 min (Focus on 11.1 and 11.3)
+- [Source Code for Videos](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js_video)
+- [Week 8 Video Sketches](https://editor.p5js.org/jht1493/collections/XKr_AXpaT)
