@@ -63,7 +63,11 @@ Meeting Wednesday, September 9 @ 8:00PM - 10:30PM EST
 - [ITP/IMA Code of Conduct](https://github.com/ITPNYU/ITP-IMA-Code-of-Conduct)
 - [Week 1 Curriculum Outline](https://github.com/ITPNYU/ICM-2020-Code/blob/master/weeks/01_intro.md)
 - [p5.js Reference](https://p5js.org/reference/)
-- ...more to be added!
+- [JavaScript Guide](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide)
+- [A re introduction to JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript/A_re-introduction_to_JavaScript)
+- [JavaScript Guide](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)
+- [JavaScript Guide](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)
+- [JavaScript Classes](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes)
 
 ### 🏗 Set Up
 
